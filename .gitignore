@@ -20,3 +20,36 @@ data/raw/valentine/
 data/raw/mtconnect/MTConnectSysMLModel.xml
 data/fresh/industrial/raw/
 out/
+# Manuscript, journal submission and Overleaf material: private, never published here
+/manuscript/
+/submission/
+*Overleaf*/
+*Overleaf*.zip
+VISTA_JIIS_*
+Online_Resource*.pdf
+*COVER_LETTER*
+/main.tex
+/supplementary.tex
+/sections/
+/supp/
+/supplementary/
+/macros/
+*.cls
+*.bst
+*.bbl
+*.aux
+*.blg
+*.synctex.gz
+/*.pdf
+# private audit and review records (kept in the research repository only)
+final_validation/checkpoints/
+final_validation/*CITATION_AUDIT*
+final_validation/FINAL_MANUSCRIPT_*
+final_validation/*SUBMISSION*
+final_validation/*DECLARATIONS*
+final_validation/RESEARCHER_SPOTCHECK*
+final_validation/spotcheck_evidence/
+final_validation/citation_audit_evidence/
+# credentials
+.mindrouter_key
+*.pem
