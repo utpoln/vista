@@ -25,7 +25,7 @@ LLM_MODELS = {m for m in ["openai/gpt-oss-120b", "qwen/qwen3.5-122b", "Nemotron-
                           "google/gemma-4-31b", "mistral-small:22b", "llama3.1:8b"]}
 
 INCLUDE = [
-    "src/**", "tests/**", "configs/**", "prompts/**", "examples/**", "analysis/**",
+    "src/**", "tests/**", "configs/**", "prompts/**", "examples/**", "analysis/**", "vista_backends/**",
     "scripts/data_prep/**", "scripts/objective_reference/dims.py", "scripts/objective_reference/si_factors.py",
     "scripts/objective_reference/power_tier2.py", "scripts/objective_reference/build_absence_classes.py",
     "scripts/evaluate.py", "scripts/run_inference.py", "scripts/count_pending_requests.py", "scripts/run_final_validation.sh",

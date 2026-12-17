@@ -1,5 +1,22 @@
 # Changelog
 
+## v1.1.0 (2026-12-16): local inference with Ollama by default
+
+VISTA v2 itself is unchanged: `src/`, `prompts/` and `configs/` are identical to v1.0.0 and to tag `v2-freeze`. No data, reference or result changed.
+
+- **New `vista_backends/` package,** separate from the frozen code. It is an OpenAI-compatible inference adapter, with commands `python -m vista_backends check | infer | evaluate`:
+  - The default backend is a local [Ollama](https://ollama.com) server (`http://localhost:11434/v1`, no key), with Llama 3.1 8B as the default model.
+  - MindRouter remains an optional backend.
+  - The study's prompts, parameters and cache-key format are used unchanged.
+- **New examples:**
+  - `examples/offline_validation.py`: VISTA with a lexical matcher and no LLM;
+  - `examples/ollama_example.py`: a local LLM followed by VISTA v2, scored against the reference.
+- **New tests:** `tests/test_backends.py` checks the adapter against a mock of Ollama's API. It has not been run against a live Ollama server.
+- **Documentation:**
+  - The README starts with Ollama installation and local execution; MindRouter moved to "Alternative inference backends".
+  - The notes on why local results differ from the paper were updated in REPRODUCIBILITY and LIMITATIONS.
+- `pyproject.toml` installs `vista_backends` alongside `vista`.
+
 ## v1.0.0 (2026-12-16): first public release
 
 First public release of the research repository. The version number refers to this **release**. The VISTA implementation it contains is **VISTA v2**: the frozen research implementation, identical to tag `v2-freeze` (commit 89ab0d5) of the private research repository.

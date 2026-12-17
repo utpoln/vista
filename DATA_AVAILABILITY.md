@@ -19,7 +19,7 @@
 
 | Material | Reason | Alternative |
 |---|---|---|
-| Raw cached LLM responses (MindRouter), including embedding responses | Permission to redistribute MindRouter outputs is pending | Level-2 re-run with new responses (`REPRODUCIBILITY.md`) |
+| Raw cached LLM responses (MindRouter), including embedding responses | Permission to redistribute MindRouter outputs is pending | Level-2 re-run with new responses, e.g. from a local Ollama server (`REPRODUCIBILITY.md`) |
 | Decision-level files that record LLM proposals (chosen source, transformation, confidence) | Derived from the same model outputs | Aggregate and per-cluster results in `results/` |
 | Dataset I pairs I_01 (SKAB), I_09 (HAI) and I_12 (Soliterm), with their reference entries and the scripts that embed their documentation | Redistribution terms unresolved (GPL repository without data licence; CC BY-SA) | `scripts/data_prep/fetch_fresh_industrial_raw.py` + `build_fresh_industrial.py`; checksums in `RAW_CHECKSUMS.sha256` and `final_validation/FRESH_DATA_CHECKSUMS.sha256` |
 | Reference-construction evidence documents (spot-check evidence, missing-evidence audit, re-review) | They quote provider documentation, including the sources above | Available to reviewers on request |

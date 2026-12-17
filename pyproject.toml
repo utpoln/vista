@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "vista-validator"
-version = "1.0.0"
+version = "1.1.0"
 description = "VISTA: constraint-guided three-valued semantic validation of LLM-generated schema mappings (research implementation, VISTA v2)"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -20,7 +20,13 @@ baselines = ["valentine>=0.2"]
 dev = ["pytest>=7"]
 
 [tool.setuptools.packages.find]
-where = ["src"]
+# vista (frozen VISTA v2, in src/) and vista_backends (inference backends: Ollama by default, MindRouter optional)
+where = ["src", "."]
+include = ["vista", "vista.*", "vista_backends"]
+
+[tool.setuptools.package-data]
+vista_backends = ["backends.yaml"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["src", "."]

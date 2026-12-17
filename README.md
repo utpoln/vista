@@ -8,11 +8,286 @@ This repository holds the research implementation (**VISTA v2**, frozen at the g
 
 > K. Naha. *VISTA: Constraint-Guided Semantic Validation of LLM-Generated Schema Mappings for Trustworthy Industrial Data Integration.* Manuscript prepared for submission to the *Journal of Intelligent Information Systems* (not yet published).
 
-> **Status:** research prototype. VISTA has not been deployed in an industrial system. Licensing of the original code is pending; see [Licensing](#19-licensing).
+> **Status:** research prototype. VISTA has not been deployed in an industrial system. Licensing of the original code is pending; see [Licensing](#21-licensing).
+
+**No account or API key is needed.** VISTA's validation layer runs offline without any LLM. To generate new mapping proposals, the default is a free local model served by [Ollama](https://ollama.com). The manuscript's experiments used MindRouter, the University of Idaho's institutional inference gateway. VISTA itself does not depend on any inference provider: MindRouter is an optional backend (Section 2).
 
 ---
 
-## 1. Overview
+## 1. Quick start: run VISTA locally with Ollama
+
+The steps below install Ollama, download Llama 3.1 8B (the default local model), install VISTA and run it. Every VISTA command shown here is part of this repository and was tested; see [What has and has not been tested](#110-what-has-and-has-not-been-tested).
+
+### 1.1 Install Ollama
+
+| System | How |
+|---|---|
+| **macOS** | Download the app from <https://ollama.com/download/mac>, open it and follow the prompts. Alternatively, with Homebrew: `brew install ollama` |
+| **Linux** | `curl -fsSL https://ollama.com/install.sh \| sh` (installs a system service). Manual instructions: <https://github.com/ollama/ollama/blob/main/docs/linux.md> |
+| **Windows** | Download and run `OllamaSetup.exe` from <https://ollama.com/download/windows> |
+
+Check the installation with `ollama --version`.
+
+### 1.2 Download the model
+
+```bash
+ollama pull llama3.1:8b          # about 4.9 GB; runs on a laptop with 8 GB of free memory (a GPU helps)
+```
+
+### 1.3 Start the local inference server
+
+The macOS and Windows apps, and the Linux service, start the server automatically. Otherwise, start it in a separate terminal:
+
+```bash
+ollama serve                     # listens on http://localhost:11434
+```
+
+If `ollama serve` reports that the address is already in use, the server is already running.
+
+**Context length.** VISTA's mapping prompts are up to about 19,000 characters (roughly 5,000 tokens), and the self-verification prompt adds the first answer. Ollama chooses a default context length from your hardware (4k, 32k or 256k tokens), and a 4k context truncates prompts. Start the server with a larger context if your memory allows:
+
+```bash
+OLLAMA_CONTEXT_LENGTH=32768 ollama serve                       # macOS / Linux
+$env:OLLAMA_CONTEXT_LENGTH="32768"; ollama serve               # Windows PowerShell
+```
+
+If the Ollama app is already running, quit it first, so that this server is the one on port 11434.
+
+Check that the server answers through its OpenAI-compatible endpoint, which VISTA uses:
+
+```bash
+curl http://localhost:11434/v1/models
+```
+
+### 1.4 Clone VISTA
+
+```bash
+git clone https://github.com/utpoln/vista.git
+cd vista
+```
+
+### 1.5 Install the Python dependencies
+
+Python 3.10 or newer is required; the reported results were produced with Python 3.12.
+
+macOS / Linux:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt          # exact versions used for the paper
+pip install -e ".[dev]"
+pytest -q                                # offline; no LLM or network needed
+```
+
+Windows (PowerShell):
+
+```powershell
+py -3 -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+pip install -e ".[dev]"
+pytest -q
+```
+
+The remaining commands assume the virtual environment is active and the current folder is `vista`.
+
+### 1.6 Configure VISTA to use Ollama
+
+Ollama is the default backend, so nothing needs to be configured. The settings are in [`vista_backends/backends.yaml`](vista_backends/backends.yaml):
+
+| Setting | Default |
+|---|---|
+| Endpoint | `http://localhost:11434/v1` (Ollama's OpenAI-compatible API) |
+| API key | none |
+| Default model | `llama3.1:8b` |
+| Response cache | `experiments/raw_outputs/ollama_cache/` |
+
+Check the connection and which models are available. This makes no generation request:
+
+```bash
+python -m vista_backends check
+```
+
+```text
+backend: ollama  url: http://localhost:11434/v1
+  llama3.1:8b            as llama3.1:8b            available
+  mistral-small:22b      as mistral-small:22b      missing  ->  ollama pull mistral-small:22b
+  openai/gpt-oss-120b    as gpt-oss:120b           missing  ->  ollama pull gpt-oss:120b
+default model available
+```
+
+To use Ollama on another machine, for example a GPU server, set `VISTA_BASE_URL=http://<host>:11434/v1` or pass `--base-url`. On that machine, start the server with `OLLAMA_HOST=0.0.0.0 ollama serve`.
+
+### 1.7 Offline example: VISTA without any LLM
+
+VISTA's validation layer is deterministic and needs no model, network or key. Two examples show it.
+
+`examples/quickstart.py` validates three hand-written proposals for the AI4I 2020 schema:
+
+```bash
+python examples/quickstart.py
+```
+
+```text
+'Process temperature'        [{'op': 'identity'}] -> ACCEPT_REPAIRED  final=Process temperature {'ops': [{'op': 'convert', 'from': 'kelvin', 'to': 'degC'}]} repair=conversion
+'Process temperature'        [{'op': 'convert', 'from': 'K', 'to': 'degC'}] -> ACCEPT           final=Process temperature {'ops': [{'op': 'convert', 'from': 'K', 'to': 'degC'}]} repair=None
+'Room temperature'           [{'op': 'identity'}] -> REJECT           final=None None repair=None
+```
+
+(The script also prints, under each line, every constraint outcome and the reasons; for the third proposal, the source column does not exist.)
+
+`examples/offline_validation.py` has a lexical name matcher propose mappings for all public confirmatory pairs. VISTA v2 then validates every proposal, and each mapping is executed on held-out rows and scored:
+
+```bash
+python examples/offline_validation.py
+```
+
+```text
+21 schema pairs, 230 target decisions (no LLM, no network)
+
+                      silent error rate  completeness
+lexical alone                     0.404         0.271
+lexical + VISTA v2                0.057         0.367
+
+VISTA v2 outcomes: ABSTAIN 32, ACCEPT 46, ACCEPT_REPAIRED 32, NO_MATCH 89, REJECT 31
+```
+
+The output is identical on every run. The totals are illustrative, not the paper's confirmatory metrics; those use the LLM proposers and documentation-determined targets (Section 14).
+
+### 1.8 Complete example with a local LLM
+
+`examples/ollama_example.py` asks Llama 3.1 8B (through Ollama) to map the AI4I 2020 schema to MTConnect targets. VISTA v2 then validates each proposal. The script executes both versions on the sample rows and compares them with the reference:
+
+```bash
+python examples/ollama_example.py                       # default: --model llama3.1:8b --pair B_ai4i
+```
+
+The output has this form (the proposals depend on the model and its build):
+
+```text
+Asking llama3.1:8b on ollama (http://localhost:11434/v1) to map 11 source columns to 10 MTConnect targets ...
+target                             LLM proposal                             VISTA v2         note
+Process/Temperature                Process temperature ['identity']         ACCEPT_REPAIRED  conversion repair -> ['convert kelvin->degC']
+...
+                        wrong values written    correct values (of 7 required)
+LLM alone                                  .                                 .
+LLM + VISTA v2                             .                                 .
+```
+
+The response is cached, so running the script again makes no new request. A first request can take one to several minutes on a CPU.
+
+### 1.9 Run the evaluation pipeline
+
+**1. Request mapping proposals.** For each schema pair this sends a mapping request and, if the answer parses, a self-verification request. Responses are cached, so an interrupted run can simply be restarted.
+
+```bash
+python -m vista_backends infer --pairs S:fresh --run local_S          # 12 synthetic pairs, 24 requests
+python -m vista_backends infer --pairs I:fresh --run local_I          # the 9 public industrial pairs
+```
+
+Options:
+- `--models` takes study model identifiers from `configs/models.yaml`, separated by commas (default `llama3.1:8b`).
+- `--workers` sets the number of parallel requests (default 1).
+- `--timeout` sets the seconds allowed per request (default 600).
+
+A manifest of every request is written to `experiments/logs/<run>_manifest.jsonl`.
+
+**2. Score VISTA and every baseline** on the cached responses. This step is offline:
+
+```bash
+mkdir -p out
+python -m vista_backends evaluate --pairs "I:fresh,S:fresh" --posthoc --out out/v1.csv
+python -m vista_backends evaluate --pairs "I:fresh,S:fresh" --v2 --out out/v2.csv
+```
+
+`evaluate` runs the study's `scripts/evaluate.py` on the Ollama cache:
+- It sets `VISTA_VERSION=2` for `--v2`.
+- It uses `--models llama3.1:8b` unless you pass `--models`.
+- It skips the embedding baseline, which needs MindRouter's embedding model.
+
+Other `scripts/evaluate.py` options are passed through.
+
+The command prints the number of decision rows and of failures. Failures are listed in `out/v2_failures.csv`. If the optional `valentine` package is not installed, every pair lists a `cupid` failure: the Cupid baseline is skipped, and nothing else is affected. Install it with `pip install -e ".[baselines]"`.
+
+**3. Analyse** with the frozen confirmatory analysis, labelled as exploratory:
+
+```bash
+python analysis/confirmatory_v2.py --v1 out/v1.csv --v2 out/v2.csv --scopes "I,S" --proposer llm \
+    --label exploratory --clusters data/fresh/industrial/clusters.json --out out/analysis
+```
+
+Results are in `out/analysis/`: `summary.csv`, `primary_hypotheses.csv`, `break_even.csv` and others. A run with one local model is **not** the paper's confirmatory test. That test pooled three models, served by MindRouter, on all 12 industrial pairs.
+
+### 1.10 What has and has not been tested
+
+**Tested offline** (`tests/test_backends.py`, using a mock server that imitates Ollama's OpenAI-compatible API):
+- the request format: endpoint, model name, parameters, and no API key;
+- model-name mapping (for example `openai/gpt-oss-120b` → `gpt-oss:120b`);
+- caching under the study's cache key, read unchanged by `scripts/evaluate.py`;
+- error messages for a stopped server, a model that has not been pulled, empty answers and server errors;
+- the `check` command;
+- the complete example;
+- the `infer` → `evaluate` command line.
+
+**Not tested:**
+- **This adapter has not been run against a live Ollama server.** No new inference was run for this release.
+- Whether each local model produces parseable answers at a given context length, and how long requests take on given hardware.
+
+Please report problems in the repository's issue tracker.
+
+### 1.11 Larger models (optional)
+
+The paper evaluated three open-weight models. Two besides Llama 3.1 8B can also be run through Ollama if your hardware allows:
+
+| Study model (`--models`) | Ollama model | Download | Memory needed (rough guide) |
+|---|---|---|---|
+| `llama3.1:8b` (default) | `llama3.1:8b` | 4.9 GB | about 8 GB |
+| `mistral-small:22b` | `mistral-small:22b` | 13 GB | about 16–24 GB |
+| `openai/gpt-oss-120b` | `gpt-oss:120b` | 65 GB | about 80 GB of GPU or unified memory |
+
+Sizes are from the Ollama library as of December 2026; memory needs depend on context length and quantization. Model weights are not part of this repository: each model comes from Ollama under its own licence, which `ollama show <model> --license` displays.
+
+```bash
+ollama pull mistral-small:22b
+ollama pull gpt-oss:120b
+python -m vista_backends infer --pairs S:fresh --models "llama3.1:8b,mistral-small:22b,openai/gpt-oss-120b" --run local3
+python -m vista_backends evaluate --pairs "I:fresh,S:fresh" --v2 --models "llama3.1:8b,mistral-small:22b,openai/gpt-oss-120b" --out out/v2.csv
+```
+
+The study model identifiers stay the same on every backend: they key the response cache and select the study's generation parameters from `configs/models.yaml` (temperature 0, at most 6,000 output tokens, `reasoning_effort: low` for gpt-oss). Whether Ollama honours `reasoning_effort` depends on its version.
+
+### 1.12 Local results will differ from the paper
+
+Expect different numbers from local inference, for several reasons:
+- **Model builds and quantization:** Ollama's models are quantized builds (for example 4-bit), which may differ from the builds MindRouter served.
+- **Inference engine and settings:** numerical kernels, batching and hardware differ, and temperature 0 does not guarantee identical output across engines.
+- **Context length:** truncated prompts change the answers.
+- **Model updates:** a model name can point to a newer build later.
+
+VISTA's own decisions are deterministic for a given proposal. Differences come from the LLM proposals, not from VISTA. The paper's numbers can be recomputed exactly only from the original cached MindRouter responses (Section 15).
+
+## 2. Alternative inference backends
+
+### MindRouter (institutional access; used for the paper)
+
+[MindRouter](https://mindrouter.ai) is an open-source institutional LLM inference gateway developed at the University of Idaho. All of the manuscript's LLM experiments ran through it. It requires a University of Idaho account. The key is read at run time from `$MINDROUTER_API_KEY` or `~/.mindrouter_key` and is never written to disk by the code.
+
+```bash
+export MINDROUTER_API_KEY=...                    # your own credential
+python -m vista_backends check --backend mindrouter
+python -m vista_backends infer --backend mindrouter --pairs S:fresh --models "openai/gpt-oss-120b,mistral-small:22b,llama3.1:8b" --run mr_S
+python -m vista_backends evaluate --backend mindrouter --pairs "I:fresh,S:fresh" --v2 --no-embedding \
+    --models "openai/gpt-oss-120b,mistral-small:22b,llama3.1:8b" --out out/v2.csv
+```
+
+The study's original scripts (`scripts/run_inference.py`, then `scripts/evaluate.py`) also remain unchanged. They use MindRouter directly and the cache folder `experiments/raw_outputs/llm_cache/`. MindRouter also serves the embedding baseline (`Qwen/Qwen3-Embedding-8B`); with the default backend, that baseline is skipped.
+
+### Any other OpenAI-compatible server
+
+Examples include vLLM, llama.cpp's server and LM Studio. Add an entry to `vista_backends/backends.yaml`: the URL, `auth: none`, and a mapping from study model identifiers to the server's model names. Or point the Ollama entry at the server with `--base-url`. Servers that require a key are not supported by the adapter beyond MindRouter.
+
+## 3. Overview
 
 LLMs can propose schema mappings that are correct at the level of correspondences but still write wrong values. Typical cases:
 - a Kelvin column written into a Celsius element without the offset;
@@ -32,11 +307,11 @@ VISTA targets these errors. For each proposed mapping (source column, transforma
 
 VISTA never calls an LLM and never executes model-generated code. Mapping programs use a five-operation language that VISTA interprets.
 
-## 2. Research motivation
+## 4. Research motivation
 
 In industrial integration, a missing value is usually cheaper than a wrong one. A wrong value propagates silently into analytics, control or reporting, whereas an abstention can be routed to a domain expert. VISTA trades completeness for fewer silently wrong values. The evaluation measures that trade-off explicitly; it does not hide it.
 
-## 3. Architecture
+## 5. Architecture
 
 ```
  source schema + docs ─┐                                  ┌─► ACCEPT / ACCEPT_REPAIRED (value written)
@@ -58,9 +333,10 @@ Main modules (`src/vista/`):
 | `repair/repair.py` | conversion and alternative repair |
 | `matching/baselines.py` | baselines (exact, lexical, embedding, Cupid; two-valued validators B8/B9) |
 | `evaluation/` | transformation-aware metrics |
-| `inference/` | cached client for an OpenAI-compatible endpoint (used only for new inference runs) |
+| `inference/` | prompts and the study's cached MindRouter client (used only for new inference runs) |
+| `vista_backends/` (outside `src/`) | inference backends: Ollama (default) or MindRouter; not part of the frozen code |
 
-## 4. Main technical contributions
+## 6. Main technical contributions
 
 None of the individual ingredients is new: three-valued logic with unknown values, units-of-measure checking, constraint-based mapping verification and abstention are all established. The contribution is their combination for *executable* LLM-generated mappings to industrial information models, together with its prospective test:
 - a formal model of three-valued semantic validation with typed constraints, evidence obligations, a decision function and conditional guarantees with stated limits;
@@ -68,21 +344,11 @@ None of the individual ingredients is new: three-valued logic with unknown value
 - an evaluation protocol that scores *executed* mappings on held-out instance rows (transformation-aware correctness, silent error rate, selective risk, completeness) with cluster-aware statistics;
 - a prospectively specified confirmatory evaluation on unseen industrial and synthetic data.
 
-## 5. Installation
+## 7. Installation
 
-Requires Python ≥ 3.10; tested with Python 3.12.
+See [Section 1.5](#15-install-the-python-dependencies). `requirements.txt` lists the exact versions used for the reported results; add `pip install -e ".[baselines]"` for the Valentine/Cupid baselines.
 
-```bash
-git clone https://github.com/utpoln/vista.git
-cd vista
-python3 -m venv .venv
-.venv/bin/pip install -e ".[dev]"          # add ",baselines" for the Valentine/Cupid baselines
-.venv/bin/pytest -q
-```
-
-`requirements.txt` lists the exact versions used for the reported results.
-
-## 6. Quick start
+## 8. Validating a mapping in Python
 
 `examples/quickstart.py` runs offline on the AI4I 2020 schema (Dataset B):
 
@@ -99,14 +365,14 @@ print(d.outcome, d.final_transform, d.repair)
 
 ```text
 $ python examples/quickstart.py
-'Process temperature'  [identity]               -> ACCEPT_REPAIRED  convert kelvin->degC   repair=conversion
-'Process temperature'  [convert K->degC]        -> ACCEPT
-'Room temperature'     [identity]               -> REJECT  (hallucinated source; alternative ambiguous: 2 candidates)
+'Process temperature'        [{'op': 'identity'}] -> ACCEPT_REPAIRED  final=Process temperature {'ops': [{'op': 'convert', 'from': 'kelvin', 'to': 'degC'}]} repair=conversion
+'Process temperature'        [{'op': 'convert', 'from': 'K', 'to': 'degC'}] -> ACCEPT           final=Process temperature {'ops': [{'op': 'convert', 'from': 'K', 'to': 'degC'}]} repair=None
+'Room temperature'           [{'op': 'identity'}] -> REJECT           final=None None repair=None
 ```
 
 VISTA v2 = `VistaConfig.v2()` **and** `VISTA_VERSION=2`; the environment variable selects the corrected unit parser process-wide. The default `VistaConfig()` without the variable is VISTA v1. The script also prints every constraint outcome. For example, `C5_aggregation` is `UNK` because the source aggregation is undocumented; C5 is not an obligation for this instantaneous target, so it does not block.
 
-## 7. Semantic constraints
+## 9. Semantic constraints
 
 | | Constraint | `VIOL` when (on faithful profiles) |
 |---|---|---|
@@ -127,7 +393,7 @@ Evidence obligations:
 - Identifier targets add C6; timestamp targets add C7.
 - An obligation is unmet if and only if it is `UNK`.
 
-## 8. Supported transformations
+## 10. Supported transformations
 
 A program τ is a sequence of operations applied left to right:
 
@@ -141,14 +407,15 @@ A program τ is a sequence of operations applied left to right:
 
 Conversion repair builds `convert ∘ reduce`: the reduction is applied first. Gauge↔absolute conversions are never repaired.
 
-## 9. Repository structure
+## 11. Repository structure
 
 ```
 src/vista/          implementation (frozen v2 code)
 configs/, prompts/  model list, inference parameters, prompts (frozen)
 tests/              unit and regression tests
-examples/           quick-start example
-scripts/            dataset acquisition/reconstruction, evaluation, inference, figure/table generation
+examples/           quickstart.py, offline_validation.py (no LLM), ollama_example.py (local LLM)
+vista_backends/     inference backends (Ollama default, MindRouter optional); outside the frozen code
+scripts/            dataset acquisition/reconstruction, evaluation, the study's MindRouter inference script, figures/tables
 analysis/           statistical analyses (confirmatory_v2.py = frozen confirmatory analysis)
 data/               processed datasets, references, manifests, licences (see DATA_AVAILABILITY.md)
 results/            aggregate results (summaries, tests, CIs, per-cluster counts, figures, tables)
@@ -156,7 +423,7 @@ final_validation/   frozen protocol, amendments, dataset manifests, checksums, s
 experiments/        frozen development-study protocol and checksums
 ```
 
-## 10. Experimental datasets
+## 12. Experimental datasets
 
 | Dataset | Content | Role |
 |---|---|---|
@@ -170,7 +437,7 @@ Dataset I sources: SKAB, CIRA pump, Kelmarsh wind farm (3 pairs, one cluster), L
 
 The Dataset I references were derived from provider documentation under pre-specified rules by the AI research assistant that built VISTA, and spot-checked by the author. **They are not independently annotated, expert-validated or adjudicated.**
 
-## 11. Evaluation methodology
+## 13. Evaluation methodology
 
 - Mappings are scored by **executing** them on held-out instance rows.
 - **Silent error rate:** wrong values written ÷ decisions.
@@ -179,9 +446,9 @@ The Dataset I references were derived from provider documentation under pre-spec
 - Primary tests: an exact two-sided cluster sign-flip test on wrong-value counts, with Holm adjustment over four tests.
 - Confidence intervals: 95 % cluster-bootstrap percentile intervals (10 000 resamples).
 - The protocol, code, hypotheses and analysis were frozen **internally** (dated, checksummed documents and git tags) before the confirmatory data were built. They were **not** deposited in a public registry, so the study is *prospectively specified*, not publicly preregistered.
-- Three open-weight LLM proposers (gpt-oss-120b, Mistral-Small-22B, Llama-3.1-8B), temperature 0, single run.
+- Three open-weight LLM proposers (gpt-oss-120b, Mistral-Small-22B, Llama-3.1-8B) served through MindRouter, temperature 0, single run.
 
-## 12. Main confirmatory results
+## 14. Main confirmatory results
 
 Models pooled. Tier-2 (documentation-determined) decisions: Dataset I 115 per model, Dataset S 130 per model.
 
@@ -208,15 +475,15 @@ How to read these results:
 
 Result files: `results/v2/confirmatory_IS/` and `results/final/`.
 
-## 13. Reproduction
+## 15. Reproduction
 
 See [REPRODUCIBILITY.md](REPRODUCIBILITY.md). In short, there are three levels:
 1. **Public, exact:** recompute the four confirmatory hypothesis tests from the published cluster-level counts:
    `python analysis/tests_from_cluster_counts.py`. This reproduces the p-values and Holm adjustments exactly.
-2. **Public, re-run:** rebuild datasets and run the full pipeline with **newly generated** model responses through an OpenAI-compatible endpoint. Results need not match the original ones exactly.
+2. **Public, re-run:** rebuild datasets and run the full pipeline with **newly generated** model responses, by default from a local Ollama server (Section 1.9), or through MindRouter or another OpenAI-compatible endpoint. Results need not match the original ones (Section 1.12).
 3. **Exact offline reproduction from the original cached responses.** This needs the local reproducibility artifact, which contains the MindRouter response cache and is **not** publicly redistributed (see below).
 
-## 14. Known limitations
+## 16. Known limitations
 
 See [LIMITATIONS.md](LIMITATIONS.md). In brief:
 - The guarantees are conditional on faithful profile extraction and an adequate unit oracle.
@@ -226,7 +493,7 @@ See [LIMITATIONS.md](LIMITATIONS.md). In brief:
 - The industrial references are documentation-derived by an AI assistant.
 - There are only ten industrial clusters.
 
-## 15. Data and model-output availability
+## 17. Data and model-output availability
 
 See [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md).
 - **Public here:** code, synthetic datasets, processed industrial pairs from sources licensed for redistribution (with attribution), documentation-derived references for those pairs, manifests, checksums, protocols and aggregate results.
@@ -235,21 +502,21 @@ See [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md).
   - full third-party raw data, which acquisition scripts re-fetch;
   - three Dataset I pairs (I_01, I_09, I_12) with unresolved redistribution terms, for which reconstruction scripts and checksums are provided.
 
-## 16. Citation
+## 18. Citation
 
 See [CITATION.cff](CITATION.cff). The manuscript is unpublished; no DOI exists yet. Please cite the repository and, once published, the article.
 
-## 17. Author and contact
+## 19. Author and contact
 
 Kallol Naha, Department of Computer Science, University of Idaho, Moscow, Idaho, USA. naha7197@vandals.uidaho.edu
 
-## 18. MindRouter acknowledgment
+## 20. MindRouter acknowledgment
 
-All LLM inference was conducted through **MindRouter**, an open-source institutional LLM inference gateway developed at the University of Idaho (<https://mindrouter.ai>). The author gratefully acknowledges the University of Idaho for providing access to the MindRouter inference infrastructure. This access was computing infrastructure, not research funding, and MindRouter's providers did not review or endorse these findings.
+All LLM inference for the manuscript was conducted through **MindRouter**, an open-source institutional LLM inference gateway developed at the University of Idaho (<https://mindrouter.ai>). The author gratefully acknowledges the University of Idaho for providing access to the MindRouter inference infrastructure. This access was computing infrastructure, not research funding, and MindRouter's providers did not review or endorse these findings. VISTA does not depend on MindRouter; the public default backend is a local Ollama server (Section 1).
 
 > Sheneman, L. (2026). MindRouter: Open-source LLM inference gateway for institutional AI sovereignty. In *Proceedings of the Practice and Experience in Advanced Research Computing 2026: Resilient Roots + Empowered Communities* (PEARC '26), pp. 54:1–54:4. Association for Computing Machinery. https://doi.org/10.1145/3785462.3815861
 
-## 19. Licensing
+## 21. Licensing
 
 - **Original VISTA code and documentation:** no licence has been granted yet. The licence is pending the author's confirmation that no institutional intellectual-property restriction applies; see [LICENSING_STATUS.md](LICENSING_STATUS.md). Until a licence file is added, default copyright applies: you may view and fork the code on GitHub, but no other rights are granted.
 - **Third-party material:** this includes derived dataset files and the MTConnect XSDs. It stays under its own licences (CC BY 4.0, Apache-2.0, U.S. Government work) as listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Any future VISTA software licence will not apply to it.

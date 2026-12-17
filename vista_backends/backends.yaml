@@ -1,0 +1,26 @@
+# Inference backends for VISTA (outside the frozen VISTA v2 code: src/vista, prompts/, configs/).
+#
+# Model names on the left are the study's model identifiers from configs/models.yaml. They are used
+# for the response-cache key, so scripts/evaluate.py finds responses regardless of the backend.
+# Names on the right are the names sent to the backend.
+#
+# Default: Ollama on this computer (no account, no API key).
+default: ollama
+
+backends:
+  ollama:
+    base_url: http://localhost:11434/v1      # Ollama's OpenAI-compatible endpoint
+    auth: none                               # Ollama needs no API key
+    cache_dir: experiments/raw_outputs/ollama_cache
+    default_model: llama3.1:8b
+    models:
+      llama3.1:8b: llama3.1:8b               # quick start (about 4.9 GB download)
+      mistral-small:22b: mistral-small:22b   # optional (about 13 GB)
+      openai/gpt-oss-120b: gpt-oss:120b      # optional (about 65 GB; needs a large GPU or unified memory)
+
+  mindrouter:                                # optional: University of Idaho institutional gateway (used in the paper)
+    base_url: https://mindrouter.uidaho.edu/v1
+    auth: mindrouter                         # key read at run time from $MINDROUTER_API_KEY or ~/.mindrouter_key
+    cache_dir: experiments/raw_outputs/llm_cache
+    default_model: llama3.1:8b
+    models: same                             # every model in configs/models.yaml, under its own name

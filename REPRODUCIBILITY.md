@@ -5,15 +5,17 @@ Three levels of reproduction are possible. Only the first two use public materia
 | Level | What it reproduces | Needs | Exact? |
 |---|---|---|---|
 | 1. Confirmatory tests from aggregates | p-values and Holm adjustments of H1-I, H2-I, H1-S, H2-S | this repository | **yes** |
-| 2. Full pipeline with new model responses | datasets, LLM proposals, VISTA decisions, all metrics and tests | this repository, the public source data, an OpenAI-compatible LLM endpoint | **no**: new responses need not match the originals |
+| 2. Full pipeline with new model responses | datasets, LLM proposals, VISTA decisions, all metrics and tests | this repository, the public source data, and a local Ollama server (default) or another OpenAI-compatible endpoint | **no**: new responses need not match the originals |
 | 3. Exact offline reproduction | every reported number, from the original cached responses | the non-public reproducibility artifact (MindRouter response cache) | yes, but **not publicly available** |
 
 Setup for all levels:
 
 ```bash
-python3 -m venv .venv && .venv/bin/pip install -e ".[dev]"
-.venv/bin/pytest -q          # unit and regression tests (one test is skipped without the non-public decision files)
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt && .venv/bin/pip install -e ".[dev]"
+.venv/bin/pytest -q          # offline: unit, regression and mocked-backend tests (one test is skipped without the non-public decision files)
 ```
+
+Offline check of the validation layer without any LLM: `python examples/offline_validation.py` (README Section 1.7).
 
 ## Level 1: confirmatory tests from cluster-level counts (public, exact)
 
@@ -61,39 +63,61 @@ VISTA_VERSION=2 .venv/bin/python scripts/evaluate.py --pairs "I:fresh,S:fresh" -
 
 The industrial part covers the 9 public pairs. For the confirmatory analysis of non-LLM proposers on Dataset S, see `results/v2/S_offline/`.
 
-### 2b. New inference
-The inference client (`src/vista/inference/client.py`) talks to an OpenAI-compatible endpoint:
-- The endpoint is set by `base_url` in `configs/models.yaml`. The original was MindRouter, which requires University of Idaho access.
-- The key is read at run time from `$MINDROUTER_API_KEY` or `~/.mindrouter_key`, and is never written to disk by the code.
-- Model identifiers must exist on the endpoint you use.
+### 2b. New inference (default: local Ollama)
+VISTA does not depend on an inference provider. The manuscript's responses came from MindRouter. The public default is a local [Ollama](https://ollama.com) server through its OpenAI-compatible endpoint, `http://localhost:11434/v1`, with no account or key. Installation and setup are in README Section 1.
 
 ```bash
-export MINDROUTER_API_KEY=...            # your own credential for the endpoint in configs/models.yaml
-M=openai/gpt-oss-120b,mistral-small:22b,llama3.1:8b
-.venv/bin/python scripts/run_inference.py --run my_run --pairs S:fresh --models "$M" --workers 4
-.venv/bin/python scripts/run_inference.py --run my_run --pairs I:fresh --models "$M" --workers 4
+ollama pull llama3.1:8b
+ollama serve                                         # unless the Ollama app or service is already running
+python -m vista_backends check                       # lists available models; makes no generation request
+python -m vista_backends infer --pairs S:fresh --run local_S
+python -m vista_backends infer --pairs I:fresh --run local_I
 ```
 
-Responses are cached under `experiments/raw_outputs/llm_cache/` (git-ignored).
+How the adapter works:
+- The adapter (`vista_backends/`) is separate from the frozen code.
+- It sends the study's prompts and generation parameters (`prompts/`, `configs/models.yaml`) unchanged.
+- It caches each response under the study's cache key in `experiments/raw_outputs/ollama_cache/`. The key uses the study model identifier, for example `openai/gpt-oss-120b`, even when Ollama's name differs (`gpt-oss:120b`).
+- The backend and the model name it was sent under are recorded in every cache entry.
+
+Optional larger models: `mistral-small:22b` and `openai/gpt-oss-120b` (README Section 1.11).
+
+**MindRouter (optional, institutional access):**
+
+```bash
+export MINDROUTER_API_KEY=...                        # your own credential; read at run time, never written to disk
+python -m vista_backends infer --backend mindrouter --pairs S:fresh --models "openai/gpt-oss-120b,mistral-small:22b,llama3.1:8b" --run mr_S
+```
+
+The study's original scripts, `scripts/run_inference.py` and `scripts/evaluate.py`, are unchanged. They use MindRouter and the cache folder `experiments/raw_outputs/llm_cache/` directly.
+
+**Why local results differ.** Local runs use quantized model builds, a different inference engine and hardware, and possibly a shorter context. Their LLM proposals, and therefore the metrics, will generally differ from the paper's (README Section 1.12). VISTA's decisions are deterministic given the proposals.
+
+**Live compatibility.** The adapter is tested offline against a mock of Ollama's OpenAI-compatible API (`tests/test_backends.py`). It has **not** been run against a live Ollama server.
 
 ### 2c. Evaluation and analysis (offline, from your cache)
 ```bash
 mkdir -p out
-.venv/bin/python scripts/evaluate.py --pairs "I:fresh,S:fresh" --posthoc --no-embedding --models "$M" --out out/v1.csv
-VISTA_VERSION=2 .venv/bin/python scripts/evaluate.py --pairs "I:fresh,S:fresh" --v2 --no-embedding --models "$M" --out out/v2.csv
-.venv/bin/python analysis/confirmatory_v2.py --v1 out/v1.csv --v2 out/v2.csv --scopes "I,S" --proposer llm \
+python -m vista_backends evaluate --pairs "I:fresh,S:fresh" --posthoc --out out/v1.csv
+python -m vista_backends evaluate --pairs "I:fresh,S:fresh" --v2 --out out/v2.csv
+python analysis/confirmatory_v2.py --v1 out/v1.csv --v2 out/v2.csv --scopes "I,S" --proposer llm \
     --label exploratory --clusters data/fresh/industrial/clusters.json --out out/analysis
 ```
 
-- Use `--label exploratory`: a re-run on new responses is not the confirmatory test.
-- `scripts/run_final_validation.sh` documents the exact stage sequence used in the study. Its safety checks refer to the research repository (tag `v2-freeze`, audit copies of the reference), so in this public repository use the direct commands above.
+What `evaluate` does:
+- It runs `scripts/evaluate.py` on the selected backend's cache: Ollama by default, or `--backend mindrouter`.
+- It sets `VISTA_VERSION=2` for `--v2`.
+- It defaults to the backend's default model; pass `--models` for others.
+- On Ollama it skips the embedding baseline, which needs MindRouter's embedding model.
+
+Use `--label exploratory`: a re-run on new responses is not the confirmatory test. `scripts/run_final_validation.sh` documents the exact stage sequence used in the study. Its safety checks refer to the research repository (tag `v2-freeze`, audit copies of the reference), so in this public repository use the commands above.
 
 ## Level 3: exact offline reproduction (not public)
 
 The reported numbers were reproduced byte-identically, without network access, from a local reproducibility artifact. The artifact contains the cached MindRouter responses (`experiments/raw_outputs/`) and the decision-level outputs. **It is not publicly redistributed** while permission to redistribute MindRouter outputs is being clarified.
 
 ## Integrity of the frozen material
-`src/`, `prompts/` and `configs/` are the frozen VISTA v2 implementation (tag `v2-freeze` of the research repository, commit 89ab0d5). Verify them with:
+`src/`, `prompts/` and `configs/` are the frozen VISTA v2 implementation (the inference backends in `vista_backends/` and the examples are not part of it) (tag `v2-freeze` of the research repository, commit 89ab0d5). Verify them with:
 
 ```bash
 shasum -a 256 -c final_validation/FROZEN_V2_CHECKSUMS.sha256       # all OK except analysis/confirmatory_v2.py (expected, see below)

@@ -10,7 +10,7 @@ authors:
     affiliation: "Department of Computer Science, University of Idaho, Moscow, Idaho, USA"
     email: naha7197@vandals.uidaho.edu
 repository-code: "https://github.com/utpoln/vista"
-version: 1.0.0
+version: 1.1.0
 date-released: "2026-12-16"
 keywords:
   - schema mapping
