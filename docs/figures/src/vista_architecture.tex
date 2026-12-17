@@ -1,4 +1,4 @@
-% Figure 1 of the VISTA manuscript: architecture of VISTA v2 (editable vector source, TikZ).
+% Figure 1 of the VISTA manuscript: architecture of VISTA, final implementation v2 (editable vector source, TikZ).
 % Build: sh build_vista_architecture.sh  ->  ../vista_architecture.pdf, .svg, .png (600 dpi)
 % Drawn at the printed text width of the Springer Nature sn-jnl template (372 pt = 13.07 cm) in the
 % manuscript's Computer Modern fonts, so it is included at 100 % scale: box titles and outcomes 8 pt, other text 7 pt.
@@ -48,7 +48,7 @@
 \draw[arr] (D.south) -- (P.north);
 % ---------- VISTA frame (x 2.58 .. 12.95) ----------
 \draw[navy, dash pattern=on 3pt off 1.6pt, line width=0.75pt, rounded corners=2pt] (2.58,-3.15) rectangle (12.95,2.95);
-\node[fill=navy, text=white, rounded corners=1pt, inner sep=2pt, font=\eig] at (7.765,2.95) {\textbf{VISTA v2: deterministic validation layer, no LLM calls}};
+\node[fill=navy, text=white, rounded corners=1pt, inner sep=2pt, font=\eig] at (7.765,2.95) {\textbf{VISTA: deterministic validation layer, no LLM calls}};
 % main row: tops at y = 2.62
 \node[comp, minimum width=25mm]   (G)  at (3.95,2.62)  {\textbf{\eig Applicability}\\\textbf{\eig gate}\\[2pt]target without\\annotation or unit:\\existing $s$ accepted\\unchanged;\\non-existent $s$\\rejected};
 \node[comp, minimum width=23.5mm] (PR) at (6.525,2.62) {\textbf{\eig Semantic}\\\textbf{\eig profiles}\\[2pt]$\pi(s)$,\, $\pi(t)$ from\\documentation:\\unit, reference,\\statistic, role,\\identifier scope};

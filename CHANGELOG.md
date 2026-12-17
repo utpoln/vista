@@ -5,6 +5,7 @@
 No code, data, reference or result changed; `src/`, `prompts/` and `configs/` remain identical to tag `v2-freeze`.
 
 - **Architecture figure:** `docs/figures/vista_architecture.{svg,png,pdf}` with its TikZ source and build script. It replaces the ASCII sketch in README Section 5 and shows the applicability gate, the three-valued constraints with NA as a separate status, evidence obligations, the bounded repair (one repair, re-evaluated once) and the outcomes, of which only ACCEPT and ACCEPT_REPAIRED write values.
+- **Terminology (2026-12-17):** the manuscript now calls the final implementation simply VISTA (v1 = initial implementation of the development study). Figure 1 title and confirmatory figure legends updated accordingly; no code or result changed.
 - **Architecture figure, revised (2026-12-17):** larger text (7–8 pt), an explicit input→proposer arrow, gate outcomes, NO_MATCH decided before the gate as in `engine.py`, and the triggers of both repairs.
 - **LIMITATIONS:** corrected the cluster statement. The three Kelmarsh pairs share provider, site and export system and form one of the ten industrial clusters.
 

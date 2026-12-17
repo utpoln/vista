@@ -8,6 +8,8 @@ This repository holds the research implementation (**VISTA v2**, frozen at the g
 
 > K. Naha. *VISTA: Constraint-Guided Semantic Validation of LLM-Generated Schema Mappings for Trustworthy Industrial Data Integration.* Manuscript prepared for submission to the *Journal of Intelligent Information Systems* (not yet published).
 
+In the manuscript, "VISTA" denotes this final implementation. The development study used an initial implementation, VISTA v1; the version identifiers are kept here and in the result files for reproducibility.
+
 > **Status:** research prototype. VISTA has not been deployed in an industrial system. Licensing of the original code is pending; see [Licensing](#21-licensing).
 
 **No account or API key is needed.** VISTA's validation layer runs offline without any LLM. To generate new mapping proposals, the default is a free local model served by [Ollama](https://ollama.com). The manuscript's experiments used MindRouter, the University of Idaho's institutional inference gateway. VISTA itself does not depend on any inference provider: MindRouter is an optional backend (Section 2).

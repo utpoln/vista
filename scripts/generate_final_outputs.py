@@ -124,7 +124,7 @@ for _, r in H.iterrows():
     + "\n".join(rows) + "\n\\botrule\n\\end{tabular*}\n")
 order = ["direct", "b8minus", "b8", "vista_v1", "vista_v2", "vista_v2_dimensional"]
 nm = {"direct": "Direct LLM", "b8minus": "B8$^-$", "b8": "B8", "vista_v1": "VISTA v1",
-      "vista_v2": "VISTA v2", "vista_v2_dimensional": "VISTA v2 dim.$^\\dagger$"}
+      "vista_v2": "VISTA", "vista_v2_dimensional": "VISTA dim.$^\\dagger$"}
 rows = []
 for ds, title in (("I", "Dataset I (industrial, real documentation)"), ("S", "Dataset S (synthetic)")):
     s = S[S.scope == ds].set_index("key")
@@ -157,7 +157,7 @@ for ds in ("I", "S"):
         g = PM[(PM.scope == ds) & (PM.model == m)].set_index("method")
         rows.append(f"{ds} & {mn[m]} & " + " & ".join(f"{g.loc[k, 'silent']:.3f} / {g.loc[k, 'completeness']:.3f}" for k in ("direct", "b8", "vista_v2")) + "\\\\")
 (MS / "tables/tab_confirm_models.tex").write_text(
-    "\\begin{tabular*}{\\textwidth}{@{\\extracolsep\\fill}llccc}\n\\toprule\nData & Proposer & Direct LLM & B8 & VISTA v2\\\\\n\\midrule\n" + "\n".join(rows) + "\n\\botrule\n\\end{tabular*}\n")
+    "\\begin{tabular*}{\\textwidth}{@{\\extracolsep\\fill}llccc}\n\\toprule\nData & Proposer & Direct LLM & B8 & VISTA\\\\\n\\midrule\n" + "\n".join(rows) + "\n\\botrule\n\\end{tabular*}\n")
 
 REF = json.loads((ROOT / "results/objective_reference/approved_rev2/reference_objective_179_scorer_format_rev2.json").read_text())
 CLU = {k: v for k, v in json.loads((ROOT / "data/fresh/industrial/clusters.json").read_text()).items() if not k.startswith("_")}
@@ -181,7 +181,7 @@ plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 8, "axes.titlesi
                      "pdf.fonttype": 42, "savefig.dpi": 300})
 COL = {"direct": "#f47230", "b8minus": "#00b894", "b8": "#6a4ce2", "vista_v2": "#257de0"}
 MK = {"direct": "s", "b8minus": "^", "b8": "D", "vista_v2": "o"}
-LB = {"direct": "Direct LLM", "b8minus": "B8$^-$ (no repair)", "b8": "B8 (two-valued + repair)", "vista_v2": "VISTA v2"}
+LB = {"direct": "Direct LLM", "b8minus": "B8$^-$ (no repair)", "b8": "B8 (two-valued + repair)", "vista_v2": "VISTA"}
 
 
 def save(fig, name):
@@ -223,9 +223,9 @@ for ax, ds in zip(axs, ("I", "S")):
     for kk, k in (("vista_v2-direct", "direct"), ("vista_v2-b8", "b8")):
         c = CO[(CO.scope == ds) & (CO.key == kk)].sort_values("c_w_over_c_m")
         ax.fill_between(c.c_w_over_c_m, c.lo, c.hi, color=COL[k], alpha=0.15, lw=0)
-        ax.plot(c.c_w_over_c_m, c["diff"], marker=MK[k], ms=4, lw=2, color=COL[k], label=f"VISTA v2 $-$ {LB[k].split(' (')[0]}")
+        ax.plot(c.c_w_over_c_m, c["diff"], marker=MK[k], ms=4, lw=2, color=COL[k], label=f"VISTA $-$ {LB[k].split(' (')[0]}")
     ax.axhline(0, color=INK2, lw=0.8); ax.set_xscale("log"); ax.set_xticks([0.5, 1, 2, 3, 5, 10]); ax.set_xticklabels(["0.5", "1", "2", "3", "5", "10"])
     ax.set_title(f"Dataset {ds}", loc="left", color=INK); ax.set_xlabel("Cost ratio $c_w/c_m$ (wrong value : missing value)")
-axs[0].set_ylabel("Cost difference per decision\n(< 0: VISTA v2 cheaper)"); axs[0].legend(frameon=False, loc="lower left")
+axs[0].set_ylabel("Cost difference per decision\n(< 0: VISTA cheaper)"); axs[0].legend(frameon=False, loc="lower left")
 fig.tight_layout(); save(fig, "fig11_confirm_cost")
 print(len(N), "macros; material:", N["FWMaterial"]); print({k: N[k] for k in ("FIBeightNonzero", "FIBeightFavV", "FIBeightFavB", "FIPminBeight", "FHtwoIPHolm")})
