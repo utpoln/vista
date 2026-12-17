@@ -1,0 +1,85 @@
+% Figure 1 of the VISTA manuscript: architecture of VISTA v2 (editable vector source, TikZ).
+% Build: sh build_vista_architecture.sh  ->  ../vista_architecture.pdf, .svg, .png (600 dpi)
+% Drawn at the printed text width of the Springer Nature sn-jnl template (372 pt = 13.07 cm) in the
+% manuscript's Computer Modern fonts, so it is included at 100 % scale: main labels 7 pt, secondary 6 pt.
+% Content follows Section 3.4 of the manuscript and src/vista/validation/engine.py
+% (Vista.decide, Vista._try_alternative, Vista._run_order_independent; VistaConfig.v2()).
+\documentclass[10pt]{article}% the PDF page is cropped to the drawing (see the end of the file)
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,decorations.pathreplacing}
+\definecolor{navy}{HTML}{1F3A5F}
+\definecolor{teal}{HTML}{2A7C78}
+\definecolor{tealdk}{HTML}{1D5C59}
+\definecolor{tealbg}{HTML}{E3F0EE}
+\definecolor{graybg}{HTML}{F1F1F1}
+\definecolor{grayln}{HTML}{6B6B6B}
+\hyphenpenalty=10000 \exhyphenpenalty=10000
+\newcommand{\six}{\fontsize{6}{6.8}\selectfont}
+\pagestyle{empty}
+\newsavebox{\figbox}
+\begin{document}
+\sbox{\figbox}{%
+\begin{tikzpicture}[
+  font=\scriptsize, line width=0.5pt, >={Latex[length=1.4mm,width=1.05mm]},
+  every node/.style={align=center, inner sep=0.8pt, outer sep=0pt},
+  ext/.style={draw=grayln, fill=graybg, rounded corners=1.2pt, minimum width=26mm},
+  comp/.style={draw=navy, fill=tealbg, rounded corners=1.2pt, minimum height=14.6mm},
+  sub/.style={draw=grayln, fill=white, rounded corners=1pt, minimum height=8.4mm},
+  obox/.style={rounded corners=1pt, minimum width=23mm, minimum height=6mm},
+  wout/.style={obox, draw=teal, fill=tealbg, line width=0.9pt},
+  nout/.style={obox, draw=grayln, fill=white, dash pattern=on 1.6pt off 1pt},
+  arr/.style={->, draw=navy, line width=0.55pt},
+  ln/.style={draw=navy, line width=0.55pt},
+  grp/.style={font=\scriptsize\bfseries, text=grayln},
+]
+% ---------- left column (x 0 .. 2.60): external inputs and proposer ----------
+\node[grp, anchor=west] at (0,2.00) {External inputs};
+\node[ext, minimum height=4.2mm] (S) at (1.30,1.63) {Source schema $S$};
+\node[ext, minimum height=6.2mm] (T) at (1.30,1.03) {Target information\\[-1.5pt]model $T$};
+\node[ext, minimum height=6.2mm] (D) at (1.30,0.33) {Documentation and\\[-1.5pt]sample values};
+\node[grp, anchor=west] at (0,-0.16) {External proposer};
+\node[ext, minimum height=12.4mm, anchor=north] (P) at (1.30,-0.31)
+  {\textbf{LLM or schema}\\[-1pt]\textbf{matcher}\\[0pt]{\six provider-independent}\\[0.5pt]$m=(t,s,\tau)$\\[-0.5pt]{\six + alternatives}};
+% ---------- VISTA frame (x 2.87 .. 13.07) ----------
+\draw[navy, dash pattern=on 3pt off 1.6pt, line width=0.75pt, rounded corners=2pt] (2.87,-1.62) rectangle (13.07,2.00);
+\node[fill=navy, text=white, rounded corners=1pt, inner sep=1.8pt] at (7.97,2.00) {\textbf{VISTA v2: deterministic validation layer, no LLM calls}};
+% main row (centre y = 1.02); widths 2.2 / 2.0 / 2.75 / 2.3 cm, gaps 0.2 cm
+\node[comp, minimum width=22mm] (G)  at (4.09,1.02) {\textbf{Applicability}\\[-1pt]\textbf{gate}\\[1pt]{\six no annotation or}\\[-1.5pt]{\six unit on target:}\\[-1.5pt]{\six passed through}};
+\node[comp, minimum width=20mm] (PR) at (6.39,1.02) {\textbf{Semantic}\\[-1pt]\textbf{profiles}\\[1pt]$\pi(s)$,\, $\pi(t)$\\[0.5pt]{\six unit, reference,}\\[-1.5pt]{\six statistic, role}};
+\node[comp, minimum width=27.5mm] (C)  at (8.965,1.02) {\textbf{Ten typed}\\[-1pt]\textbf{constraints C1--C10}\\[1pt]\textsc{sat}\,$\cdot$\,\textsc{viol}\,$\cdot$\,\textsc{unk}\\[0.5pt]{\six separate status \textsc{na}}\\[-1.5pt]{\six (not applicable)}};
+\node[comp, minimum width=23mm] (DF) at (11.69,1.02) {\textbf{Decision}\\[-1pt]\textbf{function}\\[1pt]obligations $O(t)$\\[0.5pt]{\six each obligation}\\[-1.5pt]{\six must be \textsc{sat}}};
+\draw[arr] (G) -- (PR);
+\draw[arr] (PR) -- (C);
+\draw[arr] (C) -- (DF);
+% proposer -> gate (trunk at x = 2.74, between the left column and the frame)
+\draw[ln] (2.60,-0.95) -- (2.74,-0.95);
+\draw[arr] (2.74,-0.95) -- (2.74,1.02) -- (G.west);
+% bounded repair (x 2.99 .. 10.34)
+\node[draw=navy, fill=white, rounded corners=1.2pt, minimum width=73.5mm, minimum height=14.4mm, anchor=north west] (R) at (2.99,-0.04) {};
+\node[anchor=north west, inner sep=1.6pt] at (2.99,-0.04) {\textbf{Bounded repair}\enspace{\six (one repair at most; re-evaluated once)}};
+\node[sub, minimum width=35.4mm, anchor=south west] (R1) at (3.06,-1.47)
+  {\textbf{Pass 1:} conversion\\[0pt]{\six $\tau'=\mathrm{convert}\circ\mathrm{reduce}$}\\[-1.5pt]{\six if only C3, C8 or C9 fails;}\\[-1.5pt]{\six never gauge$\,\leftrightarrow\,$absolute}};
+\node[sub, minimum width=35.4mm, anchor=south east] (R2) at (10.27,-1.47)
+  {\textbf{Pass 2:} alternative\\[0pt]{\six unique candidate required;}\\[-1.5pt]{\six fixed source reservation;}\\[-1.5pt]{\six double claims withdrawn}};
+\draw[arr] (8.965,-0.04) -- node[right]{\six re-evaluate} (C.south);
+\draw[arr] (11.15,0.29) -- (11.15,-0.75) -- node[above]{\six repair} (10.34,-0.75);
+% ---------- outcomes (row below the frame) ----------
+\node[nout] (NM) at (1.25,-2.24) {\textsc{no\_match}};
+\node[nout] (RJ) at (3.88,-2.24) {\textsc{reject}};
+\node[nout] (AB) at (6.50,-2.24) {\textsc{abstain}\\[-1.5pt]{\six + unmet obligation}};
+\node[wout] (AC) at (9.13,-2.24) {\textsc{accept}};
+\node[wout] (AR) at (11.75,-2.24) {\textsc{accept\_repaired}};
+\draw[arr] (P.south) -- node[right, pos=0.45]{\six $s=\varnothing$} (NM.north);
+\draw[ln] (12.40,0.29) -- (12.40,-1.78) -- (3.88,-1.78);
+\foreach \x in {3.88,6.50,9.13,11.75} \draw[arr] (\x,-1.78) -- (\x,-1.94);
+% ---------- write / no-write ----------
+\draw[decorate, decoration={brace, mirror, amplitude=2.5pt}, grayln] (0.10,-2.58) -- (7.65,-2.58)
+   node[midway, below=2.6pt, text=grayln]{\six no value is written};
+\draw[decorate, decoration={brace, mirror, amplitude=2.5pt}, teal, line width=0.8pt] (7.98,-2.58) -- (12.90,-2.58)
+   node[midway, below=2.6pt, text=tealdk, align=center]{\six\bfseries only these write values to the\\[-1.5pt]\six\bfseries integration pipeline};
+\end{tikzpicture}}%
+\pdfpagewidth=\wd\figbox \pdfpageheight=\dimexpr\ht\figbox+\dp\figbox\relax
+\hoffset=-1in \voffset=-1in
+\shipout\vbox{\box\figbox}
+\end{document}

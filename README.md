@@ -313,13 +313,9 @@ In industrial integration, a missing value is usually cheaper than a wrong one. 
 
 ## 5. Architecture
 
-```
- source schema + docs ─┐                                  ┌─► ACCEPT / ACCEPT_REPAIRED (value written)
-                       ├─► proposer (LLM, matcher) ─► VISTA├─► REJECT   (with violated constraint)
- target model (MTConnect)┘   proposal: source + τ          ├─► ABSTAIN  (with unmet evidence obligation)
-                                                          └─► NO_MATCH
- VISTA = semantic profiles → 10 typed constraints (SAT/VIOL/UNK, NA) → evidence obligations → bounded repair → decision
-```
+![VISTA v2 architecture](docs/figures/vista_architecture.png)
+
+VISTA v2 is a deterministic validation layer between any mapping proposer (an LLM or a schema matcher) and the integration pipeline. It calls no LLM and never executes model-generated code: the transformation τ is interpreted in a restricted language. Each candidate m = (t, s, τ) passes an applicability gate, is profiled, and is checked against ten typed constraints (SAT / VIOL / UNK, with NA as a separate status) and the target's evidence obligations. At most one bounded repair is applied and re-evaluated once: unit conversion or reduction when only C3, C8 or C9 fails (never gauge↔absolute), or a unique alternative source in a second pass with fixed source reservation. Only ACCEPT and ACCEPT_REPAIRED write values; REJECT, ABSTAIN (with the unmet obligation) and NO_MATCH write nothing. Vector versions and the TikZ source: [`docs/figures/`](docs/figures/).
 
 Main modules (`src/vista/`):
 

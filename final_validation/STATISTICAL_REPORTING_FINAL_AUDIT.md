@@ -41,7 +41,7 @@ Every number printed in the manuscript comes from macros generated from these fi
 
 ## 4. Remaining statistical limitations (stated in the manuscript)
 
-- Ten industrial clusters, three of them from one provider; models are pooled and are not independent replications.
+- Ten industrial clusters (the three Kelmarsh pairs form one cluster); models are pooled and are not independent replications.
 - A single run at temperature 0; decoding was not fully deterministic.
 - The references are documentation-derived by the AI assistant that built VISTA. They are not independently annotated and no agreement statistic exists.
 

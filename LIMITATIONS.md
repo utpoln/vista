@@ -19,7 +19,7 @@
   - The author spot-checked them (30 of 122 items); two disagreements led to a full re-review by the same assistant.
   - They are **not** independently annotated, expert-validated or adjudicated, and no inter-annotator agreement exists.
 - **Scope of scoring:** only the 115 documentation-determined decisions per model are scored. The 64 judgement-dependent decisions are not.
-- **Statistical resolution:** there are 10 industrial clusters, 3 of them from one provider. The exact test cannot reach p < 0.05 unless at least six clusters differ. H2 on industrial data is inconclusive.
+- **Statistical resolution:** there are 10 industrial clusters; the three Kelmarsh pairs (one provider, site and export system) form one of them. The exact test cannot reach p < 0.05 unless at least six clusters differ. H2 on industrial data is inconclusive.
 - **Proposers:** three open-weight LLM proposers from one serving stack, single run at temperature 0; decoding was not fully deterministic.
 - **Local inference:** the public default backend (Ollama) serves quantized model builds through a different engine than the study's. Its proposals, and so the metrics, will generally differ from the paper's. The adapter has been tested only against a mocked server, not against a live Ollama installation.
 - **Synthetic data:** Dataset S was written by a model of the same family as the AI assistant that built VISTA.

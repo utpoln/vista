@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased (2026-12-17): documentation only
+
+No code, data, reference or result changed; `src/`, `prompts/` and `configs/` remain identical to tag `v2-freeze`.
+
+- **Architecture figure:** `docs/figures/vista_architecture.{svg,png,pdf}` with its TikZ source and build script. It replaces the ASCII sketch in README Section 5 and shows the applicability gate, the three-valued constraints with NA as a separate status, evidence obligations, the bounded repair (one repair, re-evaluated once) and the outcomes, of which only ACCEPT and ACCEPT_REPAIRED write values.
+- **LIMITATIONS:** corrected the cluster statement. The three Kelmarsh pairs share provider, site and export system and form one of the ten industrial clusters.
+
 ## v1.1.0 (2026-12-16): local inference with Ollama by default
 
 VISTA v2 itself is unchanged: `src/`, `prompts/` and `configs/` are identical to v1.0.0 and to tag `v2-freeze`. No data, reference or result changed.
