@@ -1,0 +1,352 @@
+{
+ "pair_id": "I_07",
+ "dataset": "I",
+ "family": "offshore_oil_well",
+ "split": "fresh",
+ "lexicon": "public-documentation",
+ "provenance": {
+  "dataset": "3W Dataset 2.0.0 (Petrobras)",
+  "url": "https://github.com/petrobras/3W",
+  "file": "dataset/0/WELL-00001_20170201010207.parquet (converted to CSV with pandas/pyarrow, values unchanged)",
+  "licence": "CC-BY-4.0 (data files; code Apache-2.0)",
+  "documentation": "dataset/dataset.ini [PARQUET_FILE_PROPERTIES]"
+ },
+ "source": {
+  "schema_id": "I_07_source",
+  "role": "source",
+  "family": "offshore_oil_well",
+  "description": "3W Dataset 2.0.0 (Petrobras), real offshore naturally flowing / gas-lifted oil well WELL-00001, normal operation, file dataset/0/WELL-00001_20170201010207.parquet (1 Hz). Documentation (dataset.ini, section PARQUET_FILE_PROPERTIES, verbatim): [PARQUET_FILE_PROPERTIES] timestamp = Instant at which observation was generated ABER-CKGL = Opening of the GLCK (gas lift choke) [%%] ABER-CKP = Opening of the PCK (production choke) [%%] ESTADO-DHSV = State of the DHSV (downhole safety valve) [0, 0.5, or 1] ESTADO-M1 = State of the PMV (production master valve) [0, 0.5, or 1] ESTADO-M2 = State of the AMV (annulus master valve) [0, 0.5, or 1] ESTADO-PXO = State of the PXO (pig-crossover) valve [0, 0.5, or 1] ESTADO-SDV-GL = State of the gas lift SDV (shutdown valve) [0, 0.5, or 1] ESTADO-SDV-P = State of the production SDV (shutdown valve) [0, 0.5, or 1] ESTADO-W1 = State of the PWV (production wing valve) [0, 0.5, or 1] ESTADO-W2 = State of the AWV (annulus wing valve) [0, 0.5, or 1] ESTADO-XO = State of the XO (crossover) valve [0, 0.5, or 1] P-ANULAR = Pressure in the well annulus [Pa] P-JUS-BS = Downstream pressure of the SP (service pump) [Pa] P-JUS-CKGL = Downstream pressure of the GLCK (gas lift choke) [Pa] P-JUS-CKP = Downstream pressure of the PCK (production choke) [Pa] P-MON-CKGL = Upstream pressure of the GLCK (gas lift choke) [Pa] P-MON-CKP = Upstream pressure of the PCK (production choke) [Pa] P-MON-SDV-P = Upstream pressure of the production SDV (shutdown valve) [Pa] P-PDG = Downhole pressure at the PDG (permanent downhole gauge) [Pa] PT-P = Subsea Xmas-tree pressure downstream of the PWV (production wing valve) in the production line [Pa] P-TPT = Subsea Xmas-tree pressure at the TPT (temperature and pressure transducer) [Pa] QBS = Flow rate at the SP (service pump) [m3/s] QGL = Gas lift flow rate [m3/s] T-JUS-CKP = Downstream temperature of the PCK (production choke) [oC] T-MON-CKP = Upstream temperature of the PCK (production choke) [oC] T-PDG = Downhole temperature at the PDG (permanent downhole gauge) [oC] T-TPT = Subsea Xmas-tree temperature at the TPT (temperature and pressure transducer) [oC] class = Label of the observation state = Well operational status ",
+  "attributes": [
+   {
+    "name": "timestamp",
+    "description": "Instant at which observation was generated",
+    "datatype": "timestamp",
+    "sample_values": [
+     "2017-02-01 01:02:07",
+     "2017-02-01 01:02:08",
+     "2017-02-01 01:02:09"
+    ]
+   },
+   {
+    "name": "ESTADO-DHSV",
+    "description": "State of the DHSV (downhole safety valve) [0, 0.5, or 1]",
+    "unit": "0, 0.5, or 1",
+    "sample_values": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "ESTADO-M1",
+    "description": "State of the PMV (production master valve) [0, 0.5, or 1]",
+    "unit": "0, 0.5, or 1",
+    "sample_values": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "ESTADO-M2",
+    "description": "State of the AMV (annulus master valve) [0, 0.5, or 1]",
+    "unit": "0, 0.5, or 1",
+    "sample_values": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "ESTADO-PXO",
+    "description": "State of the PXO (pig-crossover) valve [0, 0.5, or 1]",
+    "unit": "0, 0.5, or 1",
+    "sample_values": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "ESTADO-SDV-GL",
+    "description": "State of the gas lift SDV (shutdown valve) [0, 0.5, or 1]",
+    "unit": "0, 0.5, or 1",
+    "sample_values": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "ESTADO-SDV-P",
+    "description": "State of the production SDV (shutdown valve) [0, 0.5, or 1]",
+    "unit": "0, 0.5, or 1",
+    "sample_values": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "ESTADO-W1",
+    "description": "State of the PWV (production wing valve) [0, 0.5, or 1]",
+    "unit": "0, 0.5, or 1",
+    "sample_values": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "ESTADO-W2",
+    "description": "State of the AWV (annulus wing valve) [0, 0.5, or 1]",
+    "unit": "0, 0.5, or 1",
+    "sample_values": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "ESTADO-XO",
+    "description": "State of the XO (crossover) valve [0, 0.5, or 1]",
+    "unit": "0, 0.5, or 1",
+    "sample_values": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "P-ANULAR",
+    "description": "Pressure in the well annulus [Pa]",
+    "unit": "Pa",
+    "sample_values": [
+     12767730.0,
+     12767730.0,
+     12767730.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "P-JUS-CKGL",
+    "description": "Downstream pressure of the GLCK (gas lift choke) [Pa]",
+    "unit": "Pa",
+    "sample_values": [
+     1563422.0,
+     1563422.0,
+     1563422.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "P-MON-CKP",
+    "description": "Upstream pressure of the PCK (production choke) [Pa]",
+    "unit": "Pa",
+    "sample_values": [
+     1627884.0,
+     1633397.0,
+     1638909.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "P-PDG",
+    "description": "Downhole pressure at the PDG (permanent downhole gauge) [Pa]",
+    "unit": "Pa",
+    "sample_values": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "P-TPT",
+    "description": "Subsea Xmas-tree pressure at the TPT (temperature and pressure transducer) [Pa]",
+    "unit": "Pa",
+    "sample_values": [
+     10074540.0,
+     10074540.0,
+     10074540.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "QGL",
+    "description": "Gas lift flow rate [m3/s]",
+    "unit": "m3/s",
+    "sample_values": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "T-JUS-CKP",
+    "description": "Downstream temperature of the PCK (production choke) [oC]",
+    "unit": "oC",
+    "sample_values": [
+     84.64463,
+     84.63828,
+     84.63194
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "T-PDG",
+    "description": "Downhole temperature at the PDG (permanent downhole gauge) [oC]",
+    "unit": "oC",
+    "sample_values": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "T-TPT",
+    "description": "Subsea Xmas-tree temperature at the TPT (temperature and pressure transducer) [oC]",
+    "unit": "oC",
+    "sample_values": [
+     119.0781,
+     119.0781,
+     119.0781
+    ],
+    "datatype": "float"
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "I_07_target",
+  "role": "target",
+  "family": "offshore_oil_well",
+  "description": "MTConnect 2.7 device information model (selection of standard DataItem types by the dataset builder).",
+  "attributes": [
+   {
+    "name": "Downhole/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: permanent downhole gauge (PDG)."
+   },
+   {
+    "name": "Downhole/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: permanent downhole gauge (PDG)."
+   },
+   {
+    "name": "XmasTree/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: subsea Christmas tree, temperature and pressure transducer (TPT)."
+   },
+   {
+    "name": "XmasTree/PressureAbsolute",
+    "category": "SAMPLE",
+    "type": "PRESSURE_ABSOLUTE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE_ABSOLUTE: force per unit area measured relative to a vacuum. Component: subsea Christmas tree, temperature and pressure transducer (TPT)."
+   },
+   {
+    "name": "XmasTree/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: subsea Christmas tree, temperature and pressure transducer (TPT)."
+   },
+   {
+    "name": "Annulus/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: well annulus."
+   },
+   {
+    "name": "ProductionChoke/Pressure.upstream",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: production choke (PCK), upstream side."
+   },
+   {
+    "name": "ProductionChoke/Temperature.downstream",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: production choke (PCK), downstream side."
+   },
+   {
+    "name": "ProductionChoke/Temperature.upstream",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: production choke (PCK), upstream side."
+   },
+   {
+    "name": "ProductionChoke/Openness",
+    "category": "SAMPLE",
+    "type": "OPENNESS",
+    "unit": "PERCENT",
+    "datatype": "float",
+    "description": "MTConnect OPENNESS: percentage open where 100% is fully open and 0% is fully closed. Component: production choke (PCK).",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "GasLiftChoke/Pressure.downstream",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: gas lift choke (GLCK), downstream side."
+   },
+   {
+    "name": "GasLiftChoke/Openness",
+    "category": "SAMPLE",
+    "type": "OPENNESS",
+    "unit": "PERCENT",
+    "datatype": "float",
+    "description": "MTConnect OPENNESS: percentage open where 100% is fully open and 0% is fully closed. Component: gas lift choke (GLCK).",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "GasLift/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: gas lift injection line."
+   },
+   {
+    "name": "ServicePump/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: service pump (SP)."
+   }
+  ]
+ }
+}

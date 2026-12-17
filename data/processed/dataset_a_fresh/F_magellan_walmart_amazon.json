@@ -1,0 +1,130 @@
+{
+ "pair_id": "F_magellan_walmart_amazon",
+ "dataset": "F",
+ "family": "magellan_walmart_amazon",
+ "split": "fresh",
+ "source": {
+  "schema_id": "F_magellan_walmart_amazon_source",
+  "role": "source",
+  "family": "magellan_walmart_amazon",
+  "description": null,
+  "attributes": [
+   {
+    "name": "id",
+    "datatype": "string",
+    "sample_values": [
+     "0",
+     "1",
+     "2"
+    ]
+   },
+   {
+    "name": "title",
+    "datatype": "string",
+    "sample_values": [
+     "draper infrared remote transmitter",
+     "epson 1500 hours 200w uhe projector lamp elplp12",
+     "comprehensive two-piece 75 precision bnc jack for rg-59 set "
+    ]
+   },
+   {
+    "name": "category",
+    "datatype": "string",
+    "sample_values": [
+     "electronics - general",
+     "monitors",
+     "tv accessories"
+    ]
+   },
+   {
+    "name": "brand",
+    "datatype": "string",
+    "sample_values": [
+     "draper",
+     "epson",
+     "comprehensive"
+    ]
+   },
+   {
+    "name": "modelno",
+    "datatype": "string",
+    "sample_values": [
+     "121066",
+     "elplp12",
+     "bj-2c7559"
+    ]
+   },
+   {
+    "name": "price",
+    "datatype": "string",
+    "sample_values": [
+     "58.45",
+     "438.84",
+     "59.25"
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "F_magellan_walmart_amazon_target",
+  "role": "target",
+  "family": "magellan_walmart_amazon",
+  "description": null,
+  "attributes": [
+   {
+    "name": "id",
+    "datatype": "integer",
+    "sample_values": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "name": "title",
+    "datatype": "string",
+    "sample_values": [
+     "koss eq50 3-band stereo equalizer",
+     "kodak black ink cartridge 10b 1163641",
+     "kingston 128mx64 pc2700 compaq evo d320 ktc-d320 1g"
+    ]
+   },
+   {
+    "name": "category",
+    "datatype": "string",
+    "sample_values": [
+     "headphone accessories",
+     "inkjet printer ink",
+     "computers accessories"
+    ]
+   },
+   {
+    "name": "brand",
+    "datatype": "string",
+    "sample_values": [
+     "koss",
+     "kodak",
+     "kingston"
+    ]
+   },
+   {
+    "name": "modelno",
+    "datatype": "string",
+    "sample_values": [
+     "152132",
+     "1163641",
+     "ktc-d320 / 1g"
+    ]
+   },
+   {
+    "name": "price",
+    "datatype": "float",
+    "sample_values": [
+     12.65,
+     10.28,
+     33.75
+    ]
+   }
+  ]
+ }
+}

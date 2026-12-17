@@ -1,0 +1,17 @@
+dataset_id,name,role,source,version_or_date,license,redistribution,url_or_doi,used_files,n_pairs,n_decisions,split
+A1,Valentine benchmark (ChEMBL assays ac3_av unionable),external reference,Koutras et al. ICDE 2021,Zenodo v1 2021-07-09,CC BY 4.0,yes (with attribution),10.5281/zenodo.5084605,source/target csv + mapping json,1,23,test
+A2,Valentine benchmark (OpenData miller2 ac3_av unionable),external reference,Koutras et al. ICDE 2021,Zenodo v1,CC BY 4.0,yes,10.5281/zenodo.5084605,csv+json,1,51,test
+A3,Valentine benchmark (TPC-DI prospect ac3_av unionable),external reference,Koutras et al. ICDE 2021,Zenodo v1,CC BY 4.0,yes,10.5281/zenodo.5084605,csv+json,1,22,test
+A4,Valentine benchmark (Wikidata Musicians unionable),external reference,Koutras et al. ICDE 2021,Zenodo v1,CC BY 4.0,yes,10.5281/zenodo.5084605,csv+json,1,20,test
+A5,Valentine/Magellan dblp_acm,sanity check,Koutras et al. ICDE 2021,Zenodo v1,CC BY 4.0,yes,10.5281/zenodo.5084605,csv+json,1,5,test
+A6,Valentine/Magellan beeradvo_ratebeer,sanity check,Koutras et al. ICDE 2021,Zenodo v1,CC BY 4.0,yes,10.5281/zenodo.5084605,csv+json,1,5,test
+B1,AI4I 2020 Predictive Maintenance (UCI 601),authentic public industrial schema (simulated data),Matzka 2020,UCI static data.csv (downloaded 2026-12-15),CC BY 4.0,yes,https://archive.ics.uci.edu/dataset/601,data.csv + UCI API metadata,1,10,dev
+B2,Condition monitoring of hydraulic systems (UCI 447),authentic industrial test-rig data,Helwig et al. 2015,UCI zip,CC BY 4.0,yes,https://archive.ics.uci.edu/dataset/447,sensor txt files + documentation.txt,1,6,dev
+B3,Combined Cycle Power Plant (UCI 294),authentic plant data,Tufekci 2014,UCI data.csv,CC BY 4.0,yes,https://archive.ics.uci.edu/dataset/294,data.csv + UCI metadata,1,8,test
+B4,Gas Turbine CO and NOx Emission (UCI 551),authentic plant data,Kaya et al. 2019,UCI data.csv,CC BY 4.0,yes,https://archive.ics.uci.edu/dataset/551,data.csv + UCI metadata,1,10,test
+B5,Condition Based Maintenance of Naval Propulsion Plants (UCI 316),simulator data of a real plant type,Coraddu et al. 2014,UCI zip,CC BY 4.0,yes,https://archive.ics.uci.edu/dataset/316,data.txt + Features.txt,1,9,test
+B6,MetroPT-3 (UCI 791),authentic compressor data,Davari et al. 2021,UCI zip (first 300 rows used),CC BY 4.0,yes,https://archive.ics.uci.edu/dataset/791,csv head + description,1,9,test
+B7,Steel Industry Energy Consumption (UCI 851),authentic plant data,Sathishkumar V E et al. 2021,UCI data.csv,CC BY 4.0,yes,https://archive.ics.uci.edu/dataset/851,data.csv + UCI metadata,1,6,test
+B8,NASA C-MAPSS turbofan FD001,simulated engine data (NASA),Saxena et al. 2008,CMAPSSData.zip (data.nasa.gov legacy),US Government work (public domain),yes,https://data.nasa.gov/docs/legacy/CMAPSSData.zip,train_FD001.txt + Table 2 of paper,1,12,test
+T1,MTConnect Standard 2.7 schema and SysML model,target vocabulary,MTConnect Institute,MTConnectDevices_2.7.xsd; SysML model (master 2026-12-15),Apache-2.0 (schema repo); SysML repo no licence file -> only derived facts (type->unit) used,schema yes; SysML not redistributed,https://github.com/mtconnect/schema,xsd + derived csv,-,-,-
+C,Controlled semantic stress tests (SYNTHETIC),synthetic,this work (scripts/data_prep/generate_dataset_c.py),seeds 1000-1009/2000-2005/3000-3039,MIT (with code),yes,-,generated json,56,439,dev 10 / pilot 6 / test 40

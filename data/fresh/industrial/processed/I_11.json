@@ -1,0 +1,623 @@
+{
+ "pair_id": "I_11",
+ "dataset": "I",
+ "family": "machining_centre_cnc",
+ "split": "fresh",
+ "lexicon": "public-documentation",
+ "provenance": {
+  "dataset": "Large scale machine tool axes heating data (CFAA, UPV/EHU)",
+  "url": "https://doi.org/10.5281/zenodo.16579804",
+  "file": "CNCVariables6to8November2024.xlsx",
+  "licence": "CC-BY-4.0",
+  "documentation": "Zenodo record description (CNC Internal Variable Dataset section)"
+ },
+ "source": {
+  "schema_id": "I_11_source",
+  "role": "source",
+  "family": "machining_centre_cnc",
+  "description": "Large machining centre (RLLLR, SINUMERIK 840D sl) at CFAA, UPV/EHU, axes heating tests 6-8 November 2024, internal CNC variables at 1 Hz, file CNCVariables6to8November2024.xlsx. Documentation (record description, verbatim): CNC Internal Variable Dataset File: CNCVariables6to8November2024.xlsx Complementing the external sensor dataset, this file contains internal diagnostic data collected from the CNC control system and embedded sensors of a SINUMERIK 840D sl machine tool. The data acquisition was performed over the same period (November 6 to 8, 2024) and with a sampling frequency of 1 Hz. The dataset includes 41 columns that represent real-time internal states and physical variables monitored by the control system. It must be noted that each day, readings of this dataset may start or end at different times than the sensor dataset, as consequence of the different switching on and off delays of the equipment used for collecting data, but timestamps and dates are directly comparable. The first two columns, Date and Timestamp, provide temporal information. Date corresponds to the local time in ISO 8601 format (yyyy-mm-dd hh:mm:ss), while Timestamp contains the UNIX epoch time (in seconds), enabling synchronisation with external sources. The remaining columns report on variables associated with the machine's linear and rotary axes (X, Y, Z, A, C), as well as the main spindle. For each axis, the following variables are provided: [Axis]PositionActual (mm or degree depending on axis): current axis position measured by the encoder or optical scale. [Axis]Speed (rpm or mm/min depending on axis): actual axis or spindle speed. [Axis]Load (%): current torque/load as percentage of rated value. [Axis]Power (kW): power consumption estimate for each drive. [Axis]Intensity (A): current drawn by the axis motor. [Axis]Temperature (°C): temperature reading from the internal motor sensor. Global machine state variables are also recorded: ControllerMode (integer): operating mode of the control (e.g. JOG, AUTO, REF). ExecutionState (integer): execution status of the part program (e.g. STOPPED, RUNNING, HOLD). SPActualSpeed (rpm): current spindle rotational speed. SpindleOverride and PathFeedrateOverride (%): real-time override settings for spindle and feed. PathFeedrateActual (mm/min): effective feedrate commanded at each sample. ",
+  "attributes": [
+   {
+    "name": "Date",
+    "datatype": "timestamp",
+    "sample_values": [
+     "2024-11-06 06:53:39.362000",
+     "2024-11-06 06:53:40.362000",
+     "2024-11-06 06:53:41.362000"
+    ]
+   },
+   {
+    "name": "Timestamp",
+    "sample_values": [
+     1730876019.3620002,
+     1730876020.3619998,
+     1730876021.362
+    ],
+    "datatype": "timestamp"
+   },
+   {
+    "name": "AAxisIntensity",
+    "description": "[Axis]Intensity: current drawn by the axis motor.",
+    "unit": "A",
+    "sample_values": [
+     5.5160117149353,
+     7.28592872619629,
+     9.38794326782227
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "AAxisLoad",
+    "description": "[Axis]Load: current torque/load as percentage of rated value.",
+    "unit": "%",
+    "sample_values": [
+     14.7419242858887,
+     19.3198986053467,
+     25.4136085510254
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "AAxisPositionActual",
+    "description": "[Axis]PositionActual: current axis position measured by the encoder or optical scale.",
+    "unit": "mm or degree depending on axis",
+    "sample_values": [
+     -17.10191,
+     -17.10191,
+     -38.12591
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "AAxisPower",
+    "description": "[Axis]Power: power consumption estimate for each drive.",
+    "unit": "kW",
+    "sample_values": [
+     0.0451216138899326,
+     0.0575098358094692,
+     0.0776810571551323
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "AAxisSpeed",
+    "description": "[Axis]Speed: actual axis or spindle speed.",
+    "unit": "rpm or mm/min depending on axis",
+    "sample_values": [
+     -719.999983906746,
+     -719.999983906746,
+     -719.999983906746
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "CAxisIntensity",
+    "description": "[Axis]Intensity: current drawn by the axis motor.",
+    "unit": "A",
+    "sample_values": [
+     0.509123802185059,
+     0.519207298755646,
+     0.499098241329193
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "CAxisLoad",
+    "description": "[Axis]Load: current torque/load as percentage of rated value.",
+    "unit": "%",
+    "sample_values": [
+     0.180456966161728,
+     0.179089412093163,
+     0.179089412093163
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "CAxisPositionActual",
+    "description": "[Axis]PositionActual: current axis position measured by the encoder or optical scale.",
+    "unit": "mm or degree depending on axis",
+    "sample_values": [
+     149.13371,
+     149.13371,
+     149.13371
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "CAxisPower",
+    "description": "[Axis]Power: power consumption estimate for each drive.",
+    "unit": "kW",
+    "sample_values": [
+     -6.83282834756938e-08,
+     7.35878927571321e-07,
+     7.35878927571321e-07
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "CAxisSpeed",
+    "description": "[Axis]Speed: actual axis or spindle speed.",
+    "unit": "rpm or mm/min depending on axis",
+    "sample_values": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "CAxisTemperature",
+    "description": "[Axis]Temperature: temperature reading from the internal motor sensor.",
+    "unit": "°C",
+    "sample_values": [
+     21.3049221038818,
+     21.3049221038818,
+     21.2124996185303
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "ControllerMode",
+    "description": "operating mode of the control (e.g. JOG, AUTO, REF).",
+    "unit": "integer",
+    "sample_values": [
+     0,
+     0,
+     0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "ExecutionState",
+    "description": "execution status of the part program (e.g. STOPPED, RUNNING, HOLD).",
+    "unit": "integer",
+    "sample_values": [
+     3,
+     3,
+     3
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "PathFeedrateActual",
+    "description": "effective feedrate commanded at each sample.",
+    "unit": "mm/min",
+    "sample_values": [
+     367.429129143844,
+     367.429129143844,
+     367.429129143844
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "PathFeedrateOverride",
+    "description": "real-time override settings for spindle and feed.",
+    "unit": "%",
+    "sample_values": [
+     3.99999991059303,
+     3.99999991059303,
+     3.99999991059303
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "SPActualSpeed",
+    "description": "current spindle rotational speed.",
+    "unit": "rpm",
+    "sample_values": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "SPAxisIntensity",
+    "description": "[Axis]Intensity: current drawn by the axis motor.",
+    "unit": "A",
+    "sample_values": [
+     70.4941024780273,
+     70.4941024780273,
+     70.4941024780273
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "SPAxisLoad",
+    "description": "[Axis]Load: current torque/load as percentage of rated value.",
+    "unit": "%",
+    "sample_values": [
+     0.0179522503167391,
+     0.0272554848343134,
+     0.0272554848343134
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "SPAxisPower",
+    "description": "[Axis]Power: power consumption estimate for each drive.",
+    "unit": "kW",
+    "sample_values": [
+     8.76446279107768e-07,
+     8.76446279107768e-07,
+     -1.71683382177434e-06
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "SPAxisTemperature",
+    "description": "[Axis]Temperature: temperature reading from the internal motor sensor.",
+    "unit": "°C",
+    "sample_values": [
+     50.1999969482422,
+     50.1999969482422,
+     50.1999969482422
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "SpindleOverride",
+    "description": "real-time override settings for spindle and feed.",
+    "unit": "%",
+    "sample_values": [
+     100,
+     100,
+     100
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "XAxisIntensity",
+    "description": "[Axis]Intensity: current drawn by the axis motor.",
+    "unit": "A",
+    "sample_values": [
+     0.553904354572296,
+     2.59720325469971,
+     2.70123839378357
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "XAxisLoad",
+    "description": "[Axis]Load: current torque/load as percentage of rated value.",
+    "unit": "%",
+    "sample_values": [
+     0.991596281528473,
+     3.26130509376526,
+     3.36124610900879
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "XAxisPositionActual",
+    "description": "[Axis]PositionActual: current axis position measured by the encoder or optical scale.",
+    "unit": "mm or degree depending on axis",
+    "sample_values": [
+     -1607.83112,
+     -1607.83112,
+     -1616.94944
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "XAxisPower",
+    "description": "[Axis]Power: power consumption estimate for each drive.",
+    "unit": "kW",
+    "sample_values": [
+     1.5836823195059e-06,
+     0.0104270316660404,
+     0.0104270316660404
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "XAxisSpeed",
+    "description": "[Axis]Speed: actual axis or spindle speed.",
+    "unit": "rpm or mm/min depending on axis",
+    "sample_values": [
+     -306.670233145386,
+     -306.670233145386,
+     -306.670233145386
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "XAxisTemperature",
+    "description": "[Axis]Temperature: temperature reading from the internal motor sensor.",
+    "unit": "°C",
+    "sample_values": [
+     20.5999984741211,
+     20.5999984741211,
+     20.5999984741211
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "YAxisIntensity",
+    "description": "[Axis]Intensity: current drawn by the axis motor.",
+    "unit": "A",
+    "sample_values": [
+     7.07302141189575,
+     8.34942626953125,
+     8.33676338195801
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "YAxisLoad",
+    "description": "[Axis]Load: current torque/load as percentage of rated value.",
+    "unit": "%",
+    "sample_values": [
+     8.74713325500488,
+     14.957820892334,
+     14.7883653640747
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "YAxisPositionActual",
+    "description": "[Axis]PositionActual: current axis position measured by the encoder or optical scale.",
+    "unit": "mm or degree depending on axis",
+    "sample_values": [
+     -8.00258,
+     -8.00258,
+     -1.98516
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "YAxisPower",
+    "description": "[Axis]Power: power consumption estimate for each drive.",
+    "unit": "kW",
+    "sample_values": [
+     0.0192258860915899,
+     0.0244430210441351,
+     0.0244430210441351
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "YAxisSpeed",
+    "description": "[Axis]Speed: actual axis or spindle speed.",
+    "unit": "rpm or mm/min depending on axis",
+    "sample_values": [
+     202.379675476462,
+     202.379675476462,
+     202.379675476462
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "YAxisTemperature",
+    "description": "[Axis]Temperature: temperature reading from the internal motor sensor.",
+    "unit": "°C",
+    "sample_values": [
+     19.3999977111816,
+     19.3999977111816,
+     19.3999977111816
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "ZAxisIntensity",
+    "description": "[Axis]Intensity: current drawn by the axis motor.",
+    "unit": "A",
+    "sample_values": [
+     0.752294063568115,
+     0.330972284078598,
+     0.776639103889465
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "ZAxisLoad",
+    "description": "[Axis]Load: current torque/load as percentage of rated value.",
+    "unit": "%",
+    "sample_values": [
+     0.894610106945038,
+     0.763141274452209,
+     1.25074529647827
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "ZAxisPositionActual",
+    "description": "[Axis]PositionActual: current axis position measured by the encoder or optical scale.",
+    "unit": "mm or degree depending on axis",
+    "sample_values": [
+     -15.0,
+     -15.0,
+     -15.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "ZAxisPower",
+    "description": "[Axis]Power: power consumption estimate for each drive.",
+    "unit": "kW",
+    "sample_values": [
+     4.67697390149624e-07,
+     -1.04949697288248e-06,
+     -1.04949697288248e-06
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "ZAxisSpeed",
+    "description": "[Axis]Speed: actual axis or spindle speed.",
+    "unit": "rpm or mm/min depending on axis",
+    "sample_values": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "ZAxisTemperature",
+    "description": "[Axis]Temperature: temperature reading from the internal motor sensor.",
+    "unit": "°C",
+    "sample_values": [
+     20.1999988555908,
+     20.1999988555908,
+     20.1999988555908
+    ],
+    "datatype": "float"
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "I_11_target",
+  "role": "target",
+  "family": "machining_centre_cnc",
+  "description": "MTConnect 2.7 device information model (selection of standard DataItem types by the dataset builder).",
+  "attributes": [
+   {
+    "name": "Xaxis/Position",
+    "category": "SAMPLE",
+    "type": "POSITION",
+    "unit": "MILLIMETER",
+    "datatype": "float",
+    "description": "MTConnect POSITION: point along an axis in a {{term(cartesian coordinate system)}}. Component: linear axis X.",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "Yaxis/Position",
+    "category": "SAMPLE",
+    "type": "POSITION",
+    "unit": "MILLIMETER",
+    "datatype": "float",
+    "description": "MTConnect POSITION: point along an axis in a {{term(cartesian coordinate system)}}. Component: linear axis Y.",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "Zaxis/Position.commanded",
+    "category": "SAMPLE",
+    "type": "POSITION",
+    "unit": "MILLIMETER",
+    "datatype": "float",
+    "description": "MTConnect POSITION: point along an axis in a {{term(cartesian coordinate system)}}. Component: linear axis Z.",
+    "subtype": "COMMANDED"
+   },
+   {
+    "name": "Aaxis/Angle",
+    "category": "SAMPLE",
+    "type": "ANGLE",
+    "unit": "DEGREE",
+    "datatype": "float",
+    "description": "MTConnect ANGLE: angular position. Component: rotary axis A (tilting head).",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "Caxis/Angle",
+    "category": "SAMPLE",
+    "type": "ANGLE",
+    "unit": "DEGREE",
+    "datatype": "float",
+    "description": "MTConnect ANGLE: angular position. Component: rotary axis C (rotary table).",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "Xaxis/AxisFeedrate",
+    "category": "SAMPLE",
+    "type": "AXIS_FEEDRATE",
+    "unit": "MILLIMETER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect AXIS_FEEDRATE: feedrate of a linear axis. Component: linear axis X.",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "Caxis/RotaryVelocity",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: rotary axis C (rotary table).",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "Spindle/RotaryVelocity",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: main spindle (milling head).",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "Path/PathFeedrate",
+    "category": "SAMPLE",
+    "type": "PATH_FEEDRATE",
+    "unit": "MILLIMETER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect PATH_FEEDRATE: feedrate for the axes, or a single axis, associated with a {{block(Path)}} component. Component: controller path.",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "Spindle/Load",
+    "category": "SAMPLE",
+    "type": "LOAD",
+    "unit": "PERCENT",
+    "datatype": "float",
+    "description": "MTConnect LOAD: actual versus the standard rating of a piece of equipment. Component: main spindle drive."
+   },
+   {
+    "name": "Xaxis/Load",
+    "category": "SAMPLE",
+    "type": "LOAD",
+    "unit": "PERCENT",
+    "datatype": "float",
+    "description": "MTConnect LOAD: actual versus the standard rating of a piece of equipment. Component: linear axis X drive."
+   },
+   {
+    "name": "Spindle/Wattage",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: main spindle drive."
+   },
+   {
+    "name": "Xaxis/AmperageAC",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: linear axis X motor."
+   },
+   {
+    "name": "Spindle/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: main spindle motor."
+   },
+   {
+    "name": "Xaxis/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: linear axis X motor."
+   },
+   {
+    "name": "Spindle/Torque",
+    "category": "SAMPLE",
+    "type": "TORQUE",
+    "unit": "NEWTON_METER",
+    "datatype": "float",
+    "description": "MTConnect TORQUE: turning force exerted on an object or by an object. Component: main spindle."
+   },
+   {
+    "name": "Zaxis/Temperature.max",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: linear axis Z motor.",
+    "statistic": "MAXIMUM"
+   }
+  ]
+ }
+}

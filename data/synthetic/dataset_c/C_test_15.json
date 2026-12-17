@@ -1,0 +1,230 @@
+{
+ "pair_id": "C_test_15",
+ "dataset": "C",
+ "family": "furnace",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_15_source",
+  "role": "source",
+  "family": "furnace",
+  "description": "Synthetic furnace telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "load_ts",
+    "datatype": "timestamp",
+    "description": "time the historian received the value",
+    "sample_values": [
+     "2026-03-01T08:01:05",
+     "2026-03-01T08:09:57",
+     "2026-03-01T08:07:28"
+    ]
+   },
+   {
+    "name": "WI-529",
+    "datatype": "float",
+    "description": "load, combustion air fan in %",
+    "sample_values": [
+     61.70938,
+     54.50824,
+     79.78566
+    ]
+   },
+   {
+    "name": "PT-526A",
+    "datatype": "float",
+    "description": "burner pressure, absolute in mbar",
+    "sample_values": [
+     5815.12389,
+     6964.57478,
+     4043.10913
+    ]
+   },
+   {
+    "name": "JQ-528",
+    "datatype": "float",
+    "description": "energy consumption sensed at combustion chamber",
+    "unit": "kJ",
+    "sample_values": [
+     78967.12222,
+     10909.26272,
+     46415.02574
+    ]
+   },
+   {
+    "name": "PT-525G",
+    "datatype": "float",
+    "description": "gage pressure, burner in kPa(g)",
+    "sample_values": [
+     480.18739,
+     595.13248,
+     302.98591
+    ]
+   },
+   {
+    "name": "FT-523",
+    "datatype": "float",
+    "description": "volume flow, combustion air fan in gpm",
+    "sample_values": [
+     70.73381,
+     47.36518,
+     174.8883
+    ]
+   },
+   {
+    "name": "ST-521A",
+    "datatype": "float",
+    "description": "exhaust stack rotational speed, actual",
+    "unit": "1/min",
+    "sample_values": [
+     2019.91874,
+     1942.63687,
+     2767.19083
+    ]
+   },
+   {
+    "name": "Combustion chamber temperature [deg F]",
+    "datatype": "float",
+    "description": "combustion chamber: temperature reading",
+    "sample_values": [
+     170.9451,
+     124.42913,
+     126.73774
+    ]
+   },
+   {
+    "name": "TT-524",
+    "datatype": "float",
+    "description": "temperature, combustion air fan",
+    "sample_values": [
+     70.42178,
+     131.42874,
+     90.40682
+    ]
+   },
+   {
+    "name": "Burner power",
+    "datatype": "float",
+    "description": "power, burner in W",
+    "sample_values": [
+     27786.83337,
+     31225.95587,
+     41232.17063
+    ]
+   },
+   {
+    "name": "ExhaustStackNSp [1/min]",
+    "datatype": "float",
+    "description": "requested rotational speed, exhaust stack",
+    "sample_values": [
+     2030.0,
+     1930.0,
+     2730.0
+    ]
+   },
+   {
+    "name": "MT-530",
+    "datatype": "float",
+    "description": "relative humidity, exhaust stack in %RH",
+    "sample_values": [
+     23.28956,
+     44.33907,
+     56.35316
+    ]
+   },
+   {
+    "name": "FT-527",
+    "datatype": "float",
+    "description": "combustion chamber: volume flow reading",
+    "unit": "m³/h",
+    "sample_values": [
+     6.68985,
+     44.90804,
+     32.91459
+    ]
+   },
+   {
+    "name": "FT-522",
+    "datatype": "float",
+    "description": "combustion air fan: mass flow reading in lb/s",
+    "sample_values": [
+     0.63277,
+     2.6809,
+     1.82411
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_15_target",
+  "role": "target",
+  "family": "furnace",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "Burner/Wattage",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: burner."
+   },
+   {
+    "name": "CombustionAirFan/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: combustion air fan."
+   },
+   {
+    "name": "ExhaustStack/RotaryVelocity.commanded",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: exhaust stack. subType: COMMANDED.",
+    "subtype": "COMMANDED"
+   },
+   {
+    "name": "CombustionChamber/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: combustion chamber."
+   },
+   {
+    "name": "Burner/PressureAbsolute",
+    "category": "SAMPLE",
+    "type": "PRESSURE_ABSOLUTE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE_ABSOLUTE: force per unit area measured relative to a vacuum. Component: burner."
+   },
+   {
+    "name": "Furnace/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: furnace."
+   },
+   {
+    "name": "CombustionChamber/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: combustion chamber."
+   },
+   {
+    "name": "CombustionAirFan/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: combustion air fan."
+   }
+  ]
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "pair_id": "C_test_17",
+ "dataset": "C",
+ "family": "packaging_line",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_17_source",
+  "role": "source",
+  "family": "packaging_line",
+  "description": "Synthetic packaging line telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "ConveyorPosition",
+    "datatype": "float",
+    "description": "position sensed at conveyor",
+    "unit": "cm",
+    "sample_values": [
+     41.4293,
+     38.83682,
+     15.00228
+    ]
+   },
+   {
+    "name": "PT-287",
+    "datatype": "float",
+    "description": "heat sealer absolute pressure reading in bar(a)",
+    "sample_values": [
+     7.18574,
+     8.00475,
+     6.60952
+    ]
+   },
+   {
+    "name": "Heat sealer relative humidity",
+    "datatype": "float",
+    "description": "relative humidity, heat sealer",
+    "unit": "%RH",
+    "sample_values": [
+     64.05266,
+     37.2357,
+     73.18902
+    ]
+   },
+   {
+    "name": "MainDriveVoltage",
+    "datatype": "float",
+    "description": "voltage, main drive",
+    "unit": "volts",
+    "sample_values": [
+     391.33561,
+     416.1867,
+     415.91247
+    ]
+   },
+   {
+    "name": "ConveyorTmp [deg F]",
+    "datatype": "float",
+    "description": "conveyor: temperature reading",
+    "sample_values": [
+     116.2979,
+     77.59552,
+     173.21156
+    ]
+   },
+   {
+    "name": "Film unwinder position",
+    "datatype": "float",
+    "description": "film unwinder: position reading",
+    "unit": "inch",
+    "sample_values": [
+     9.21987,
+     11.22594,
+     2.86536
+    ]
+   },
+   {
+    "name": "machine_no",
+    "datatype": "integer",
+    "description": "sequence counter of the machine, resets every shift",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "ConveyorRuntime",
+    "datatype": "float",
+    "description": "conveyor: operating time reading",
+    "unit": "sec",
+    "sample_values": [
+     1678546.03709,
+     2614962.76448,
+     2500897.46806
+    ]
+   },
+   {
+    "name": "HeatSealerP [MPa]",
+    "datatype": "float",
+    "description": "gage pressure, heat sealer",
+    "sample_values": [
+     0.61725,
+     0.69915,
+     0.55963
+    ]
+   },
+   {
+    "name": "maidri_power [KW]",
+    "datatype": "float",
+    "description": "main drive: power reading",
+    "sample_values": [
+     3.0543,
+     18.94393,
+     26.42325
+    ]
+   },
+   {
+    "name": "WT-288",
+    "datatype": "float",
+    "description": "torque, film unwinder",
+    "sample_values": [
+     122.288,
+     20.37013,
+     139.43336
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_17_target",
+  "role": "target",
+  "family": "packaging_line",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "FilmUnwinder/Torque",
+    "category": "SAMPLE",
+    "type": "TORQUE",
+    "unit": "NEWTON_METER",
+    "datatype": "float",
+    "description": "MTConnect TORQUE: turning force exerted on an object or by an object. Component: film unwinder."
+   },
+   {
+    "name": "Conveyor/Position",
+    "category": "SAMPLE",
+    "type": "POSITION",
+    "unit": "MILLIMETER",
+    "datatype": "float",
+    "description": "MTConnect POSITION: point along an axis in a {{term(cartesian coordinate system)}}. Component: conveyor."
+   },
+   {
+    "name": "Conveyor/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: conveyor."
+   },
+   {
+    "name": "HeatSealer/PressureAbsolute",
+    "category": "SAMPLE",
+    "type": "PRESSURE_ABSOLUTE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE_ABSOLUTE: force per unit area measured relative to a vacuum. Component: heat sealer."
+   },
+   {
+    "name": "MainDrive/AmperageAc",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: main drive."
+   },
+   {
+    "name": "HeatSealer/HumidityRelative",
+    "category": "SAMPLE",
+    "type": "HUMIDITY_RELATIVE",
+    "unit": "PERCENT",
+    "datatype": "float",
+    "description": "MTConnect HUMIDITY_RELATIVE: amount of water vapor present expressed as a percent to reach saturation at the same temperature. Component: heat sealer."
+   },
+   {
+    "name": "Machine/DeviceUuid",
+    "category": "EVENT",
+    "type": "DEVICE_UUID",
+    "datatype": "string",
+    "description": "MTConnect DEVICE_UUID: identifier of another piece of equipment that is temporarily associated with a component of this piece of equipment to perform a particular function. Component: machine."
+   },
+   {
+    "name": "MainDrive/Frequency",
+    "category": "SAMPLE",
+    "type": "FREQUENCY",
+    "unit": "HERTZ",
+    "datatype": "float",
+    "description": "MTConnect FREQUENCY: number of occurrences of a repeating event per unit time. Component: main drive."
+   }
+  ]
+ }
+}

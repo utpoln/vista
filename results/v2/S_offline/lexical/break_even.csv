@@ -1,0 +1,6 @@
+scope,a,b,key,break_even,lo,hi,share_boot_never_cheaper,share_boot_never_worse,note
+S,VISTA v2,Direct proposer,vista_v2-direct,0.49999999999999994,0.3898305084745763,0.6585365853658536,0.0,0.0,A (fewer wrong values) is cheaper for c_w/c_m above the ratio; inf: never; 0: always
+S,VISTA v2,B8 two-valued with repair (v2),vista_v2-b8,1.8,1.3076923076923077,2.999999999999999,0.0,0.0,A (fewer wrong values) is cheaper for c_w/c_m above the ratio; inf: never; 0: always
+S,VISTA v2,VISTA v1,vista_v2-vista_v1,0.0,0.0,inf,0.1303,0.642,A (fewer wrong values) is cheaper for c_w/c_m above the ratio; inf: never; 0: always
+S,B8 two-valued with repair (v2),Direct proposer,b8-direct,0.217391304347826,0.10638297872340424,0.35714285714285704,0.0,0.0,A (fewer wrong values) is cheaper for c_w/c_m above the ratio; inf: never; 0: always
+S,VISTA v1,B8 two-valued with repair (v2),vista_v1-b8,2.0,1.2727272727272727,4.999999999999999,0.0018,0.0,A (fewer wrong values) is cheaper for c_w/c_m above the ratio; inf: never; 0: always

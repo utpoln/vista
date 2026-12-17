@@ -1,0 +1,382 @@
+{
+ "pair_id": "B_hydraulic",
+ "dataset": "B",
+ "family": "hydraulic",
+ "split": "dev",
+ "source": {
+  "schema_id": "B_hydraulic_source",
+  "role": "source",
+  "family": "hydraulic",
+  "description": "Condition monitoring of hydraulic systems (UCI id 447): raw process sensor data of a hydraulic test rig; rows are 60-second load cycles, columns are data points within a cycle.",
+  "attributes": [
+   {
+    "name": "PS1",
+    "datatype": "float",
+    "unit": "bar",
+    "structure": "array[6000]",
+    "description": "Pressure; sampling rate 100 Hz; one row per 60 s load cycle, 6000 values per cycle",
+    "sample_values": [
+     [
+      151.47,
+      151.45,
+      151.52,
+      151.27,
+      150.8,
+      150.69
+     ],
+     [
+      151.11,
+      151.12,
+      151.16,
+      150.92,
+      150.7,
+      150.62
+     ]
+    ],
+    "extra": {
+     "column": "PS1"
+    }
+   },
+   {
+    "name": "PS2",
+    "datatype": "float",
+    "unit": "bar",
+    "structure": "array[6000]",
+    "description": "Pressure; sampling rate 100 Hz; one row per 60 s load cycle, 6000 values per cycle",
+    "sample_values": [
+     [
+      125.5,
+      125.39,
+      125.4,
+      125.03,
+      124.05,
+      123.18
+     ],
+     [
+      125.06,
+      125.08,
+      125.09,
+      124.69,
+      123.84,
+      123.14
+     ]
+    ],
+    "extra": {
+     "column": "PS2"
+    }
+   },
+   {
+    "name": "EPS1",
+    "datatype": "float",
+    "unit": "W",
+    "structure": "array[6000]",
+    "description": "Motor power; sampling rate 100 Hz; one row per 60 s load cycle, 6000 values per cycle",
+    "sample_values": [
+     [
+      2411.6,
+      2411.6,
+      2411.6,
+      2411.6,
+      2411.6,
+      2411.6
+     ],
+     [
+      2409.6,
+      2409.6,
+      2409.6,
+      2409.6,
+      2409.6,
+      2409.6
+     ]
+    ],
+    "extra": {
+     "column": "EPS1"
+    }
+   },
+   {
+    "name": "FS1",
+    "datatype": "float",
+    "unit": "l/min",
+    "structure": "array[600]",
+    "description": "Volume flow; sampling rate 10 Hz; one row per 60 s load cycle, 600 values per cycle",
+    "sample_values": [
+     [
+      8.99,
+      0.77,
+      0.641,
+      0.006,
+      0.0,
+      0.0
+     ],
+     [
+      8.919,
+      0.815,
+      0.709,
+      0.009,
+      0.004,
+      0.0
+     ]
+    ],
+    "extra": {
+     "column": "FS1"
+    }
+   },
+   {
+    "name": "FS2",
+    "datatype": "float",
+    "unit": "l/min",
+    "structure": "array[600]",
+    "description": "Volume flow; sampling rate 10 Hz; one row per 60 s load cycle, 600 values per cycle",
+    "sample_values": [
+     [
+      10.179,
+      10.174,
+      10.151,
+      10.149,
+      10.172,
+      10.176
+     ],
+     [
+      10.408,
+      10.429,
+      10.415,
+      10.418,
+      10.401,
+      10.403
+     ]
+    ],
+    "extra": {
+     "column": "FS2"
+    }
+   },
+   {
+    "name": "TS1",
+    "datatype": "float",
+    "unit": "°C",
+    "structure": "array[60]",
+    "description": "Temperature; sampling rate 1 Hz; one row per 60 s load cycle, 60 values per cycle",
+    "sample_values": [
+     [
+      35.57,
+      35.492,
+      35.469,
+      35.422,
+      35.414,
+      35.32
+     ],
+     [
+      36.156,
+      36.094,
+      35.992,
+      36.008,
+      35.992,
+      35.902
+     ]
+    ],
+    "extra": {
+     "column": "TS1"
+    }
+   },
+   {
+    "name": "TS2",
+    "datatype": "float",
+    "unit": "°C",
+    "structure": "array[60]",
+    "description": "Temperature; sampling rate 1 Hz; one row per 60 s load cycle, 60 values per cycle",
+    "sample_values": [
+     [
+      40.961,
+      40.949,
+      40.965,
+      40.922,
+      40.879,
+      40.879
+     ],
+     [
+      41.258,
+      41.277,
+      41.262,
+      41.223,
+      41.211,
+      41.176
+     ]
+    ],
+    "extra": {
+     "column": "TS2"
+    }
+   },
+   {
+    "name": "VS1",
+    "datatype": "float",
+    "unit": "mm/s",
+    "structure": "array[60]",
+    "description": "Vibration; sampling rate 1 Hz; one row per 60 s load cycle, 60 values per cycle",
+    "sample_values": [
+     [
+      0.604,
+      0.605,
+      0.611,
+      0.603,
+      0.608,
+      0.608
+     ],
+     [
+      0.59,
+      0.61,
+      0.626,
+      0.62,
+      0.623,
+      0.619
+     ]
+    ],
+    "extra": {
+     "column": "VS1"
+    }
+   },
+   {
+    "name": "CE",
+    "datatype": "float",
+    "unit": "%",
+    "structure": "array[60]",
+    "description": "Cooling efficiency (virtual); sampling rate 1 Hz; one row per 60 s load cycle, 60 values per cycle",
+    "sample_values": [
+     [
+      47.202,
+      47.273,
+      47.25,
+      47.332,
+      47.213,
+      47.372
+     ],
+     [
+      29.208,
+      28.822,
+      28.805,
+      28.922,
+      28.591,
+      28.643
+     ]
+    ],
+    "extra": {
+     "column": "CE"
+    }
+   },
+   {
+    "name": "CP",
+    "datatype": "float",
+    "unit": "kW",
+    "structure": "array[60]",
+    "description": "Cooling power (virtual); sampling rate 1 Hz; one row per 60 s load cycle, 60 values per cycle",
+    "sample_values": [
+     [
+      2.184,
+      2.184,
+      2.184,
+      2.185,
+      2.178,
+      2.188
+     ],
+     [
+      1.414,
+      1.384,
+      1.385,
+      1.384,
+      1.382,
+      1.385
+     ]
+    ],
+    "extra": {
+     "column": "CP"
+    }
+   },
+   {
+    "name": "SE",
+    "datatype": "float",
+    "unit": "%",
+    "structure": "array[60]",
+    "description": "Efficiency factor; sampling rate 1 Hz; one row per 60 s load cycle, 60 values per cycle",
+    "sample_values": [
+     [
+      68.039,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      68.264,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "extra": {
+     "column": "SE"
+    }
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "B_hydraulic_target",
+  "role": "target",
+  "family": "hydraulic",
+  "description": "MTConnect 2.7 device information model (researcher-constructed selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "PumpMotor/Wattage.avg",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: Main pump electric motor. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Hydraulic/Flow.avg",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: Hydraulic circuit volume flow. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Hydraulic/Temperature.avg",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: Hydraulic oil. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Cooler/Wattage.avg",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: Cooler. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Hydraulic/Pressure.avg",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: Hydraulic working circuit. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Device/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: Hydraulic test rig."
+   }
+  ]
+ }
+}

@@ -1,0 +1,255 @@
+{
+ "pair_id": "C_test_01",
+ "dataset": "C",
+ "family": "injection_molding",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_01_source",
+  "role": "source",
+  "family": "injection_molding",
+  "description": "Synthetic injection molding telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "BarrelHours",
+    "datatype": "float",
+    "description": "operating time sensed at barrel",
+    "unit": "sec",
+    "sample_values": [
+     1717481.58476,
+     1490944.57141,
+     2303132.35158
+    ]
+   },
+   {
+    "name": "t_meas",
+    "datatype": "timestamp",
+    "description": "timestamp when the value was sampled by the sensor",
+    "sample_values": [
+     "2026-03-01T08:00:01",
+     "2026-03-01T08:01:04",
+     "2026-03-01T08:02:03"
+    ]
+   },
+   {
+    "name": "ScrewDriveTorque",
+    "datatype": "float",
+    "description": "screw drive: torque reading in N.m",
+    "sample_values": [
+     127.86609,
+     72.02747,
+     187.69427
+    ]
+   },
+   {
+    "name": "part_id",
+    "datatype": "string",
+    "description": "serial no. of the part",
+    "sample_values": [
+     "SN-_01-29328",
+     "SN-_01-44057",
+     "SN-_01-56487"
+    ]
+   },
+   {
+    "name": "part_no",
+    "datatype": "integer",
+    "description": "local part number on this line",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "Hydraulic unit current max",
+    "datatype": "float",
+    "description": "hydraulic unit current (1-minute max)",
+    "unit": "amps",
+    "sample_values": [
+     34.52491,
+     15.75323,
+     34.39474
+    ]
+   },
+   {
+    "name": "TT-368",
+    "datatype": "float",
+    "description": "20-point temperature trace per cycle at screw drive",
+    "structure": "array[20]",
+    "unit": "deg C",
+    "sample_values": [
+     [
+      58.1749,
+      58.32109,
+      60.13292,
+      60.84978,
+      61.39763,
+      60.82282
+     ],
+     [
+      40.67701,
+      41.83832,
+      41.8191,
+      42.15679,
+      43.2735,
+      42.88026
+     ]
+    ]
+   },
+   {
+    "name": "PT-366",
+    "datatype": "float",
+    "description": "screw drive pressure, absolute",
+    "unit": "bar(a)",
+    "sample_values": [
+     7.76642,
+     4.37963,
+     7.57297
+    ]
+   },
+   {
+    "name": "ST-367",
+    "datatype": "float",
+    "description": "rotational speed sensed at screw drive",
+    "unit": "1/min",
+    "sample_values": [
+     1608.43124,
+     1265.80302,
+     1146.73804
+    ]
+   },
+   {
+    "name": "HydraulicUnitCurrAvg [amps]",
+    "datatype": "float",
+    "description": "mean current at hydraulic unit across the logging interval",
+    "sample_values": [
+     31.50894,
+     15.11263,
+     32.02484
+    ]
+   },
+   {
+    "name": "ts_ingest",
+    "datatype": "timestamp",
+    "description": "server-side processing timestamp (ETL load)",
+    "sample_values": [
+     "2026-03-01T08:07:52",
+     "2026-03-01T08:06:49",
+     "2026-03-01T08:10:39"
+    ]
+   },
+   {
+    "name": "Hydraulic unit mass [lbs]",
+    "datatype": "float",
+    "description": "mass sensed at hydraulic unit",
+    "sample_values": [
+     205.60463,
+     73.00714,
+     34.47393
+    ]
+   },
+   {
+    "name": "BarrelTemp [degrees Fahrenheit]",
+    "datatype": "float",
+    "description": "temperature, barrel",
+    "sample_values": [
+     83.99184,
+     132.43669,
+     121.44736
+    ]
+   },
+   {
+    "name": "Mold temperature",
+    "datatype": "float",
+    "description": "temperature, mold in °R",
+    "sample_values": [
+     529.11324,
+     606.97561,
+     571.56618
+    ]
+   },
+   {
+    "name": "PT-365",
+    "datatype": "float",
+    "description": "screw drive pressure above ambient",
+    "unit": "MPa",
+    "sample_values": [
+     0.67532,
+     0.33664,
+     0.65597
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_01_target",
+  "role": "target",
+  "family": "injection_molding",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "Mold/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: mold."
+   },
+   {
+    "name": "HydraulicUnit/Mass",
+    "category": "SAMPLE",
+    "type": "MASS",
+    "unit": "KILOGRAM",
+    "datatype": "float",
+    "description": "MTConnect MASS: mass of an object(s) or an amount of material. Component: hydraulic unit."
+   },
+   {
+    "name": "HydraulicUnit/AmperageAc",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: hydraulic unit."
+   },
+   {
+    "name": "Part/PartUniqueId",
+    "category": "EVENT",
+    "type": "PART_UNIQUE_ID",
+    "datatype": "string",
+    "description": "MTConnect PART_UNIQUE_ID: identifier given to a distinguishable, individual part. Component: part."
+   },
+   {
+    "name": "ScrewDrive/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: screw drive."
+   },
+   {
+    "name": "ScrewDrive/Torque",
+    "category": "SAMPLE",
+    "type": "TORQUE",
+    "unit": "NEWTON_METER",
+    "datatype": "float",
+    "description": "MTConnect TORQUE: turning force exerted on an object or by an object. Component: screw drive."
+   },
+   {
+    "name": "ScrewDrive/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: screw drive."
+   },
+   {
+    "name": "InjectionMolding/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: injection molding."
+   }
+  ]
+ }
+}

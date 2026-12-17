@@ -1,0 +1,239 @@
+{
+ "pair_id": "C_test_37",
+ "dataset": "C",
+ "family": "packaging_line",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_37_source",
+  "role": "source",
+  "family": "packaging_line",
+  "description": "Synthetic packaging line telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "Conveyor power",
+    "datatype": "float",
+    "description": "power, conveyor",
+    "unit": "KW",
+    "sample_values": [
+     25.53964,
+     40.89242,
+     27.45564
+    ]
+   },
+   {
+    "name": "Main drive pressure g",
+    "datatype": "float",
+    "description": "main drive pressure above ambient",
+    "unit": "kPa(g)",
+    "sample_values": [
+     509.53331,
+     734.22764,
+     279.47369
+    ]
+   },
+   {
+    "name": "FT-796",
+    "datatype": "float",
+    "description": "volume flow sensed at film unwinder in lpm",
+    "sample_values": [
+     533.91866,
+     646.77983,
+     1173.03626
+    ]
+   },
+   {
+    "name": "JT-795",
+    "datatype": "float",
+    "description": "50-point power trace per cycle at heat sealer in MW",
+    "structure": "array[50]",
+    "sample_values": [
+     [
+      0.00552,
+      0.00566,
+      0.0057,
+      0.0056,
+      0.0057,
+      0.0058
+     ],
+     [
+      0.04276,
+      0.04343,
+      0.04345,
+      0.0425,
+      0.04354,
+      0.04445
+     ]
+    ]
+   },
+   {
+    "name": "WI-797",
+    "datatype": "float",
+    "description": "heat sealer: load reading",
+    "unit": "pct",
+    "sample_values": [
+     44.43004,
+     57.49425,
+     62.25699
+    ]
+   },
+   {
+    "name": "JQ-794",
+    "datatype": "float",
+    "description": "energy consumption sensed at conveyor",
+    "unit": "kW·h",
+    "sample_values": [
+     22.36145,
+     3.4967,
+     13.06521
+    ]
+   },
+   {
+    "name": "MainDriveWt [lbs]",
+    "datatype": "float",
+    "description": "main drive: mass reading",
+    "sample_values": [
+     199.71498,
+     101.40607,
+     108.52678
+    ]
+   },
+   {
+    "name": "asset_seq",
+    "datatype": "integer",
+    "description": "sequence counter of the asset, resets every shift",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "MainDriveT [F]",
+    "datatype": "float",
+    "description": "main drive: temperature reading",
+    "sample_values": [
+     173.98126,
+     77.58793,
+     164.609
+    ]
+   },
+   {
+    "name": "MainDriveCurrAvg",
+    "datatype": "float",
+    "description": "current at main drive, averaged per 10 s window in mA",
+    "sample_values": [
+     30503.82737,
+     14108.45958,
+     21823.63072
+    ]
+   },
+   {
+    "name": "heasea_hours",
+    "datatype": "float",
+    "description": "heat sealer: operating time reading",
+    "unit": "hrs",
+    "sample_values": [
+     753.35407,
+     619.56564,
+     564.32512
+    ]
+   },
+   {
+    "name": "received_at",
+    "datatype": "timestamp",
+    "description": "server-side processing timestamp (ETL load)",
+    "sample_values": [
+     "2026-03-01T08:09:04",
+     "2026-03-01T08:06:18",
+     "2026-03-01T08:05:55"
+    ]
+   },
+   {
+    "name": "ConveyorP",
+    "datatype": "float",
+    "description": "power sensed at conveyor",
+    "unit": "MW",
+    "sample_values": [
+     0.02554,
+     0.04089,
+     0.02746
+    ]
+   },
+   {
+    "name": "Main drive current max",
+    "datatype": "float",
+    "description": "main drive current (1-minute max) in mA",
+    "sample_values": [
+     33122.61618,
+     15205.33758,
+     22767.27656
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_37_target",
+  "role": "target",
+  "family": "packaging_line",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "PackagingLine/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: packaging line."
+   },
+   {
+    "name": "HeatSealer/Wattage.average",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: heat sealer. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "MainDrive/AmperageAc.average",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: main drive. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Asset/DeviceUuid",
+    "category": "EVENT",
+    "type": "DEVICE_UUID",
+    "datatype": "string",
+    "description": "MTConnect DEVICE_UUID: identifier of another piece of equipment that is temporarily associated with a component of this piece of equipment to perform a particular function. Component: asset."
+   },
+   {
+    "name": "Conveyor/Wattage",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: conveyor."
+   },
+   {
+    "name": "MainDrive/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: main drive."
+   },
+   {
+    "name": "MainDrive/PressureAbsolute",
+    "category": "SAMPLE",
+    "type": "PRESSURE_ABSOLUTE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE_ABSOLUTE: force per unit area measured relative to a vacuum. Component: main drive."
+   }
+  ]
+ }
+}

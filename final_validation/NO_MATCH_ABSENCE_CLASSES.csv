@@ -1,0 +1,33 @@
+pair_id,target,absence_class,provider_column,provider_nonempty_values,provider_rows,evidence
+I_01,Motor/Temperature.max,naturally_absent,,,,skab/README.md
+I_01,Pump/RotaryVelocity,naturally_absent,,,,final_validation/MISSING_REFERENCE_EVIDENCE_AUDIT.md
+I_01,Motor/Wattage,naturally_absent,,,,final_validation/MISSING_REFERENCE_EVIDENCE_AUDIT.md
+I_02,Pump/Acceleration.rms,naturally_absent,,,,cira_pump/README.md
+I_02,Pump/Flow,naturally_absent,,,,final_validation/MISSING_REFERENCE_EVIDENCE_AUDIT.md
+I_02,Motor/AmperageAC,naturally_absent,,,,final_validation/MISSING_REFERENCE_EVIDENCE_AUDIT.md
+I_03,Turbine/Wattage.max,deliberately_withheld,"Power, Maximum (kW)",26009,26064,final_validation/MISSING_REFERENCE_EVIDENCE_AUDIT.md
+I_03,Rotor/RotaryVelocity.max,deliberately_withheld,"Rotor speed, Max (RPM)",26009,26064,final_validation/MISSING_REFERENCE_EVIDENCE_AUDIT.md
+I_03,Rotor/Torque,naturally_absent,,,,final_validation/MISSING_REFERENCE_EVIDENCE_AUDIT.md
+I_03,Gearbox/Acceleration,naturally_absent,,,,final_validation/MISSING_REFERENCE_EVIDENCE_AUDIT.md
+I_04,Meter/PowerFactor,documented_but_empty,Grid Meter Power factor (tanphi),0,289152,final_validation/MISSING_REFERENCE_EVIDENCE_AUDIT.md
+I_04,Meter/AccumulatedTime,documented_but_empty,Equivalent Full Load Hours (s),0,289152,final_validation/MISSING_REFERENCE_EVIDENCE_AUDIT.md
+I_04,Meter/VoltageAC,naturally_absent,,,,final_validation/MISSING_REFERENCE_EVIDENCE_AUDIT.md
+I_04,Meter/AmperageAC,naturally_absent,,,,final_validation/MISSING_REFERENCE_EVIDENCE_AUDIT.md
+I_04,Meter/Frequency,naturally_absent,,,,final_validation/MISSING_REFERENCE_EVIDENCE_AUDIT.md
+I_04,Meter/VoltAmpereReactive,naturally_absent,,,,final_validation/MISSING_REFERENCE_EVIDENCE_AUDIT.md
+I_05,SupplyAir/Pressure,naturally_absent,,,,final_validation/MISSING_REFERENCE_EVIDENCE_AUDIT.md
+I_05,SupplyFan/AmperageAC,naturally_absent,,,,final_validation/MISSING_REFERENCE_EVIDENCE_AUDIT.md
+I_06,PhaseC/AmperageAC,deliberately_withheld,GMS Current L3 (A),267653,287897,final_validation/MISSING_REFERENCE_EVIDENCE_AUDIT.md
+I_06,Meter/AccumulatedTime,documented_but_empty,Equivalent Full Load Hours (s),0,287897,final_validation/MISSING_REFERENCE_EVIDENCE_AUDIT.md
+I_06,Meter/AmperageDC,naturally_absent,,,,final_validation/MISSING_REFERENCE_EVIDENCE_AUDIT.md
+I_07,ProductionChoke/Temperature.upstream,documented_but_empty,T-MON-CKP,0,21474,final_validation/MISSING_REFERENCE_EVIDENCE_AUDIT.md
+I_07,ProductionChoke/Openness,documented_but_empty,ABER-CKP,0,21474,final_validation/MISSING_REFERENCE_EVIDENCE_AUDIT.md
+I_07,GasLiftChoke/Openness,documented_but_empty,ABER-CKGL,0,21474,final_validation/MISSING_REFERENCE_EVIDENCE_AUDIT.md
+I_07,ServicePump/Flow,documented_but_empty,QBS,0,21474,final_validation/MISSING_REFERENCE_EVIDENCE_AUDIT.md
+I_10,HotWaterCirculation/Temperature,naturally_absent,,,,final_validation/MISSING_REFERENCE_EVIDENCE_AUDIT.md
+I_11,Zaxis/Position.commanded,naturally_absent,,,,cfaa_machine_tool/zenodo_record.json
+I_11,Spindle/Torque,naturally_absent,,,,cfaa_machine_tool/zenodo_record.json
+I_11,Zaxis/Temperature.max,naturally_absent,,,,final_validation/MISSING_REFERENCE_EVIDENCE_AUDIT.md
+I_12,SolarField/Temperature.max,naturally_absent,,,,final_validation/MISSING_REFERENCE_EVIDENCE_AUDIT.md
+I_12,SolarField/Pressure,naturally_absent,,,,final_validation/MISSING_REFERENCE_EVIDENCE_AUDIT.md
+I_12,Pump/AmperageAC,naturally_absent,,,,final_validation/MISSING_REFERENCE_EVIDENCE_AUDIT.md

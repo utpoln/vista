@@ -1,0 +1,232 @@
+{
+ "pair_id": "C_test_26",
+ "dataset": "C",
+ "family": "injection_molding",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_26_source",
+  "role": "source",
+  "family": "injection_molding",
+  "description": "Synthetic injection molding telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "ST-274",
+    "datatype": "float",
+    "description": "rotational speed sensed at barrel in 1/min",
+    "sample_values": [
+     826.76749,
+     1738.85485,
+     544.01508
+    ]
+   },
+   {
+    "name": "ts_ingest",
+    "datatype": "timestamp",
+    "description": "time the historian received the value",
+    "sample_values": [
+     "2026-03-01T08:06:10",
+     "2026-03-01T08:02:19",
+     "2026-03-01T08:08:40"
+    ]
+   },
+   {
+    "name": "HydraulicUnitPos",
+    "datatype": "float",
+    "description": "hydraulic unit: position reading",
+    "unit": "cm",
+    "sample_values": [
+     22.84483,
+     0.36908,
+     30.38805
+    ]
+   },
+   {
+    "name": "WT-271",
+    "datatype": "float",
+    "description": "torque sensed at barrel",
+    "sample_values": [
+     56.01771,
+     161.32039,
+     173.53331
+    ]
+   },
+   {
+    "name": "MachineNumber",
+    "datatype": "integer",
+    "description": "sequence counter of the machine, resets every shift",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "BarrelF",
+    "datatype": "float",
+    "description": "barrel: feed rate reading",
+    "unit": "mm/s",
+    "sample_values": [
+     6.32398,
+     34.57664,
+     30.44238
+    ]
+   },
+   {
+    "name": "WT-273",
+    "datatype": "float",
+    "description": "mass sensed at screw drive",
+    "unit": "lbs",
+    "sample_values": [
+     219.86049,
+     79.00864,
+     31.00932
+    ]
+   },
+   {
+    "name": "hyduni_temp_sp [C]",
+    "datatype": "float",
+    "description": "requested temperature, hydraulic unit",
+    "sample_values": [
+     51.0,
+     39.0,
+     48.0
+    ]
+   },
+   {
+    "name": "IT-270",
+    "datatype": "float",
+    "description": "hydraulic unit: current reading",
+    "unit": "A",
+    "sample_values": [
+     29.0356,
+     32.52049,
+     3.13884
+    ]
+   },
+   {
+    "name": "machine_uid",
+    "datatype": "string",
+    "description": "globally unique identifier (GUID) of the machine",
+    "sample_values": [
+     "ac23c889-dccd-4c03-ac00-916c0d36db28",
+     "2f06bae8-199b-45ea-a7e1-1319a1fa8812",
+     "d0acd2a5-a15c-4a2b-a13d-0b50bc628c79"
+    ]
+   },
+   {
+    "name": "Barrel pressure [PSI]",
+    "datatype": "float",
+    "description": "barrel pressure above ambient",
+    "sample_values": [
+     30.00546,
+     30.38184,
+     69.31427
+    ]
+   },
+   {
+    "name": "hyduni_t_act",
+    "datatype": "float",
+    "description": "physical temperature of hydraulic unit",
+    "unit": "C",
+    "sample_values": [
+     49.71544,
+     39.14444,
+     47.48424
+    ]
+   },
+   {
+    "name": "ET-269",
+    "datatype": "float",
+    "description": "hydraulic unit: voltage reading",
+    "unit": "volts",
+    "sample_values": [
+     406.26771,
+     407.42729,
+     386.0674
+    ]
+   },
+   {
+    "name": "Screw drive feed rate",
+    "datatype": "float",
+    "description": "feed rate sensed at screw drive in m/min",
+    "sample_values": [
+     1.37028,
+     1.70273,
+     1.49008
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_26_target",
+  "role": "target",
+  "family": "injection_molding",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "HydraulicUnit/Temperature.actual",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: hydraulic unit. subType: ACTUAL.",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "Machine/DeviceUuid",
+    "category": "EVENT",
+    "type": "DEVICE_UUID",
+    "datatype": "string",
+    "description": "MTConnect DEVICE_UUID: identifier of another piece of equipment that is temporarily associated with a component of this piece of equipment to perform a particular function. Component: machine."
+   },
+   {
+    "name": "ScrewDrive/Mass",
+    "category": "SAMPLE",
+    "type": "MASS",
+    "unit": "KILOGRAM",
+    "datatype": "float",
+    "description": "MTConnect MASS: mass of an object(s) or an amount of material. Component: screw drive."
+   },
+   {
+    "name": "Barrel/PathFeedrate",
+    "category": "SAMPLE",
+    "type": "PATH_FEEDRATE",
+    "unit": "MILLIMETER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect PATH_FEEDRATE: feedrate for the axes, or a single axis, associated with a {{block(Path)}} component. Component: barrel."
+   },
+   {
+    "name": "Barrel/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: barrel."
+   },
+   {
+    "name": "HydraulicUnit/AmperageAc",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: hydraulic unit."
+   },
+   {
+    "name": "InjectionMolding/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: injection molding."
+   },
+   {
+    "name": "Barrel/Torque",
+    "category": "SAMPLE",
+    "type": "TORQUE",
+    "unit": "NEWTON_METER",
+    "datatype": "float",
+    "description": "MTConnect TORQUE: turning force exerted on an object or by an object. Component: barrel."
+   }
+  ]
+ }
+}

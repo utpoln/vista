@@ -1,0 +1,7 @@
+pair_id,family,n_source,n_target,n_matches
+A_chembl,chembl,23,23,23
+A_opendata,opendata,51,51,51
+A_tpcdi,tpcdi,22,22,22
+A_wikidata,wikidata,20,20,20
+A_magellan_dblp_acm,magellan_dblp_acm,5,5,5
+A_magellan_beer,magellan_beer,5,5,5

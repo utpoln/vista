@@ -1,0 +1,184 @@
+{
+ "pair_id": "F_magellan_itunes_amazon",
+ "dataset": "F",
+ "family": "magellan_itunes_amazon",
+ "split": "fresh",
+ "source": {
+  "schema_id": "F_magellan_itunes_amazon_source",
+  "role": "source",
+  "family": "magellan_itunes_amazon",
+  "description": null,
+  "attributes": [
+   {
+    "name": "id",
+    "datatype": "string",
+    "sample_values": [
+     "0",
+     "1",
+     "2"
+    ]
+   },
+   {
+    "name": "Song_Name",
+    "datatype": "string",
+    "sample_values": [
+     "Runaway Train",
+     "Track 14",
+     "Lips Are Movin"
+    ]
+   },
+   {
+    "name": "Artist_Name",
+    "datatype": "string",
+    "sample_values": [
+     "Cam",
+     "Omi",
+     "Meghan Trainor"
+    ]
+   },
+   {
+    "name": "Album_Name",
+    "datatype": "string",
+    "sample_values": [
+     "Welcome to Cam Country - EP",
+     "Me 4 U",
+     "Title"
+    ]
+   },
+   {
+    "name": "Genre",
+    "datatype": "string",
+    "sample_values": [
+     "Country , Music , Contemporary Country , Honky Tonk",
+     "Pop/Rock , Music , Pop , Dance , R&B / Soul",
+     "Pop , Music , Pop/Rock , Dance , Rock , Teen Pop"
+    ]
+   },
+   {
+    "name": "Price",
+    "datatype": "string",
+    "sample_values": [
+     "$ 0.99",
+     "Album Only",
+     "$ 1.29"
+    ]
+   },
+   {
+    "name": "CopyRight",
+    "datatype": "string",
+    "sample_values": [
+     "2015 Sony Music Entertainment",
+     "2015 Ultra Records , LLC under exclusive license to Columbia",
+     "2014 , 2015 Epic Records , a division of Sony Music Entertai"
+    ]
+   },
+   {
+    "name": "Time",
+    "datatype": "string",
+    "sample_values": [
+     "3:01",
+     "3:41",
+     "3:01"
+    ]
+   },
+   {
+    "name": "Released",
+    "datatype": "string",
+    "sample_values": [
+     "31-Mar-15",
+     "9-Jan-15",
+     "24-Nov-14"
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "F_magellan_itunes_amazon_target",
+  "role": "target",
+  "family": "magellan_itunes_amazon",
+  "description": null,
+  "attributes": [
+   {
+    "name": "id",
+    "datatype": "integer",
+    "sample_values": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "name": "Song_Name",
+    "datatype": "string",
+    "sample_values": [
+     "Saxophone Stomp [ Explicit ]",
+     "I Wan na Mingle [ feat . Pusher ]",
+     "Lytah"
+    ]
+   },
+   {
+    "name": "Artist_Name",
+    "datatype": "string",
+    "sample_values": [
+     "Rusko",
+     "Rusko",
+     "Rusko"
+    ]
+   },
+   {
+    "name": "Album_Name",
+    "datatype": "string",
+    "sample_values": [
+     "! ( Volume 2 ) [ Explicit ]",
+     "! ( Volume 2 ) [ Explicit ]",
+     "! ( Volume 2 ) [ Explicit ]"
+    ]
+   },
+   {
+    "name": "Genre",
+    "datatype": "string",
+    "sample_values": [
+     "Dance & Electronic , Dubstep",
+     "Dance & Electronic , Dubstep",
+     "Dance & Electronic , Dubstep"
+    ]
+   },
+   {
+    "name": "Price",
+    "datatype": "string",
+    "sample_values": [
+     "$ 1.29",
+     "$ 1.29",
+     "$ 1.29"
+    ]
+   },
+   {
+    "name": "CopyRight",
+    "datatype": "string",
+    "sample_values": [
+     "( C ) 2014 FMLY Under Exclusive License To Universal Music C",
+     "( C ) 2014 FMLY Under Exclusive License To Universal Music C",
+     "( C ) 2014 FMLY Under Exclusive License To Universal Music C"
+    ]
+   },
+   {
+    "name": "Time",
+    "datatype": "string",
+    "sample_values": [
+     "3:20",
+     "2:36",
+     "3:48"
+    ]
+   },
+   {
+    "name": "Released",
+    "datatype": "string",
+    "sample_values": [
+     "September 16 , 2014",
+     "September 16 , 2014",
+     "September 16 , 2014"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,524 @@
+{
+ "pair_id": "I_03",
+ "dataset": "I",
+ "family": "wind_turbine",
+ "split": "fresh",
+ "lexicon": "public-documentation",
+ "provenance": {
+  "dataset": "Kelmarsh wind farm data (Cubico)",
+  "url": "https://doi.org/10.5281/zenodo.5841834",
+  "file": "Kelmarsh_SCADA_2021_3087.zip / Turbine_Data_Kelmarsh_1_*.csv (27 of 464 columns, fixed list KEL_COLS)",
+  "licence": "CC-BY-4.0",
+  "documentation": "file header, Kelmarsh_WT_dataSignalMapping.csv, record description"
+ },
+ "source": {
+  "schema_id": "I_03_source",
+  "role": "source",
+  "family": "wind_turbine",
+  "description": "Kelmarsh wind farm, turbine Kelmarsh 1 (Senvion MM92), 10-minute SCADA export 2021 (Greenbyte). File header:  This file was exported by Greenbyte at 2022-01-27 22:10:22. Please see https://www.greenbyte.com for more information about Greenbyte. Turbine: Kelmarsh 1 Turbine type: Senvion MM92 Time zone: UTC Time interval: 2021-01-01 00:00:00 - 2021-07-01 00:00:00 (181 days) Data that is missing or is erroneous has been marked with the value \"NaN\"  | Record description (Zenodo, verbatim excerpt):  This dataset contains: A kmz file for Kelmarsh wind farm in the UK (for opening in e.g. Google Earth ) Static data including turbine coordinates and turbine details (rated power, rotor diameter, hub height, etc.) 10-minute SCADA and events data from the 6 Senvion MM92&#39;s at Kelmarsh wind farm, grouped by year from 2016 to mid-2021, which was extracted from our secondary SCADA system (Greenbyte). Note not all sign | Per-signal documentation: Kelmarsh_WT_dataSignalMapping.csv (Greenbyte title, manufacturer title, unit).",
+  "attributes": [
+   {
+    "name": "Date and time",
+    "sample_values": [
+     "2021-01-01 17:00:00",
+     "2021-01-01 17:10:00",
+     "2021-01-01 17:20:00"
+    ],
+    "datatype": "timestamp"
+   },
+   {
+    "name": "Wind speed (m/s)",
+    "description": "Wind speed (Greenbyte signal 'Wind speed', ID 1)",
+    "unit": "m/s",
+    "sample_values": [
+     7.156797337532043,
+     6.828296756744384,
+     7.457509732246399
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "Wind speed, Standard deviation (m/s)",
+    "description": "Wind speed (Greenbyte signal 'Wind speed', ID 1)",
+    "unit": "m/s",
+    "sample_values": [
+     1.1109809830397872,
+     1.0033879347787582,
+     0.7960152508214519
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "Wind speed, Maximum (m/s)",
+    "description": "Wind speed (Greenbyte signal 'Wind speed', ID 1)",
+    "unit": "m/s",
+    "sample_values": [
+     9.19072723388672,
+     9.01809692382813,
+     8.77232837677002
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "Wind direction (°)",
+    "description": "Wind direction (Greenbyte signal 'Wind direction', ID 2)",
+    "unit": "deg",
+    "sample_values": [
+     342.0208444014646,
+     347.81916255457566,
+     344.95620139849876
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "Nacelle position (°)",
+    "description": "Nacelle orientation (Greenbyte signal 'Nacelle position', ID 3)",
+    "unit": "deg",
+    "sample_values": [
+     342.99963378906295,
+     342.99963378906295,
+     342.99963378906295
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "Energy Export (kWh)",
+    "description": "Entire active energy generation (Greenbyte signal 'Energy Export', ID 4)",
+    "unit": "kWh",
+    "sample_values": [
+     100.0,
+     113.0,
+     152.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "Energy Export counter (kWh)",
+    "sample_values": [
+     26505853.0,
+     26505966.0,
+     26506118.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "Power (kW)",
+    "description": "Actual value of active power (Greenbyte signal 'Power', ID 5)",
+    "unit": "kWh",
+    "sample_values": [
+     706.923391723633,
+     697.6020416259769,
+     789.3036773681642
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "Turbine Power setpoint (kW)",
+    "description": "Actual P setpoint (Greenbyte signal 'Turbine Power setpoint', ID 1702)",
+    "unit": "kW",
+    "sample_values": [
+     1198.9692138671885,
+     1737.8814941406258,
+     1740.145764160157
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "Power factor (cosphi)",
+    "description": "Power  factor (Greenbyte signal 'Power factor (cosphi)', ID 6)",
+    "sample_values": [
+     -0.9318639129400254,
+     -0.9368775963783265,
+     -0.9433702558279038
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "Reactive power (kvar)",
+    "description": "Actual value of reactive power (Greenbyte signal 'Reactive power', ID 7)",
+    "unit": "kvar",
+    "sample_values": [
+     -244.31461029052736,
+     -242.9290649414062,
+     -264.2869102478029
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "Front bearing temperature (°C)",
+    "description": "Axle bearing temperature 1 (Greenbyte signal 'Front bearing temperature', ID 9)",
+    "unit": "degC",
+    "sample_values": [
+     61.00499935150145,
+     73.26499977111817,
+     72.64750022888184
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "Rear bearing temperature (°C)",
+    "description": "Axle bearing temperature 2 (Greenbyte signal 'Rear bearing temperature', ID 10)",
+    "unit": "degC",
+    "sample_values": [
+     45.930000305175774,
+     54.65500011444091,
+     58.75499954223633
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "Nacelle ambient temperature (°C)",
+    "description": "Outdoor temp. nacelle (Greenbyte signal 'Nacelle ambient temperature', ID 24)",
+    "unit": "degC",
+    "sample_values": [
+     3.8775000214576716,
+     3.8775000333786003,
+     3.8674999833106996
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "Nacelle temperature (°C)",
+    "description": "Inside temperature nacelle (Greenbyte signal 'Nacelle temperature', ID 25)",
+    "unit": "degC",
+    "sample_values": [
+     6.242499971389771,
+     7.234999966621399,
+     6.485000014305115
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "Gear oil temperature (°C)",
+    "description": "Gear oil temperature (Greenbyte signal 'Gear oil temperature', ID 178)",
+    "unit": "degC",
+    "sample_values": [
+     20.645000171661383,
+     25.40000009536744,
+     27.2550000190735
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "Gear oil inlet temperature (°C)",
+    "description": "Temp. gearb. inlet 1s (Greenbyte signal 'Gear oil inlet temperature', ID 117)",
+    "unit": "degC",
+    "sample_values": [
+     18.462500095367446,
+     23.290000152587904,
+     10.427499866485594
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "Generator bearing front temperature (°C)",
+    "description": "Temperature of bearing 1 (Greenbyte signal 'Generator bearing front temperature', ID 119)",
+    "unit": "degC",
+    "sample_values": [
+     27.152499771118165,
+     36.26000003814696,
+     40.732500076293945
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "Rotor speed (RPM)",
+    "description": "Value of rotor speed (Greenbyte signal 'Rotor speed', ID 54)",
+    "unit": "RPM",
+    "sample_values": [
+     11.830532804131515,
+     12.739072993397716,
+     13.200904861092559
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "Generator RPM (RPM)",
+    "description": "Generator speed (Greenbyte signal 'Generator RPM', ID 86)",
+    "unit": "RPM",
+    "sample_values": [
+     1407.8764743804936,
+     1511.0417976379397,
+     1566.8808059692387
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "Gear oil inlet pressure (bar)",
+    "description": "Pressure gearb.inlet 1s (Greenbyte signal 'Gear oil inlet pressure', ID 317)",
+    "unit": "bar",
+    "sample_values": [
+     204.5484123229982,
+     166.31799850463872,
+     210.23636016845708
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "Grid frequency (Hz)",
+    "description": "Frequency (Greenbyte signal 'Grid frequency', ID 85)",
+    "unit": "Hz",
+    "sample_values": [
+     49.96789493560791,
+     49.94297504425048,
+     49.98656444549561
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "Grid voltage (V)",
+    "description": "Line voltage (Greenbyte signal 'Grid voltage', ID 298)",
+    "unit": "V",
+    "sample_values": [
+     403.6208297729493,
+     403.89561462402355,
+     404.15948333740243
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "Voltage L1 / U (V)",
+    "description": "Phase A voltage (Greenbyte signal 'Voltage L1 / U', ID 46)",
+    "unit": "V",
+    "sample_values": [
+     403.169548034668,
+     403.5188964843752,
+     403.8158950805663
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "Current L1 / U (A)",
+    "description": "Phase A current (Greenbyte signal 'Current L1 / U', ID 49)",
+    "unit": "A",
+    "sample_values": [
+     612.3715011596681,
+     607.81474609375,
+     693.2327453613282
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "Blade angle (pitch position) A (°)",
+    "description": "Pitch angle for blade 1 (Greenbyte signal 'Blade angle (pitch position) A', ID 80)",
+    "unit": "deg",
+    "sample_values": [
+     1.0155000058934092,
+     0.0,
+     0.0
+    ],
+    "datatype": "float"
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "I_03_target",
+  "role": "target",
+  "family": "wind_turbine",
+  "description": "MTConnect 2.7 device information model (selection of standard DataItem types by the dataset builder).",
+  "attributes": [
+   {
+    "name": "Turbine/Wattage",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: wind turbine (active power output).",
+    "subtype": "ACTUAL",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Turbine/Wattage.target",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: wind turbine (active power output).",
+    "subtype": "TARGET"
+   },
+   {
+    "name": "Turbine/Wattage.max",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: wind turbine (active power output).",
+    "statistic": "MAXIMUM"
+   },
+   {
+    "name": "Turbine/ElectricalEnergy",
+    "category": "SAMPLE",
+    "type": "ELECTRICAL_ENERGY",
+    "unit": "WATT_SECOND",
+    "datatype": "float",
+    "description": "MTConnect ELECTRICAL_ENERGY: {{block(Wattage)}} used or generated by a component over an interval of time. Component: wind turbine (energy exported in the reporting interval)."
+   },
+   {
+    "name": "Turbine/PowerFactor",
+    "category": "SAMPLE",
+    "type": "POWER_FACTOR",
+    "unit": "PERCENT",
+    "datatype": "float",
+    "description": "MTConnect POWER_FACTOR: ratio of real power flowing to a load to the apparent power in that AC circuit. Component: wind turbine grid connection."
+   },
+   {
+    "name": "Turbine/VoltAmpereReactive",
+    "category": "SAMPLE",
+    "type": "VOLT_AMPERE_REACTIVE",
+    "unit": "VOLT_AMPERE_REACTIVE",
+    "datatype": "float",
+    "description": "MTConnect VOLT_AMPERE_REACTIVE: reactive power in an AC electrical circuit (commonly referred to as VAR) in volt-ampere-reactive. Component: wind turbine grid connection."
+   },
+   {
+    "name": "Grid/Frequency",
+    "category": "SAMPLE",
+    "type": "FREQUENCY",
+    "unit": "HERTZ",
+    "datatype": "float",
+    "description": "MTConnect FREQUENCY: number of occurrences of a repeating event per unit time. Component: wind turbine grid connection."
+   },
+   {
+    "name": "Grid/VoltageAC",
+    "category": "SAMPLE",
+    "type": "VOLTAGE_AC",
+    "unit": "VOLT",
+    "datatype": "float",
+    "description": "MTConnect VOLTAGE_AC: electrical potential between two points in an electrical circuit in which the current periodically reverses direction. Component: wind turbine grid connection (line voltage)."
+   },
+   {
+    "name": "PhaseA/VoltageAC",
+    "category": "SAMPLE",
+    "type": "VOLTAGE_AC",
+    "unit": "VOLT",
+    "datatype": "float",
+    "description": "MTConnect VOLTAGE_AC: electrical potential between two points in an electrical circuit in which the current periodically reverses direction. Component: wind turbine grid connection, phase A."
+   },
+   {
+    "name": "PhaseA/AmperageAC",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: wind turbine grid connection, phase A."
+   },
+   {
+    "name": "Rotor/RotaryVelocity",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: rotor (main shaft).",
+    "subtype": "ACTUAL",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Generator/RotaryVelocity",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: generator shaft.",
+    "subtype": "ACTUAL",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Rotor/RotaryVelocity.max",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: rotor (main shaft).",
+    "subtype": "ACTUAL",
+    "statistic": "MAXIMUM"
+   },
+   {
+    "name": "Gearbox/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: gearbox lubrication oil inlet."
+   },
+   {
+    "name": "Gearbox/PressureAbsolute",
+    "category": "SAMPLE",
+    "type": "PRESSURE_ABSOLUTE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE_ABSOLUTE: force per unit area measured relative to a vacuum. Component: gearbox lubrication oil inlet."
+   },
+   {
+    "name": "Gearbox/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: gearbox lubrication oil sump."
+   },
+   {
+    "name": "MainBearing/Temperature.front",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: main (rotor axle) bearing, front."
+   },
+   {
+    "name": "MainBearing/Temperature.rear",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: main (rotor axle) bearing, rear."
+   },
+   {
+    "name": "Nacelle/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: nacelle interior."
+   },
+   {
+    "name": "Environment/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: outdoor air at the nacelle."
+   },
+   {
+    "name": "Blade/Angle",
+    "category": "SAMPLE",
+    "type": "ANGLE",
+    "unit": "DEGREE",
+    "datatype": "float",
+    "description": "MTConnect ANGLE: angular position. Component: rotor blade 1 (pitch)."
+   },
+   {
+    "name": "Nacelle/Angle",
+    "category": "SAMPLE",
+    "type": "ANGLE",
+    "unit": "DEGREE",
+    "datatype": "float",
+    "description": "MTConnect ANGLE: angular position. Component: nacelle (yaw orientation)."
+   },
+   {
+    "name": "Rotor/Torque",
+    "category": "SAMPLE",
+    "type": "TORQUE",
+    "unit": "NEWTON_METER",
+    "datatype": "float",
+    "description": "MTConnect TORQUE: turning force exerted on an object or by an object. Component: rotor (main shaft)."
+   },
+   {
+    "name": "Gearbox/Acceleration",
+    "category": "SAMPLE",
+    "type": "ACCELERATION",
+    "unit": "MILLIMETER/SECOND^2",
+    "datatype": "float",
+    "description": "MTConnect ACCELERATION: positive rate of change of velocity. Component: gearbox housing (vibration)."
+   }
+  ]
+ }
+}

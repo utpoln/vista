@@ -1,0 +1,214 @@
+{
+ "pair_id": "C_pilot_01",
+ "dataset": "C",
+ "family": "compressor",
+ "split": "pilot",
+ "lexicon": "dev",
+ "source": {
+  "schema_id": "C_pilot_01_source",
+  "role": "source",
+  "family": "compressor",
+  "description": "Synthetic compressor telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "Drive motor frequency",
+    "datatype": "float",
+    "description": "measured frequency at the drive motor in Hz",
+    "sample_values": [
+     53.15473,
+     53.09335,
+     49.98625
+    ]
+   },
+   {
+    "name": "DriveMotorPress",
+    "datatype": "float",
+    "description": "gauge pressure at the drive motor",
+    "unit": "psig",
+    "sample_values": [
+     111.30297,
+     108.39058,
+     97.54892
+    ]
+   },
+   {
+    "name": "Drive motor temperature",
+    "datatype": "float",
+    "description": "measured temperature at the drive motor in degF",
+    "sample_values": [
+     108.03582,
+     136.01923,
+     180.32734
+    ]
+   },
+   {
+    "name": "com_temp",
+    "datatype": "float",
+    "description": "temperature of the compressor",
+    "sample_values": [
+     118.88538,
+     161.99334,
+     187.23745
+    ]
+   },
+   {
+    "name": "com_m",
+    "datatype": "float",
+    "description": "torque of the compressor in lbf·ft",
+    "sample_values": [
+     78.57088,
+     134.64589,
+     64.42886
+    ]
+   },
+   {
+    "name": "DriveMotorSpeedAct",
+    "datatype": "float",
+    "description": "measured rotational speed of the drive motor",
+    "unit": "rev/min",
+    "sample_values": [
+     898.86374,
+     730.87019,
+     841.24918
+    ]
+   },
+   {
+    "name": "load_ts",
+    "datatype": "timestamp",
+    "description": "time the record was inserted into the database",
+    "sample_values": [
+     "2026-03-01T08:05:14",
+     "2026-03-01T08:09:57",
+     "2026-03-01T08:09:39"
+    ]
+   },
+   {
+    "name": "drimot_n_sp",
+    "datatype": "float",
+    "description": "drive motor rotational speed setpoint",
+    "unit": "rev/min",
+    "sample_values": [
+     890.0,
+     730.0,
+     840.0
+    ]
+   },
+   {
+    "name": "AirReceiverRh",
+    "datatype": "float",
+    "description": "measured relative humidity at the air receiver",
+    "unit": "%",
+    "sample_values": [
+     42.33734,
+     52.24112,
+     34.96749
+    ]
+   },
+   {
+    "name": "drimot_flw [l/s]",
+    "datatype": "float",
+    "description": "drive motor volume flow",
+    "sample_values": [
+     4.31618,
+     7.59691,
+     18.55978
+    ]
+   },
+   {
+    "name": "ts",
+    "datatype": "timestamp",
+    "description": "sample acquisition time",
+    "sample_values": [
+     "2026-03-01T08:00:04",
+     "2026-03-01T08:01:02",
+     "2026-03-01T08:02:03"
+    ]
+   },
+   {
+    "name": "drimot_pres",
+    "datatype": "float",
+    "description": "gauge pressure at the drive motor",
+    "unit": "barg",
+    "sample_values": [
+     7.67407,
+     7.47327,
+     6.72576
+    ]
+   },
+   {
+    "name": "CompressorFreq",
+    "datatype": "float",
+    "description": "measured frequency at the compressor in Hz",
+    "sample_values": [
+     51.46534,
+     50.80954,
+     47.5033
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_pilot_01_target",
+  "role": "target",
+  "family": "compressor",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "Compressor/AmperageAc",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: compressor."
+   },
+   {
+    "name": "Compressor/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: compressor."
+   },
+   {
+    "name": "AirReceiver/HumidityRelative",
+    "category": "SAMPLE",
+    "type": "HUMIDITY_RELATIVE",
+    "unit": "PERCENT",
+    "datatype": "float",
+    "description": "MTConnect HUMIDITY_RELATIVE: amount of water vapor present expressed as a percent to reach saturation at the same temperature. Component: air receiver."
+   },
+   {
+    "name": "DriveMotor/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: drive motor."
+   },
+   {
+    "name": "Compressor/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: compressor."
+   },
+   {
+    "name": "DriveMotor/RotaryVelocity.commanded",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: drive motor. subType: COMMANDED.",
+    "subtype": "COMMANDED"
+   },
+   {
+    "name": "DriveMotor/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: drive motor."
+   }
+  ]
+ }
+}

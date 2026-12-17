@@ -1,0 +1,227 @@
+{
+ "pair_id": "C_pilot_00",
+ "dataset": "C",
+ "family": "machine_tool",
+ "split": "pilot",
+ "lexicon": "dev",
+ "source": {
+  "schema_id": "C_pilot_00_source",
+  "role": "source",
+  "family": "machine_tool",
+  "description": "Synthetic machine tool telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "workpiece_seq",
+    "datatype": "integer",
+    "description": "running number of the workpiece assigned by the line controller",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "coosys_press",
+    "datatype": "float",
+    "description": "coolant system pressure waveform: 50 samples per record (gauge)",
+    "structure": "array[50]",
+    "unit": "barg",
+    "sample_values": [
+     [
+      7.37478,
+      7.6514,
+      7.55983,
+      7.5957,
+      7.63751,
+      7.67581
+     ],
+     [
+      4.53505,
+      4.53286,
+      4.63138,
+      4.54867,
+      4.53809,
+      4.59217
+     ]
+    ]
+   },
+   {
+    "name": "xaxi_pres",
+    "datatype": "float",
+    "description": "X axis pressure relative to atmosphere in bar",
+    "sample_values": [
+     6.11014,
+     4.40961,
+     2.30065
+    ]
+   },
+   {
+    "name": "coosys_energy",
+    "datatype": "float",
+    "description": "energy consumption of the coolant system",
+    "unit": "Wh",
+    "sample_values": [
+     14732.68475,
+     24219.19661,
+     1029.1129
+    ]
+   },
+   {
+    "name": "workpiece_serial",
+    "datatype": "string",
+    "description": "serial number of the workpiece",
+    "sample_values": [
+     "SN-_00-44615",
+     "SN-_00-62269",
+     "SN-_00-30336"
+    ]
+   },
+   {
+    "name": "XAxisRuntime",
+    "datatype": "float",
+    "description": "operating time of the X axis in s",
+    "sample_values": [
+     2805627.36671,
+     2146783.35591,
+     2454895.36517
+    ]
+   },
+   {
+    "name": "SpindleFlwAvg",
+    "datatype": "float",
+    "description": "average volume flow of the spindle over 1 min",
+    "unit": "L/min",
+    "sample_values": [
+     445.28159,
+     262.71776,
+     890.99567
+    ]
+   },
+   {
+    "name": "Coolant system power",
+    "datatype": "float",
+    "description": "coolant system power",
+    "sample_values": [
+     44.36037,
+     26.82353,
+     1.08184
+    ]
+   },
+   {
+    "name": "CoolantSystemSpeed [rpm]",
+    "datatype": "float",
+    "description": "measured rotational speed at the coolant system",
+    "sample_values": [
+     2831.03828,
+     2777.32527,
+     1061.48045
+    ]
+   },
+   {
+    "name": "XAxisTemp [°C]",
+    "datatype": "float",
+    "description": "X axis temperature",
+    "sample_values": [
+     58.67512,
+     42.90663,
+     61.14612
+    ]
+   },
+   {
+    "name": "SpindleFlwMax",
+    "datatype": "float",
+    "description": "maximum volume flow of the spindle over 1 min",
+    "unit": "L/min",
+    "sample_values": [
+     471.17856,
+     281.55104,
+     923.47917
+    ]
+   },
+   {
+    "name": "Cutting tool power",
+    "datatype": "float",
+    "description": "measured power at the cutting tool",
+    "unit": "hp",
+    "sample_values": [
+     10.88166,
+     57.01915,
+     45.85491
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_pilot_00_target",
+  "role": "target",
+  "family": "machine_tool",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "XAxis/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: X axis."
+   },
+   {
+    "name": "CoolantSystem/Wattage",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: coolant system."
+   },
+   {
+    "name": "Workpiece/PartUniqueId",
+    "category": "EVENT",
+    "type": "PART_UNIQUE_ID",
+    "datatype": "string",
+    "description": "MTConnect PART_UNIQUE_ID: identifier given to a distinguishable, individual part. Component: workpiece."
+   },
+   {
+    "name": "XAxis/AccumulatedTime",
+    "category": "SAMPLE",
+    "type": "ACCUMULATED_TIME",
+    "unit": "SECOND",
+    "datatype": "float",
+    "description": "MTConnect ACCUMULATED_TIME: accumulated time for an activity or event. Component: X axis."
+   },
+   {
+    "name": "Spindle/Flow.maximum",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: spindle. Statistic: MAXIMUM over the reporting interval.",
+    "statistic": "MAXIMUM"
+   },
+   {
+    "name": "CoolantSystem/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: coolant system."
+   },
+   {
+    "name": "CoolantSystem/ElectricalEnergy",
+    "category": "SAMPLE",
+    "type": "ELECTRICAL_ENERGY",
+    "unit": "WATT_SECOND",
+    "datatype": "float",
+    "description": "MTConnect ELECTRICAL_ENERGY: {{block(Wattage)}} used or generated by a component over an interval of time. Component: coolant system."
+   },
+   {
+    "name": "CoolantSystem/Pressure.average",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: coolant system. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   }
+  ]
+ }
+}

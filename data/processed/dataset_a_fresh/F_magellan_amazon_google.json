@@ -1,0 +1,94 @@
+{
+ "pair_id": "F_magellan_amazon_google",
+ "dataset": "F",
+ "family": "magellan_amazon_google",
+ "split": "fresh",
+ "source": {
+  "schema_id": "F_magellan_amazon_google_source",
+  "role": "source",
+  "family": "magellan_amazon_google",
+  "description": null,
+  "attributes": [
+   {
+    "name": "id",
+    "datatype": "string",
+    "sample_values": [
+     "0",
+     "1",
+     "2"
+    ]
+   },
+   {
+    "name": "title",
+    "datatype": "string",
+    "sample_values": [
+     "clickart 950 000 premier image pack ( dvd-rom )",
+     "ca international arcserve lap/desktop oem 30pk",
+     "noah 's ark activity center ( jewel case ages 3-8 )"
+    ]
+   },
+   {
+    "name": "manufacturer",
+    "datatype": "string",
+    "sample_values": [
+     "broderbund",
+     "computer associates",
+     "victory multimedia"
+    ]
+   },
+   {
+    "name": "price",
+    "datatype": "string",
+    "sample_values": [
+     "599.99",
+     "99.99",
+     "499.99"
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "F_magellan_amazon_google_target",
+  "role": "target",
+  "family": "magellan_amazon_google",
+  "description": null,
+  "attributes": [
+   {
+    "name": "id",
+    "datatype": "integer",
+    "sample_values": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "name": "title",
+    "datatype": "string",
+    "sample_values": [
+     "learning quickbooks 2007",
+     "superstart ! fun with reading & writing !",
+     "qb pos 6.0 basic software"
+    ]
+   },
+   {
+    "name": "manufacturer",
+    "datatype": "string",
+    "sample_values": [
+     "intuit",
+     "intuit",
+     "adobe software"
+    ]
+   },
+   {
+    "name": "price",
+    "datatype": "float",
+    "sample_values": [
+     38.99,
+     8.49,
+     637.99
+    ]
+   }
+  ]
+ }
+}

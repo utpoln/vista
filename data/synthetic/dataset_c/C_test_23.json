@@ -1,0 +1,216 @@
+{
+ "pair_id": "C_test_23",
+ "dataset": "C",
+ "family": "chiller",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_23_source",
+  "role": "source",
+  "family": "chiller",
+  "description": "Synthetic chiller telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "TT-381",
+    "datatype": "float",
+    "description": "temperature sensed at condenser in deg C",
+    "sample_values": [
+     58.13953,
+     49.0818,
+     48.58458
+    ]
+   },
+   {
+    "name": "con_press [MPa]",
+    "datatype": "float",
+    "description": "condenser pressure above ambient",
+    "sample_values": [
+     0.34557,
+     0.27564,
+     0.22981
+    ]
+   },
+   {
+    "name": "TT-382S",
+    "datatype": "float",
+    "description": "requested temperature, evaporator",
+    "unit": "deg C",
+    "sample_values": [
+     87.0,
+     79.0,
+     48.0
+    ]
+   },
+   {
+    "name": "WT-383",
+    "datatype": "float",
+    "description": "chilled water loop: torque reading",
+    "sample_values": [
+     197.53318,
+     125.67764,
+     97.15148
+    ]
+   },
+   {
+    "name": "JT-380",
+    "datatype": "float",
+    "description": "100-point power trace per cycle at chilled water loop in KW",
+    "structure": "array[100]",
+    "sample_values": [
+     [
+      29.73145,
+      30.27839,
+      30.33336,
+      29.86023,
+      30.30398,
+      30.19832
+     ],
+     [
+      13.35037,
+      13.2872,
+      13.57102,
+      13.38801,
+      13.36144,
+      13.49292
+     ]
+    ]
+   },
+   {
+    "name": "EvaporatorTAct",
+    "datatype": "float",
+    "description": "physical temperature of evaporator in deg C",
+    "sample_values": [
+     86.81729,
+     78.06736,
+     47.47876
+    ]
+   },
+   {
+    "name": "Evaporator position",
+    "datatype": "float",
+    "description": "position, evaporator in mm",
+    "sample_values": [
+     490.0746,
+     357.09963,
+     308.96928
+    ]
+   },
+   {
+    "name": "Chiller compressor voltage",
+    "datatype": "float",
+    "description": "voltage sensed at chiller compressor",
+    "unit": "V",
+    "sample_values": [
+     416.47762,
+     418.42171,
+     408.20273
+    ]
+   },
+   {
+    "name": "ChillerCompressorMass",
+    "datatype": "float",
+    "description": "mass, chiller compressor",
+    "unit": "lbs",
+    "sample_values": [
+     18.55297,
+     168.17284,
+     199.67796
+    ]
+   },
+   {
+    "name": "ChillerCompressorPos [inch]",
+    "datatype": "float",
+    "description": "chiller compressor: position reading",
+    "sample_values": [
+     8.55078,
+     0.17533,
+     16.60093
+    ]
+   },
+   {
+    "name": "Evaporator pressure [MPa]",
+    "datatype": "float",
+    "description": "evaporator pressure above ambient",
+    "sample_values": [
+     0.27302,
+     0.48099,
+     0.76267
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_23_target",
+  "role": "target",
+  "family": "chiller",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "Evaporator/Temperature.actual",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: evaporator. subType: ACTUAL.",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "ChilledWaterLoop/AmperageAc",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: chilled water loop."
+   },
+   {
+    "name": "ChilledWaterLoop/Wattage.average",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: chilled water loop. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "ChillerCompressor/Mass",
+    "category": "SAMPLE",
+    "type": "MASS",
+    "unit": "KILOGRAM",
+    "datatype": "float",
+    "description": "MTConnect MASS: mass of an object(s) or an amount of material. Component: chiller compressor."
+   },
+   {
+    "name": "Evaporator/PressureAbsolute",
+    "category": "SAMPLE",
+    "type": "PRESSURE_ABSOLUTE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE_ABSOLUTE: force per unit area measured relative to a vacuum. Component: evaporator."
+   },
+   {
+    "name": "ChilledWaterLoop/Torque",
+    "category": "SAMPLE",
+    "type": "TORQUE",
+    "unit": "NEWTON_METER",
+    "datatype": "float",
+    "description": "MTConnect TORQUE: turning force exerted on an object or by an object. Component: chilled water loop."
+   },
+   {
+    "name": "Evaporator/Position",
+    "category": "SAMPLE",
+    "type": "POSITION",
+    "unit": "MILLIMETER",
+    "datatype": "float",
+    "description": "MTConnect POSITION: point along an axis in a {{term(cartesian coordinate system)}}. Component: evaporator."
+   },
+   {
+    "name": "Condenser/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: condenser."
+   }
+  ]
+ }
+}

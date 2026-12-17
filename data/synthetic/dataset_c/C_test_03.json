@@ -1,0 +1,278 @@
+{
+ "pair_id": "C_test_03",
+ "dataset": "C",
+ "family": "chiller",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_03_source",
+  "role": "source",
+  "family": "chiller",
+  "description": "Synthetic chiller telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "WT-868",
+    "datatype": "float",
+    "description": "mass, evaporator",
+    "unit": "lbs",
+    "sample_values": [
+     96.82036,
+     25.85657,
+     177.22883
+    ]
+   },
+   {
+    "name": "Chilled water loop feed rate sp",
+    "datatype": "float",
+    "description": "requested feed rate, chilled water loop in ipm",
+    "sample_values": [
+     99.2126,
+     99.2126,
+     25.98425
+    ]
+   },
+   {
+    "name": "PT-864",
+    "datatype": "float",
+    "description": "evaporator pressure above ambient",
+    "unit": "MPa",
+    "sample_values": [
+     0.3211,
+     0.42574,
+     0.77327
+    ]
+   },
+   {
+    "name": "machine_uid",
+    "datatype": "string",
+    "description": "globally unique identifier (GUID) of the machine",
+    "sample_values": [
+     "b4578e42-5c66-4e0c-a840-43c410b84f39",
+     "106abdd5-737c-43a7-ab7c-db0fecd4d835",
+     "ad7bbc73-aa72-4b5c-a9fc-d53892553045"
+    ]
+   },
+   {
+    "name": "JT-870",
+    "datatype": "float",
+    "description": "power sensed at chiller compressor",
+    "unit": "HP",
+    "sample_values": [
+     52.46819,
+     51.39081,
+     52.0345
+    ]
+   },
+   {
+    "name": "PT-869",
+    "datatype": "float",
+    "description": "condenser pressure above ambient in PSI",
+    "sample_values": [
+     100.05052,
+     100.0685,
+     107.0198
+    ]
+   },
+   {
+    "name": "Evaporator current [A]",
+    "datatype": "float",
+    "description": "100-point current trace per cycle at evaporator",
+    "structure": "array[100]",
+    "sample_values": [
+     [
+      15.67592,
+      15.93438,
+      15.75352,
+      15.91429,
+      16.03633,
+      16.03782
+     ],
+     [
+      12.76003,
+      12.90715,
+      13.0742,
+      12.93461,
+      13.30652,
+      13.14989
+     ]
+    ]
+   },
+   {
+    "name": "chiwat_power_avg",
+    "datatype": "float",
+    "description": "chilled water loop power (1-minute averaged)",
+    "unit": "MW",
+    "sample_values": [
+     0.02581,
+     0.00559,
+     0.01261
+    ]
+   },
+   {
+    "name": "JT-863M",
+    "datatype": "float",
+    "description": "chilled water loop power (1-minute max)",
+    "unit": "MW",
+    "sample_values": [
+     0.02699,
+     0.00597,
+     0.0134
+    ]
+   },
+   {
+    "name": "MachineNumber",
+    "datatype": "integer",
+    "description": "local machine number on this line",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "PT-862",
+    "datatype": "float",
+    "description": "chiller compressor absolute pressure reading in kPa abs",
+    "sample_values": [
+     706.25172,
+     553.36582,
+     788.61256
+    ]
+   },
+   {
+    "name": "CondenserM",
+    "datatype": "float",
+    "description": "torque sensed at condenser in N-m",
+    "sample_values": [
+     43.01006,
+     155.9501,
+     130.87319
+    ]
+   },
+   {
+    "name": "ts_ingest",
+    "datatype": "timestamp",
+    "description": "time the historian received the value",
+    "sample_values": [
+     "2026-03-01T08:02:46",
+     "2026-03-01T08:09:45",
+     "2026-03-01T08:08:35"
+    ]
+   },
+   {
+    "name": "FT-867",
+    "datatype": "float",
+    "description": "volume flow, evaporator",
+    "unit": "l/s",
+    "sample_values": [
+     11.83947,
+     14.42241,
+     8.56343
+    ]
+   },
+   {
+    "name": "SI-866A",
+    "datatype": "float",
+    "description": "physical feed rate of chilled water loop in ipm",
+    "sample_values": [
+     100.27744,
+     99.6575,
+     24.50361
+    ]
+   },
+   {
+    "name": "TT-865",
+    "datatype": "float",
+    "description": "evaporator: temperature reading in Kelvin",
+    "sample_values": [
+     357.96744,
+     330.31334,
+     309.59166
+    ]
+   },
+   {
+    "name": "chicom_pres",
+    "datatype": "float",
+    "description": "chiller compressor pressure above ambient in kPa(g)",
+    "sample_values": [
+     604.92672,
+     452.04082,
+     687.28756
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_03_target",
+  "role": "target",
+  "family": "chiller",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "ChillerCompressor/PressureAbsolute",
+    "category": "SAMPLE",
+    "type": "PRESSURE_ABSOLUTE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE_ABSOLUTE: force per unit area measured relative to a vacuum. Component: chiller compressor."
+   },
+   {
+    "name": "Chiller/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: chiller."
+   },
+   {
+    "name": "ChilledWaterLoop/Wattage.average",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: chilled water loop. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "ChilledWaterLoop/PathFeedrate.actual",
+    "category": "SAMPLE",
+    "type": "PATH_FEEDRATE",
+    "unit": "MILLIMETER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect PATH_FEEDRATE: feedrate for the axes, or a single axis, associated with a {{block(Path)}} component. Component: chilled water loop. subType: ACTUAL.",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "Evaporator/AmperageAc.average",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: evaporator. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Machine/DeviceUuid",
+    "category": "EVENT",
+    "type": "DEVICE_UUID",
+    "datatype": "string",
+    "description": "MTConnect DEVICE_UUID: identifier of another piece of equipment that is temporarily associated with a component of this piece of equipment to perform a particular function. Component: machine."
+   },
+   {
+    "name": "Evaporator/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: evaporator."
+   },
+   {
+    "name": "Evaporator/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: evaporator."
+   }
+  ]
+ }
+}

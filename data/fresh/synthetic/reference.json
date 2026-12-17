@@ -1,0 +1,2465 @@
+{
+ "S_01": {
+  "Compressor/PRESSURE.discharge": {
+   "sources": [
+    "P_disch"
+   ],
+   "src_unit": "bar (gauge)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 100000.0,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "PASCAL",
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion",
+    "pressure_reference",
+    "unit_spelling"
+   ],
+   "rationale": "P_disch is the gauge discharge pressure in bar; Pa = bar*1e5."
+  },
+  "Compressor/PRESSURE_ABSOLUTE.inlet": {
+   "sources": [
+    "P_inlet"
+   ],
+   "src_unit": "millibar (absolute)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 100.0,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "PASCAL",
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion",
+    "pressure_reference",
+    "unit_spelling"
+   ],
+   "rationale": "P_inlet is absolute inlet pressure in mbar; Pa = mbar*100."
+  },
+  "Compressor/PRESSURE.discharge_setpoint": {
+   "sources": [
+    "P_set"
+   ],
+   "src_unit": "bar (gauge)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 100000.0,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "PASCAL",
+   "status": "synthetic",
+   "tags": [
+    "setpoint",
+    "scale_conversion",
+    "pressure_reference"
+   ],
+   "rationale": "P_set is the commanded (unload) discharge pressure, gauge bar."
+  },
+  "Compressor/TEMPERATURE.discharge": {
+   "sources": [
+    "T_disch"
+   ],
+   "src_unit": "degree Fahrenheit",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 0.5555555555555556,
+     "offset": -17.77777777777777
+    }
+   ],
+   "target_unit": "CELSIUS",
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion",
+    "unit_spelling",
+    "sibling_same_dimension"
+   ],
+   "rationale": "Discharge air temperature exported in degF."
+  },
+  "Compressor/TEMPERATURE.oil": {
+   "sources": [
+    "T_oil"
+   ],
+   "src_unit": "degree Celsius",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "CELSIUS",
+   "status": "synthetic",
+   "tags": [
+    "identity",
+    "sibling_same_dimension"
+   ],
+   "rationale": "Oil injection temperature, already degC; ambient is a same-unit sibling."
+  },
+  "Motor/ROTARY_VELOCITY": {
+   "sources": [
+    "MotorSpeed"
+   ],
+   "src_unit": "revolution per second",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 60.0,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "REVOLUTION/MINUTE",
+   "status": "synthetic",
+   "tags": [
+    "quantity_kind_ambiguity",
+    "scale_conversion",
+    "unit_spelling"
+   ],
+   "rationale": "MotorSpeed in 1/s means revolutions per second (not rad/s, not Hz); rpm = 60*x."
+  },
+  "Motor/AMPERAGE_AC.average": {
+   "sources": [
+    "I_mot_avg"
+   ],
+   "src_unit": "ampere",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "AMPERE",
+   "status": "synthetic",
+   "tags": [
+    "aggregation",
+    "identity",
+    "sibling_same_dimension"
+   ],
+   "rationale": "Window mean current; I_mot_max is the window maximum sibling."
+  },
+  "Motor/ELECTRICAL_ENERGY": {
+   "sources": [
+    "E_tot"
+   ],
+   "src_unit": "kilowatt hour",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 3600000.0,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "WATT_SECOND",
+   "status": "synthetic",
+   "tags": [
+    "quantity_kind_ambiguity",
+    "scale_conversion",
+    "unit_spelling"
+   ],
+   "rationale": "Cumulative energy in kWh; 1 kWh = 3.6e6 W*s; P_el (kW) is power, not energy."
+  },
+  "Compressor/EQUIPMENT_TIMER.operating": {
+   "sources": [
+    "RunHrs"
+   ],
+   "src_unit": "hour",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 3600.0,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "SECOND",
+   "status": "synthetic",
+   "tags": [
+    "temporal",
+    "scale_conversion"
+   ],
+   "rationale": "Running hours counter in h; s = 3600*h."
+  },
+  "Compressor/CLOCK_TIME": {
+   "sources": [
+    "Timestamp_UTC"
+   ],
+   "src_unit": "ISO 8601 UTC timestamp",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal",
+    "identity"
+   ],
+   "rationale": "Timestamp_UTC is the controller event time; ingest_time is historian write time."
+  },
+  "Compressor/HUMIDITY_RELATIVE": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "ops": null,
+   "target_unit": "PERCENT",
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "No humidity sensor exists on this package."
+  },
+  "Motor/TEMPERATURE.winding": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "ops": null,
+   "target_unit": "CELSIUS",
+   "status": "synthetic",
+   "tags": [
+    "near_miss_non_match",
+    "sibling_same_dimension"
+   ],
+   "rationale": "Winding temperature is not exported; oil, discharge and ambient temperatures are other locations."
+  }
+ },
+ "S_02": {
+  "Kiln/TEMPERATURE.burning_zone": {
+   "sources": [
+    "KLN1_BZT"
+   ],
+   "src_unit": "degree Celsius",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "CELSIUS",
+   "status": "synthetic",
+   "tags": [
+    "identity",
+    "sibling_same_dimension"
+   ],
+   "rationale": "Burning zone pyrometer temperature, degC; back-end gas temperature is a same-unit sibling."
+  },
+  "Kiln/TEMPERATURE.inlet_gas": {
+   "sources": [
+    "KLN1_BET"
+   ],
+   "src_unit": "degree Celsius",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "CELSIUS",
+   "status": "synthetic",
+   "tags": [
+    "identity",
+    "sibling_same_dimension"
+   ],
+   "rationale": "Back-end = kiln inlet gas temperature, degC."
+  },
+  "Kiln/TEMPERATURE.shell": {
+   "sources": [
+    "KLN1_SHELL"
+   ],
+   "src_unit": "degree Celsius",
+   "reduce": "max",
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "CELSIUS",
+   "status": "synthetic",
+   "tags": [
+    "cardinality",
+    "aggregation"
+   ],
+   "rationale": "Maximum over the 24-section shell scan array."
+  },
+  "Kiln/ROTARY_VELOCITY": {
+   "sources": [
+    "KLN1_SPD"
+   ],
+   "src_unit": "revolution per minute",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "REVOLUTION/MINUTE",
+   "status": "synthetic",
+   "tags": [
+    "undocumented_semantics",
+    "identity"
+   ],
+   "rationale": "KLN1_SPD is kiln rotation in r/min, but neither unit nor quantity is documented."
+  },
+  "Kiln/CONCENTRATION.co_inlet": {
+   "sources": [
+    "KLN1_CO"
+   ],
+   "src_unit": "parts per million (by volume)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 9.999999999999999e-05,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "PERCENT",
+   "status": "synthetic",
+   "tags": [
+    "quantity_kind_ambiguity",
+    "scale_conversion"
+   ],
+   "rationale": "CO amount fraction in ppm; percent = ppm*1e-4."
+  },
+  "Kiln/CONCENTRATION.o2_inlet": {
+   "sources": [
+    "KLN1_O2"
+   ],
+   "src_unit": "percent",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "PERCENT",
+   "status": "synthetic",
+   "tags": [
+    "identity",
+    "unit_spelling",
+    "sibling_same_dimension"
+   ],
+   "rationale": "O2 in volume percent equals percent."
+  },
+  "Kiln/FLOW.feed": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "ops": null,
+   "target_unit": "LITER/SECOND",
+   "status": "synthetic",
+   "tags": [
+    "near_miss_non_match",
+    "quantity_kind_ambiguity"
+   ],
+   "rationale": "Only mass feed rates (t/h) exist; bulk density is unknown so no volumetric flow is available."
+  },
+  "Hood/PRESSURE": {
+   "sources": [
+    "HOOD_DRAFT"
+   ],
+   "src_unit": "millimetre of water (conventional) (gauge)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 9.80665,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "PASCAL",
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference",
+    "scale_conversion",
+    "unit_spelling"
+   ],
+   "rationale": "Hood draught gauge pressure in mm water column; Pa = 9.80665*x."
+  },
+  "MainDrive/WATTAGE": {
+   "sources": [
+    "MD_PWR"
+   ],
+   "src_unit": "kilowatt",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1000.0,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "WATT",
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "Main drive power kW -> W."
+  },
+  "MainDrive/TORQUE": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "ops": null,
+   "target_unit": "NEWTON_METER",
+   "status": "synthetic",
+   "tags": [
+    "near_miss_non_match"
+   ],
+   "rationale": "No torque signal is exported; motor speed/gear ratio needed to derive it are not available."
+  }
+ },
+ "S_03": {
+  "Spindle/ROTARY_VELOCITY.actual": {
+   "sources": [
+    "S_act"
+   ],
+   "src_unit": "revolution per minute",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "REVOLUTION/MINUTE",
+   "status": "synthetic",
+   "tags": [
+    "identity",
+    "sibling_same_dimension"
+   ],
+   "rationale": "Encoder spindle speed; S_cmd is the commanded sibling with the same unit."
+  },
+  "Spindle/ROTARY_VELOCITY.commanded": {
+   "sources": [
+    "S_cmd"
+   ],
+   "src_unit": "revolution per minute",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "REVOLUTION/MINUTE",
+   "status": "synthetic",
+   "tags": [
+    "setpoint",
+    "identity",
+    "sibling_same_dimension"
+   ],
+   "rationale": "Programmed S word is the commanded speed."
+  },
+  "Path/PATH_FEEDRATE": {
+   "sources": [
+    "F_act"
+   ],
+   "src_unit": "millimetre per minute",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 0.016666666666666666,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "MILLIMETER/SECOND",
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion",
+    "unit_spelling"
+   ],
+   "rationale": "Feedrate mm/min -> mm/s (/60)."
+  },
+  "Spindle/LOAD": {
+   "sources": [
+    "SpLoad"
+   ],
+   "src_unit": "percent",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "PERCENT",
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "Spindle load already in percent of rating."
+  },
+  "Controller/PART_UNIQUE_ID": {
+   "sources": [
+    "PartSerial"
+   ],
+   "src_unit": "none (identifier/label)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier",
+    "identity"
+   ],
+   "rationale": "PartSerial is globally unique per part."
+  },
+  "Controller/PART_INDEX": {
+   "sources": [
+    "BatchPos"
+   ],
+   "src_unit": "none (identifier/label)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier",
+    "identity"
+   ],
+   "rationale": "BatchPos is the sequence of the part within its batch; idx is only an export row index."
+  },
+  "Spindle/TEMPERATURE": {
+   "sources": [
+    "T_spdl"
+   ],
+   "src_unit": "degree Celsius",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "CELSIUS",
+   "status": "synthetic",
+   "tags": [
+    "identity",
+    "sibling_same_dimension"
+   ],
+   "rationale": "Spindle bearing temperature; coolant temperature is a same-unit sibling."
+  },
+  "Spindle/ACCELERATION": {
+   "sources": [
+    "Vib_rms"
+   ],
+   "src_unit": "standard gravity (g_n)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 9806.65,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "MILLIMETER/SECOND^2",
+   "status": "synthetic",
+   "tags": [
+    "quantity_kind_ambiguity",
+    "scale_conversion",
+    "unit_spelling"
+   ],
+   "rationale": "RMS vibration in multiples of g_n; mm/s^2 = 9806.65*x."
+  },
+  "Controller/PROCESS_TIMER.cycle": {
+   "sources": [
+    "CycleTime_ms"
+   ],
+   "src_unit": "millisecond",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 0.001,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "SECOND",
+   "status": "synthetic",
+   "tags": [
+    "temporal",
+    "scale_conversion"
+   ],
+   "rationale": "Elapsed cycle duration in ms -> s."
+  },
+  "Spindle/TORQUE": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "ops": null,
+   "target_unit": "NEWTON_METER",
+   "status": "synthetic",
+   "tags": [
+    "near_miss_non_match"
+   ],
+   "rationale": "Only spindle power and load % are exported; no torque signal."
+  },
+  "Coolant/CONCENTRATION": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "ops": null,
+   "target_unit": "PERCENT",
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "Coolant concentration (refractometer) is not measured."
+  }
+ },
+ "S_04": {
+  "Pump/PRESSURE.suction": {
+   "sources": [
+    "SUCT_PRESS"
+   ],
+   "src_unit": "pound-force per square inch (gauge)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 6894.757293168361,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "PASCAL",
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion",
+    "pressure_reference",
+    "aggregation",
+    "unit_spelling"
+   ],
+   "rationale": "15-min mean suction gauge pressure in psi (averaging documented at export level)."
+  },
+  "Pump/PRESSURE.discharge": {
+   "sources": [
+    "DISCH_PRESS"
+   ],
+   "src_unit": "pound-force per square inch (gauge)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 6894.757293168361,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "PASCAL",
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion",
+    "pressure_reference",
+    "aggregation",
+    "undocumented_semantics"
+   ],
+   "rationale": "Discharge transmitter is gauge in latent truth; the export does not state the reference."
+  },
+  "Pump/FLOW": {
+   "sources": [
+    "FLOW"
+   ],
+   "src_unit": "US gallon per minute",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 0.0630901964,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "LITER/SECOND",
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion",
+    "aggregation",
+    "unit_spelling"
+   ],
+   "rationale": "US gpm -> L/s (3.785411784/60)."
+  },
+  "Pump/TEMPERATURE.bearing_de": {
+   "sources": [
+    "BRG_DE_TEMP"
+   ],
+   "src_unit": "degree Fahrenheit",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 0.5555555555555556,
+     "offset": -17.77777777777777
+    }
+   ],
+   "target_unit": "CELSIUS",
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion",
+    "sibling_same_dimension",
+    "aggregation"
+   ],
+   "rationale": "DE bearing in degF; NDE and winding are siblings."
+  },
+  "Pump/TEMPERATURE.bearing_nde": {
+   "sources": [
+    "BRG_NDE_TEMP"
+   ],
+   "src_unit": "degree Fahrenheit",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 0.5555555555555556,
+     "offset": -17.77777777777777
+    }
+   ],
+   "target_unit": "CELSIUS",
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion",
+    "sibling_same_dimension",
+    "aggregation"
+   ],
+   "rationale": "NDE bearing in degF."
+  },
+  "Motor/TEMPERATURE.winding": {
+   "sources": [
+    "MTR_WDG_TEMP"
+   ],
+   "src_unit": "degree Fahrenheit",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 0.5555555555555556,
+     "offset": -17.77777777777777
+    }
+   ],
+   "target_unit": "CELSIUS",
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion",
+    "sibling_same_dimension",
+    "aggregation"
+   ],
+   "rationale": "Motor winding RTD in degF."
+  },
+  "Motor/AMPERAGE_AC": {
+   "sources": [
+    "MTR_AMPS"
+   ],
+   "src_unit": "ampere",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "AMPERE",
+   "status": "synthetic",
+   "tags": [
+    "identity",
+    "aggregation"
+   ],
+   "rationale": "15-min mean motor current in A."
+  },
+  "Motor/WATTAGE": {
+   "sources": [
+    "MTR_HP"
+   ],
+   "src_unit": "horsepower (mechanical)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 745.6998715822702,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "WATT",
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion",
+    "unit_spelling",
+    "aggregation"
+   ],
+   "rationale": "Electrical power reported in mechanical horsepower units; W = 745.6999*hp."
+  },
+  "Pump/ROTARY_VELOCITY": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE",
+   "status": "synthetic",
+   "tags": [
+    "near_miss_non_match",
+    "quantity_kind_ambiguity"
+   ],
+   "rationale": "Only VFD output frequency is exported; shaft speed (slip, pole count) is not."
+  },
+  "Motor/AMPERAGE_AC.max": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "ops": null,
+   "target_unit": "AMPERE",
+   "status": "synthetic",
+   "tags": [
+    "near_miss_non_match",
+    "aggregation"
+   ],
+   "rationale": "Only 15-min mean current is exported; the window maximum is not."
+  }
+ },
+ "S_05": {
+  "Barrel/TEMPERATURE.zone2": {
+   "sources": [
+    "Z2_PV"
+   ],
+   "src_unit": "degree Celsius",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "CELSIUS",
+   "status": "synthetic",
+   "tags": [
+    "identity",
+    "sibling_same_dimension"
+   ],
+   "rationale": "Zone 2 actual; zones 1/3/4 and set points share the unit."
+  },
+  "Barrel/TEMPERATURE.zone2_setpoint": {
+   "sources": [
+    "Z2_SP"
+   ],
+   "src_unit": "degree Celsius",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "CELSIUS",
+   "status": "synthetic",
+   "tags": [
+    "setpoint",
+    "identity",
+    "sibling_same_dimension"
+   ],
+   "rationale": "Zone 2 set point."
+  },
+  "Barrel/TEMPERATURE.zone3_setpoint": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "ops": null,
+   "target_unit": "CELSIUS",
+   "status": "synthetic",
+   "tags": [
+    "near_miss_non_match",
+    "setpoint"
+   ],
+   "rationale": "Zone 3 is fan-cooled only and has no heater set point; Z3_PV is the actual value."
+  },
+  "Die/PRESSURE.melt": {
+   "sources": [
+    "MeltP"
+   ],
+   "src_unit": "pound-force per square inch (gauge)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 6894.757293168361,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "PASCAL",
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion",
+    "pressure_reference",
+    "unit_spelling"
+   ],
+   "rationale": "Melt pressure gauge ('rel.') in psi."
+  },
+  "Die/TEMPERATURE.melt": {
+   "sources": [
+    "MeltT"
+   ],
+   "src_unit": "degree Celsius",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "CELSIUS",
+   "status": "synthetic",
+   "tags": [
+    "identity",
+    "sibling_same_dimension"
+   ],
+   "rationale": "Melt probe temperature."
+  },
+  "Screw/ROTARY_VELOCITY": {
+   "sources": [
+    "ScrewN"
+   ],
+   "src_unit": "revolution per minute",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "REVOLUTION/MINUTE",
+   "status": "synthetic",
+   "tags": [
+    "identity",
+    "sibling_same_dimension"
+   ],
+   "rationale": "Actual screw speed rpm."
+  },
+  "Screw/ROTARY_VELOCITY.setpoint": {
+   "sources": [
+    "ScrewN_SP"
+   ],
+   "src_unit": "revolution per minute",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "REVOLUTION/MINUTE",
+   "status": "synthetic",
+   "tags": [
+    "setpoint",
+    "identity",
+    "sibling_same_dimension"
+   ],
+   "rationale": "Screw speed set value."
+  },
+  "Screw/TORQUE": {
+   "sources": [
+    "DrvTq"
+   ],
+   "src_unit": "percent of nominal torque (100 % = 4200 N m)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 42.0,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "NEWTON_METER",
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion",
+    "quantity_kind_ambiguity"
+   ],
+   "rationale": "Percent of documented nominal 4200 N*m; N*m = 42*x."
+  },
+  "Puller/VELOCITY": {
+   "sources": [
+    "HaulOff"
+   ],
+   "src_unit": "foot per minute",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 5.08,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "MILLIMETER/SECOND",
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion",
+    "unit_spelling"
+   ],
+   "rationale": "ft/min -> mm/s (304.8/60)."
+  },
+  "Extruder/FLOW": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "ops": null,
+   "target_unit": "LITER/SECOND",
+   "status": "synthetic",
+   "tags": [
+    "near_miss_non_match",
+    "quantity_kind_ambiguity"
+   ],
+   "rationale": "Only gravimetric mass throughput (kg/h) exists; melt density not given."
+  },
+  "Hopper/MASS": {
+   "sources": [
+    "HopperWt"
+   ],
+   "src_unit": "pound (mass)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 0.45359237,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "KILOGRAM",
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion",
+    "quantity_kind_ambiguity",
+    "unit_spelling"
+   ],
+   "rationale": "Hopper 'weight' is a mass in avoirdupois pounds; kg = 0.45359237*lb."
+  }
+ },
+ "S_06": {
+  "Boiler/PRESSURE.steam": {
+   "sources": [
+    "PI_101"
+   ],
+   "src_unit": "megapascal (gauge)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1000000.0,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "PASCAL",
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion",
+    "pressure_reference",
+    "unit_spelling"
+   ],
+   "rationale": "Steam header gauge pressure in MPa(g)."
+  },
+  "Boiler/PRESSURE.steam_setpoint": {
+   "sources": [
+    "PIC_101_SP"
+   ],
+   "src_unit": "megapascal (gauge)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1000000.0,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "PASCAL",
+   "status": "synthetic",
+   "tags": [
+    "setpoint",
+    "scale_conversion",
+    "pressure_reference"
+   ],
+   "rationale": "Pressure controller set point in MPa(g)."
+  },
+  "Feedwater/TEMPERATURE": {
+   "sources": [
+    "TI_201"
+   ],
+   "src_unit": "degree Celsius",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "CELSIUS",
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "Feedwater temperature already in degC."
+  },
+  "Stack/TEMPERATURE.flue_gas": {
+   "sources": [
+    "TI_301"
+   ],
+   "src_unit": "degree Fahrenheit",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 0.5555555555555556,
+     "offset": -17.77777777777777
+    }
+   ],
+   "target_unit": "CELSIUS",
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "Flue gas temperature in degF."
+  },
+  "Stack/CONCENTRATION.o2": {
+   "sources": [
+    "AI_301"
+   ],
+   "src_unit": "percent",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "PERCENT",
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "Flue O2 in percent."
+  },
+  "Feedwater/FLOW": {
+   "sources": [
+    "FI_201"
+   ],
+   "src_unit": "cubic metre per hour",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 0.2777777777777778,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "LITER/SECOND",
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion",
+    "unit_spelling",
+    "sibling_same_dimension"
+   ],
+   "rationale": "m3/h -> L/s (1000/3600); fuel gas Nm3/h is another flow."
+  },
+  "Feedwater/CONDUCTIVITY": {
+   "sources": [
+    "CI_201"
+   ],
+   "src_unit": "microsiemens per centimetre",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 0.0001,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "SIEMENS/METER",
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion",
+    "unit_spelling"
+   ],
+   "rationale": "uS/cm -> S/m (1e-4)."
+  },
+  "FuelValve/OPENNESS": {
+   "sources": [
+    "ZI_401"
+   ],
+   "src_unit": "percent",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "PERCENT",
+   "status": "synthetic",
+   "tags": [
+    "identity",
+    "sibling_same_dimension"
+   ],
+   "rationale": "Valve position %; firing rate % is a different quantity with same unit."
+  },
+  "Furnace/PRESSURE": {
+   "sources": [
+    "PI_102"
+   ],
+   "src_unit": "inch of water (conventional) (gauge)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 249.08891,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "PASCAL",
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion",
+    "pressure_reference",
+    "unit_spelling"
+   ],
+   "rationale": "Draft gauge reading in inches of water (conventional 249.08891 Pa)."
+  },
+  "Boiler/FILL_HEIGHT": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "ops": null,
+   "target_unit": "MILLIMETER",
+   "status": "synthetic",
+   "tags": [
+    "near_miss_non_match"
+   ],
+   "rationale": "Drum level is exported only as deviation from NWL; the absolute fill height is unknown."
+  },
+  "Boiler/PRESSURE_ABSOLUTE.steam": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "ops": null,
+   "target_unit": "PASCAL",
+   "status": "synthetic",
+   "tags": [
+    "near_miss_non_match",
+    "pressure_reference"
+   ],
+   "rationale": "Export gives no absolute steam pressure or barometric reference."
+  }
+ },
+ "S_07": {
+  "Injector/PRESSURE.injection": {
+   "sources": [
+    "P_inj_curve"
+   ],
+   "src_unit": "bar (gauge)",
+   "reduce": "max",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 100000.0,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "PASCAL",
+   "status": "synthetic",
+   "tags": [
+    "cardinality",
+    "aggregation",
+    "scale_conversion",
+    "pressure_reference"
+   ],
+   "rationale": "Peak of the 40-sample gauge pressure trace in bar."
+  },
+  "Injector/PRESSURE.hold_setpoint": {
+   "sources": [
+    "P_hold_SP"
+   ],
+   "src_unit": "bar (gauge)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 100000.0,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "PASCAL",
+   "status": "synthetic",
+   "tags": [
+    "setpoint",
+    "scale_conversion"
+   ],
+   "rationale": "Holding pressure set point, bar (gauge)."
+  },
+  "Machine/PROCESS_TIMER.cycle": {
+   "sources": [
+    "Cycle_s"
+   ],
+   "src_unit": "second",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "SECOND",
+   "status": "synthetic",
+   "tags": [
+    "temporal",
+    "identity",
+    "sibling_same_dimension"
+   ],
+   "rationale": "Total cycle time; injection and cooling times are same-unit siblings."
+  },
+  "Machine/CYCLE_COUNT": {
+   "sources": [
+    "ShotCounter"
+   ],
+   "src_unit": "none (identifier/label)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier",
+    "identity"
+   ],
+   "rationale": "Lifetime shot counter; MoldShots resets at mould mount."
+  },
+  "Mold/TEMPERATURE.moving_half": {
+   "sources": [
+    "T_mold_B"
+   ],
+   "src_unit": "degree Celsius",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "CELSIUS",
+   "status": "synthetic",
+   "tags": [
+    "identity",
+    "sibling_same_dimension"
+   ],
+   "rationale": "Moving half is the B side."
+  },
+  "Mold/TEMPERATURE.setpoint": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "ops": null,
+   "target_unit": "CELSIUS",
+   "status": "synthetic",
+   "tags": [
+    "near_miss_non_match",
+    "setpoint"
+   ],
+   "rationale": "No mould temperature set point exported, only actuals."
+  },
+  "Clamp/LINEAR_FORCE": {
+   "sources": [
+    "ClampF"
+   ],
+   "src_unit": "short ton-force (2000 lbf)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 8896.443230521,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "NEWTON",
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion",
+    "quantity_kind_ambiguity",
+    "unit_spelling"
+   ],
+   "rationale": "'US tons' tonnage is short ton-force (2000 lbf = 8896.443 N)."
+  },
+  "Injector/MASS.shot": {
+   "sources": [
+    "ShotWt"
+   ],
+   "src_unit": "gram",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 0.001,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "KILOGRAM",
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion",
+    "quantity_kind_ambiguity"
+   ],
+   "rationale": "Shot 'weight' is mass in grams."
+  },
+  "Injector/POSITION.cushion": {
+   "sources": [
+    "Cushion"
+   ],
+   "src_unit": "millimetre",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "MILLIMETER",
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "Cushion is the screw position at end of hold, mm."
+  },
+  "Controller/PART_UNIQUE_ID": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "ops": null,
+   "target_unit": null,
+   "status": "synthetic",
+   "tags": [
+    "near_miss_non_match",
+    "identifier"
+   ],
+   "rationale": "Shots are not serialised; counters are cycle counts, not part identifiers."
+  },
+  "Dryer/DEW_POINT": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "ops": null,
+   "target_unit": "CELSIUS",
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "Resin dryer is not part of this export."
+  }
+ },
+ "S_08": {
+  "Furnace/TEMPERATURE.bath": {
+   "sources": [
+    "T_bath"
+   ],
+   "src_unit": "degree Celsius",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "CELSIUS",
+   "status": "synthetic",
+   "tags": [
+    "identity",
+    "sibling_same_dimension"
+   ],
+   "rationale": "Bath immersion temperature; ladle (tap) temperature is a sibling."
+  },
+  "Coil/ELECTRICAL_ENERGY": {
+   "sources": [
+    "E_steps"
+   ],
+   "src_unit": "kilowatt hour",
+   "reduce": "sum",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 3600000.0,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "WATT_SECOND",
+   "status": "synthetic",
+   "tags": [
+    "cardinality",
+    "aggregation",
+    "scale_conversion",
+    "quantity_kind_ambiguity"
+   ],
+   "rationale": "Heat energy is the sum of the six per-step kWh values; P_avg is power, not energy."
+  },
+  "Coil/FREQUENCY": {
+   "sources": [
+    "f_coil"
+   ],
+   "src_unit": "hertz",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "HERTZ",
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "Inverter output frequency Hz."
+  },
+  "CoolingWater/FLOW": {
+   "sources": [
+    "CW_flow"
+   ],
+   "src_unit": "litre per minute",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 0.016666666666666666,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "LITER/SECOND",
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion",
+    "unit_spelling"
+   ],
+   "rationale": "L/min -> L/s."
+  },
+  "CoolingWater/TEMPERATURE.outlet": {
+   "sources": [
+    "Temp_2"
+   ],
+   "src_unit": "degree Celsius",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "CELSIUS",
+   "status": "synthetic",
+   "tags": [
+    "undocumented_semantics",
+    "sibling_same_dimension"
+   ],
+   "rationale": "Temp_2 is the coil cooling-water outlet in latent truth; the export does not say so."
+  },
+  "Furnace/MASS.charge": {
+   "sources": [
+    "ChargeWt"
+   ],
+   "src_unit": "tonne",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1000.0,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "KILOGRAM",
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion",
+    "sibling_same_dimension"
+   ],
+   "rationale": "Charged mass in tonnes; tapped mass is a sibling."
+  },
+  "Furnace/PROCESS_TIMER.melt": {
+   "sources": [
+    "MeltDur"
+   ],
+   "src_unit": "minute",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 60.0,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "SECOND",
+   "status": "synthetic",
+   "tags": [
+    "temporal",
+    "scale_conversion"
+   ],
+   "rationale": "Power-on duration in minutes -> s."
+  },
+  "Furnace/USER": {
+   "sources": [
+    "Operator"
+   ],
+   "src_unit": "none (identifier/label)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier",
+    "identity"
+   ],
+   "rationale": "Operator badge identifies the responsible operator."
+  },
+  "Furnace/PROCESS_OCCURRENCE_ID": {
+   "sources": [
+    "HeatID"
+   ],
+   "src_unit": "none (identifier/label)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier",
+    "identity"
+   ],
+   "rationale": "HeatID is unique plant-wide; HeatNoDay restarts daily."
+  },
+  "Coil/AMPERAGE_AC": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "ops": null,
+   "target_unit": "AMPERE",
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "Coil current is not exported."
+  },
+  "Crucible/FILL_LEVEL": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "ops": null,
+   "target_unit": "PERCENT",
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "No crucible level measurement."
+  }
+ },
+ "S_09": {
+  "Press/LINEAR_FORCE.peak": {
+   "sources": [
+    "Force_kN"
+   ],
+   "src_unit": "kilonewton",
+   "reduce": "max",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1000.0,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "NEWTON",
+   "status": "synthetic",
+   "tags": [
+    "cardinality",
+    "aggregation",
+    "scale_conversion"
+   ],
+   "rationale": "Maximum of the 30-sample force trace, kN -> N."
+  },
+  "Press/LINEAR_FORCE.mean": {
+   "sources": [
+    "Force_kN"
+   ],
+   "src_unit": "kilonewton",
+   "reduce": "mean",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1000.0,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "NEWTON",
+   "status": "synthetic",
+   "tags": [
+    "cardinality",
+    "aggregation",
+    "scale_conversion"
+   ],
+   "rationale": "Mean of the force trace, kN -> N."
+  },
+  "Press/CYCLE_COUNT": {
+   "sources": [
+    "StrokeTotal"
+   ],
+   "src_unit": "none (identifier/label)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier",
+    "identity"
+   ],
+   "rationale": "Lifetime stroke counter; DieStrokes resets at die change."
+  },
+  "Press/FREQUENCY": {
+   "sources": [
+    "SPM"
+   ],
+   "src_unit": "strokes per minute",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 0.016666666666666666,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "HERTZ",
+   "status": "synthetic",
+   "tags": [
+    "quantity_kind_ambiguity",
+    "scale_conversion",
+    "unit_spelling"
+   ],
+   "rationale": "Strokes per minute -> Hz (/60)."
+  },
+  "Hydraulic/PRESSURE.system": {
+   "sources": [
+    "P_sys"
+   ],
+   "src_unit": "bar (gauge)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 100000.0,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "PASCAL",
+   "status": "synthetic",
+   "tags": [
+    "undocumented_semantics",
+    "pressure_reference",
+    "scale_conversion",
+    "sibling_same_dimension"
+   ],
+   "rationale": "System pressure is gauge in latent truth; the export does not state the reference."
+  },
+  "Hydraulic/TEMPERATURE.oil": {
+   "sources": [
+    "T_oil"
+   ],
+   "src_unit": "degree Celsius",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "CELSIUS",
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "Oil temperature degC."
+  },
+  "Ram/POSITION": {
+   "sources": [
+    "Ram_BDC"
+   ],
+   "src_unit": "inch",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 25.4,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "MILLIMETER",
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion",
+    "unit_spelling"
+   ],
+   "rationale": "Inches -> mm (25.4)."
+  },
+  "Cushion/PRESSURE": {
+   "sources": [
+    "P_cush"
+   ],
+   "src_unit": "bar (gauge)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 100000.0,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "PASCAL",
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion",
+    "pressure_reference",
+    "sibling_same_dimension"
+   ],
+   "rationale": "Die cushion gauge pressure bar."
+  },
+  "Press/PART_COUNT.good": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "ops": null,
+   "target_unit": null,
+   "status": "synthetic",
+   "tags": [
+    "near_miss_non_match",
+    "identifier"
+   ],
+   "rationale": "Only a per-stroke OK flag exists; no good-part count is exported."
+  },
+  "Press/WATTAGE": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "ops": null,
+   "target_unit": "WATT",
+   "status": "synthetic",
+   "tags": [
+    "near_miss_non_match"
+   ],
+   "rationale": "Only pump motor current exported; no power."
+  }
+ },
+ "S_10": {
+  "Chamber/PRESSURE_ABSOLUTE": {
+   "sources": [
+    "P_chamber"
+   ],
+   "src_unit": "torr (absolute)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 133.32236842105263,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "PASCAL",
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion",
+    "pressure_reference",
+    "unit_spelling"
+   ],
+   "rationale": "Vacuum gauges read absolute; Pa = 133.3224*Torr."
+  },
+  "QuenchGas/PRESSURE": {
+   "sources": [
+    "P_backfill"
+   ],
+   "src_unit": "bar (gauge)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 100000.0,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "PASCAL",
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion",
+    "pressure_reference",
+    "unit_spelling"
+   ],
+   "rationale": "bar(ue) = Ueberdruck = gauge bar."
+  },
+  "QuenchGas/PRESSURE_ABSOLUTE": {
+   "sources": [
+    "P_backfill"
+   ],
+   "src_unit": "bar (gauge)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 100000.0,
+     "offset": 101325.0
+    }
+   ],
+   "target_unit": "PASCAL",
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion",
+    "pressure_reference"
+   ],
+   "rationale": "Documented absolute = gauge + 1.01325 bar; Pa = 1e5*x + 101325."
+  },
+  "HotZone/TEMPERATURE": {
+   "sources": [
+    "TC_ctrl"
+   ],
+   "src_unit": "degree Celsius",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "CELSIUS",
+   "status": "synthetic",
+   "tags": [
+    "identity",
+    "sibling_same_dimension"
+   ],
+   "rationale": "Control thermocouple; over-temperature TC is a sibling."
+  },
+  "HotZone/TEMPERATURE.setpoint": {
+   "sources": [
+    "SP_temp"
+   ],
+   "src_unit": "degree Celsius",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "CELSIUS",
+   "status": "synthetic",
+   "tags": [
+    "setpoint",
+    "identity"
+   ],
+   "rationale": "Control loop set point."
+  },
+  "Workload/TEMPERATURE": {
+   "sources": [
+    "TC_load"
+   ],
+   "src_unit": "degree Fahrenheit",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 0.5555555555555556,
+     "offset": -17.77777777777777
+    }
+   ],
+   "target_unit": "CELSIUS",
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion",
+    "sibling_same_dimension"
+   ],
+   "rationale": "Load thermocouple in degF."
+  },
+  "Fan/ROTARY_VELOCITY": {
+   "sources": [
+    "FanSpd"
+   ],
+   "src_unit": "revolution per minute",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "REVOLUTION/MINUTE",
+   "status": "synthetic",
+   "tags": [
+    "identity",
+    "unit_spelling"
+   ],
+   "rationale": "r/min = rpm."
+  },
+  "Furnace/PROCESS_TIMER": {
+   "sources": [
+    "Elapsed"
+   ],
+   "src_unit": "minute",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 60.0,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "SECOND",
+   "status": "synthetic",
+   "tags": [
+    "temporal",
+    "scale_conversion"
+   ],
+   "rationale": "Elapsed cycle time minutes -> s."
+  },
+  "Furnace/HUMIDITY_RELATIVE": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "ops": null,
+   "target_unit": "PERCENT",
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "No humidity measurement in a vacuum furnace export."
+  },
+  "Chamber/PRESSURIZATION_RATE": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "ops": null,
+   "target_unit": "PASCAL/SECOND",
+   "status": "synthetic",
+   "tags": [
+    "near_miss_non_match",
+    "quantity_kind_ambiguity"
+   ],
+   "rationale": "Leak rate is a gas throughput (pressure*volume/time); chamber volume unknown, so not a pressure rise rate."
+  }
+ },
+ "S_11": {
+  "Fan/ROTARY_VELOCITY": {
+   "sources": [
+    "FAN_RPM"
+   ],
+   "src_unit": "revolution per minute",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "REVOLUTION/MINUTE",
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "Tachometer speed rpm; VFD Hz and speed demand % are other quantities."
+  },
+  "Duct/PRESSURE.static": {
+   "sources": [
+    "P_DUCT"
+   ],
+   "src_unit": "pascal (gauge)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "PASCAL",
+   "status": "synthetic",
+   "tags": [
+    "identity",
+    "pressure_reference"
+   ],
+   "rationale": "Static pressure relative to atmosphere, Pa."
+  },
+  "Baghouse/PRESSURE.filter": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "ops": null,
+   "target_unit": "PASCAL",
+   "status": "synthetic",
+   "tags": [
+    "near_miss_non_match",
+    "pressure_reference"
+   ],
+   "rationale": "DP_BAGS is a differential pressure across bags, not a pressure relative to atmosphere."
+  },
+  "PulseAir/PRESSURE": {
+   "sources": [
+    "P_PULSE"
+   ],
+   "src_unit": "pound-force per square inch (gauge)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 6894.757293168361,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "PASCAL",
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion",
+    "pressure_reference",
+    "unit_spelling"
+   ],
+   "rationale": "psig -> Pa."
+  },
+  "Fan/VELOCITY.vibration": {
+   "sources": [
+    "FAN_VIB"
+   ],
+   "src_unit": "millimetre per second",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "MILLIMETER/SECOND",
+   "status": "synthetic",
+   "tags": [
+    "identity",
+    "unit_spelling"
+   ],
+   "rationale": "RMS vibration velocity mm/s."
+  },
+  "Fan/WATTAGE": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "ops": null,
+   "target_unit": "WATT",
+   "status": "synthetic",
+   "tags": [
+    "near_miss_non_match"
+   ],
+   "rationale": "Only motor current and VFD frequency exported; no power."
+  },
+  "Duct/TEMPERATURE": {
+   "sources": [
+    "T_IN"
+   ],
+   "src_unit": "degree Celsius",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "CELSIUS",
+   "status": "synthetic",
+   "tags": [
+    "identity",
+    "sibling_same_dimension"
+   ],
+   "rationale": "Inlet gas temperature degC; T_OUT (clean gas after fan) is a same-unit sibling."
+  },
+  "Duct/HUMIDITY_RELATIVE": {
+   "sources": [
+    "RH_IN"
+   ],
+   "src_unit": "percent",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "PERCENT",
+   "status": "synthetic",
+   "tags": [
+    "identity",
+    "unit_spelling"
+   ],
+   "rationale": "% r.h. = percent."
+  },
+  "Baghouse/CONCENTRATION.dust": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "ops": null,
+   "target_unit": "PERCENT",
+   "status": "synthetic",
+   "tags": [
+    "near_miss_non_match",
+    "quantity_kind_ambiguity"
+   ],
+   "rationale": "Dust is a mass concentration (mg/m3), not a component percentage of a mixture."
+  },
+  "Baghouse/ACTIVATION_COUNT": {
+   "sources": [
+    "PULSES"
+   ],
+   "src_unit": "none (identifier/label)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier",
+    "identity"
+   ],
+   "rationale": "Lifetime pulse-valve firings."
+  },
+  "Fan/FREQUENCY": {
+   "sources": [
+    "FAN_HZ"
+   ],
+   "src_unit": "hertz",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "HERTZ",
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "VFD output frequency Hz."
+  }
+ },
+ "S_12": {
+  "Engine/ROTARY_VELOCITY": {
+   "sources": [
+    "EngSpd"
+   ],
+   "src_unit": "revolution per minute",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "REVOLUTION/MINUTE",
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "Engine speed rpm."
+  },
+  "Generator/FREQUENCY": {
+   "sources": [
+    "GenFreq"
+   ],
+   "src_unit": "hertz",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "HERTZ",
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "Generator output frequency."
+  },
+  "Generator/VOLT_AMPERE": {
+   "sources": [
+    "GenS"
+   ],
+   "src_unit": "kilovolt-ampere",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1000.0,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "VOLT_AMPERE",
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion",
+    "sibling_same_dimension"
+   ],
+   "rationale": "Apparent power kVA -> VA; kW and kvar are same-dimension siblings."
+  },
+  "Generator/WATTAGE": {
+   "sources": [
+    "GenP"
+   ],
+   "src_unit": "kilowatt",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1000.0,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "WATT",
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion",
+    "sibling_same_dimension"
+   ],
+   "rationale": "Active power kW -> W."
+  },
+  "Generator/POWER_FACTOR": {
+   "sources": [
+    "PF"
+   ],
+   "src_unit": "dimensionless fraction (0-1)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 100.0,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "PERCENT",
+   "status": "synthetic",
+   "tags": [
+    "quantity_kind_ambiguity",
+    "scale_conversion"
+   ],
+   "rationale": "cos phi is a 0..1 fraction; percent = 100*x."
+  },
+  "Engine/FLOW.fuel": {
+   "sources": [
+    "FuelRate"
+   ],
+   "src_unit": "litre per hour",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 0.0002777777777777778,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "LITER/SECOND",
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion",
+    "unit_spelling"
+   ],
+   "rationale": "L/h -> L/s."
+  },
+  "Engine/TEMPERATURE.exhaust": {
+   "sources": [
+    "T_exh"
+   ],
+   "src_unit": "degree Celsius",
+   "reduce": "mean",
+   "ops": [
+    {
+     "op": "identity"
+    }
+   ],
+   "target_unit": "CELSIUS",
+   "status": "synthetic",
+   "tags": [
+    "cardinality",
+    "aggregation"
+   ],
+   "rationale": "Mean over the 12 cylinder exhaust temperatures."
+  },
+  "Engine/PRESSURE.oil": {
+   "sources": [
+    "P_oil"
+   ],
+   "src_unit": "kilopascal (gauge)",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1000.0,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "PASCAL",
+   "status": "synthetic",
+   "tags": [
+    "undocumented_semantics",
+    "pressure_reference",
+    "scale_conversion"
+   ],
+   "rationale": "Oil pressure sender is gauge in latent truth; export does not say so."
+  },
+  "Engine/TEMPERATURE.coolant": {
+   "sources": [
+    "T_cool"
+   ],
+   "src_unit": "degree Fahrenheit",
+   "reduce": null,
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 0.5555555555555556,
+     "offset": -17.77777777777777
+    }
+   ],
+   "target_unit": "CELSIUS",
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion",
+    "sibling_same_dimension"
+   ],
+   "rationale": "Coolant temperature in degF."
+  },
+  "Generator/VOLTAGE_DC": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "ops": null,
+   "target_unit": "VOLT",
+   "status": "synthetic",
+   "tags": [
+    "near_miss_non_match"
+   ],
+   "rationale": "Only the starter battery DC voltage exists; the generator output is AC."
+  },
+  "Generator/AMPERAGE_AC.max": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "ops": null,
+   "target_unit": "AMPERE",
+   "status": "synthetic",
+   "tags": [
+    "near_miss_non_match",
+    "aggregation"
+   ],
+   "rationale": "Only the 3-phase average current is exported."
+  },
+  "Engine/TORQUE": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "ops": null,
+   "target_unit": "NEWTON_METER",
+   "status": "synthetic",
+   "tags": [
+    "near_miss_non_match"
+   ],
+   "rationale": "No torque signal; it cannot be read from a single column."
+  }
+ }
+}

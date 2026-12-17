@@ -1,0 +1,4 @@
+variant,compared_with,decisions_differ_all,decisions_total,decisions_differ_BC,silent_BC,accuracy_BC
+llm+vista_reversed,llm+vista,6,3936,6,0.04064207650273224,0.6997950819672131
+llm+vista_orderind,llm+vista,0,3936,0,0.03859289617486339,0.7008196721311475
+llm+vista_orderind_reversed,llm+vista_orderind,0,3936,0,0.03859289617486339,0.7008196721311475

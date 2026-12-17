@@ -1,0 +1,112 @@
+{
+ "pair_id": "A_magellan_beer",
+ "dataset": "A",
+ "family": "magellan_beer",
+ "split": "test",
+ "source": {
+  "schema_id": "A_magellan_beer_source",
+  "role": "source",
+  "family": "magellan_beer",
+  "description": null,
+  "attributes": [
+   {
+    "name": "id",
+    "datatype": "string",
+    "sample_values": [
+     "0",
+     "1",
+     "2"
+    ]
+   },
+   {
+    "name": "Beer_Name",
+    "datatype": "string",
+    "sample_values": [
+     "TrÃ ¶ egs Nugget Nectar",
+     "Fat Tire Amber Ale",
+     "Levitation Ale"
+    ]
+   },
+   {
+    "name": "Brew_Factory_Name",
+    "datatype": "string",
+    "sample_values": [
+     "TrÃ ¶ egs Brewing Company",
+     "New Belgium Brewing",
+     "Stone Brewing Co. ."
+    ]
+   },
+   {
+    "name": "Style",
+    "datatype": "string",
+    "sample_values": [
+     "American Amber / Red Ale",
+     "American Amber / Red Ale",
+     "American Amber / Red Ale"
+    ]
+   },
+   {
+    "name": "ABV",
+    "datatype": "string",
+    "sample_values": [
+     "7.50 %",
+     "5.20 %",
+     "4.40 %"
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "A_magellan_beer_target",
+  "role": "target",
+  "family": "magellan_beer",
+  "description": null,
+  "attributes": [
+   {
+    "name": "id",
+    "datatype": "integer",
+    "sample_values": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "name": "Beer_Name",
+    "datatype": "string",
+    "sample_values": [
+     "Great Lakes Nosferatu",
+     "4 Hands Reprise Centennial Red Ale",
+     "10 Barrel Backdraft IPA"
+    ]
+   },
+   {
+    "name": "Brew_Factory_Name",
+    "datatype": "string",
+    "sample_values": [
+     "Great Lakes Brewing &#40; Ohio &#41;",
+     "4 Hands Brewing Company",
+     "10 Barrel Brewing &#40; AB InBev &#41;"
+    ]
+   },
+   {
+    "name": "Style",
+    "datatype": "string",
+    "sample_values": [
+     "American Strong Ale",
+     "Amber Ale",
+     "India Pale Ale &#40; IPA &#41;"
+    ]
+   },
+   {
+    "name": "ABV",
+    "datatype": "string",
+    "sample_values": [
+     "8 %",
+     "6 %",
+     "6.50 %"
+    ]
+   }
+  ]
+ }
+}

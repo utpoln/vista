@@ -1,0 +1,3652 @@
+{
+ "seed": 20261215,
+ "pairs": {
+  "S_01": {
+   "family": "rotary screw air compressor",
+   "seed": [
+    20261215,
+    1
+   ],
+   "p_atm_pa": 101325.0,
+   "signals": {
+    "p_dis": {
+     "qk": "pressure",
+     "gen": "normal",
+     "args": [
+      921325.0,
+      15000.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": "absolute-latent",
+     "role": "actual",
+     "note": ""
+    },
+    "p_sp": {
+     "qk": "pressure",
+     "gen": "choice",
+     "args": [
+      [
+       901325.0,
+       951325.0
+      ]
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": "commanded",
+     "note": ""
+    },
+    "p_in": {
+     "qk": "pressure",
+     "gen": "normal",
+     "args": [
+      97500.0,
+      400.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": "actual",
+     "note": ""
+    },
+    "dp_of": {
+     "qk": "differential pressure",
+     "gen": "normal",
+     "args": [
+      55000.0,
+      5000.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": "differential",
+     "role": null,
+     "note": ""
+    },
+    "t_dis": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      357.15,
+      3.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "t_oil": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      344.15,
+      2.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "t_amb": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      297.15,
+      2.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "n_mot": {
+     "qk": "rotational speed",
+     "gen": "normal",
+     "args": [
+      49.4,
+      0.3
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "i_mot": {
+     "qk": "electric current (AC rms)",
+     "gen": "normal",
+     "args": [
+      182.0,
+      12.0
+     ],
+     "n": 60,
+     "tsd": 6.0,
+     "ref": null,
+     "role": null,
+     "note": "1 Hz samples in 60 s window"
+    },
+    "p_el": {
+     "qk": "active power",
+     "gen": "normal",
+     "args": [
+      108000.0,
+      6000.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "e_tot": {
+     "qk": "electrical energy (cumulative meter)",
+     "gen": "counter",
+     "args": [
+      444441600000.0,
+      6480000.0,
+      300000.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "h_run": {
+     "qk": "operating time (cumulative)",
+     "gen": "counter",
+     "args": [
+      148500000.0,
+      60.0,
+      0.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "load": {
+     "qk": "loaded-time ratio",
+     "gen": "normal",
+     "args": [
+      0.82,
+      0.08
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": "",
+     "lo": 0.0,
+     "hi": 1.0
+    }
+   },
+   "aux": {
+    "ts": {
+     "kind": "time",
+     "scope": "event time",
+     "note": "",
+     "start": "2026-02-02T00:00:00",
+     "dt": 60
+    },
+    "ts_ing": {
+     "kind": "lag",
+     "scope": "logging/processing time",
+     "note": "",
+     "ref": "ts",
+     "lo": 3,
+     "hi": 45
+    },
+    "rec": {
+     "kind": "seq",
+     "scope": "row index",
+     "note": "",
+     "start": 1,
+     "step": 1
+    },
+    "sn": {
+     "kind": "const",
+     "scope": "device serial",
+     "note": "",
+     "value": "AC-7A-004417"
+    }
+   },
+   "bindings": {
+    "Timestamp_UTC": {
+     "aux": "ts",
+     "format": "iso_z"
+    },
+    "ingest_time": {
+     "aux": "ts_ing",
+     "format": "iso_z"
+    },
+    "rec_no": {
+     "aux": "rec",
+     "format": null
+    },
+    "Unit_SN": {
+     "aux": "sn",
+     "format": null
+    },
+    "P_disch": {
+     "signal": "p_dis",
+     "unit_key": "bar",
+     "view": "inst",
+     "reference": "gauge"
+    },
+    "P_inlet": {
+     "signal": "p_in",
+     "unit_key": "mbar",
+     "view": "inst",
+     "reference": "absolute"
+    },
+    "dP_OilFilt": {
+     "signal": "dp_of",
+     "unit_key": "bar",
+     "view": "inst",
+     "reference": null
+    },
+    "P_set": {
+     "signal": "p_sp",
+     "unit_key": "bar",
+     "view": "inst",
+     "reference": "gauge"
+    },
+    "T_disch": {
+     "signal": "t_dis",
+     "unit_key": "degF",
+     "view": "inst",
+     "reference": null
+    },
+    "T_oil": {
+     "signal": "t_oil",
+     "unit_key": "degC",
+     "view": "inst",
+     "reference": null
+    },
+    "T_amb": {
+     "signal": "t_amb",
+     "unit_key": "degC",
+     "view": "inst",
+     "reference": null
+    },
+    "MotorSpeed": {
+     "signal": "n_mot",
+     "unit_key": "rps",
+     "view": "inst",
+     "reference": null
+    },
+    "I_mot_avg": {
+     "signal": "i_mot",
+     "unit_key": "A",
+     "view": "mean",
+     "reference": null
+    },
+    "I_mot_max": {
+     "signal": "i_mot",
+     "unit_key": "A",
+     "view": "max",
+     "reference": null
+    },
+    "P_el": {
+     "signal": "p_el",
+     "unit_key": "kW",
+     "view": "inst",
+     "reference": null
+    },
+    "E_tot": {
+     "signal": "e_tot",
+     "unit_key": "kWh",
+     "view": "inst",
+     "reference": null
+    },
+    "RunHrs": {
+     "signal": "h_run",
+     "unit_key": "h",
+     "view": "inst",
+     "reference": null
+    },
+    "LoadRatio": {
+     "signal": "load",
+     "unit_key": "fraction",
+     "view": "inst",
+     "reference": null
+    }
+   }
+  },
+  "S_02": {
+   "family": "rotary cement kiln",
+   "seed": [
+    20261215,
+    2
+   ],
+   "p_atm_pa": 101325.0,
+   "signals": {
+    "t_bz": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      1725.15,
+      18.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "t_be": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      1338.15,
+      15.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "t_shell": {
+     "qk": "temperature (spatial profile)",
+     "gen": "normal",
+     "args": [
+      563.15,
+      12.0
+     ],
+     "n": 24,
+     "tsd": 8.0,
+     "ref": null,
+     "role": null,
+     "note": "24 axial sections of kiln shell, inlet to outlet"
+    },
+    "n_kiln": {
+     "qk": "rotational speed",
+     "gen": "normal",
+     "args": [
+      0.060000000000000005,
+      0.0013333333333333333
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "co": {
+     "qk": "amount fraction CO",
+     "gen": "normal",
+     "args": [
+      0.00045,
+      0.00012
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": "",
+     "lo": 5e-05
+    },
+    "o2": {
+     "qk": "amount fraction O2",
+     "gen": "normal",
+     "args": [
+      0.032,
+      0.004
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "nox": {
+     "qk": "mass concentration NOx",
+     "gen": "normal",
+     "args": [
+      0.00082,
+      6e-05
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "feed": {
+     "qk": "mass flow rate",
+     "gen": "normal",
+     "args": [
+      68.05555555555556,
+      1.1111111111111112
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "coal": {
+     "qk": "mass flow rate",
+     "gen": "normal",
+     "args": [
+      5.833333333333333,
+      0.2222222222222222
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "p_hood": {
+     "qk": "pressure",
+     "gen": "normal",
+     "args": [
+      101283.0,
+      6.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "p_md": {
+     "qk": "active power",
+     "gen": "normal",
+     "args": [
+      410000.0,
+      25000.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "i_md": {
+     "qk": "electric current",
+     "gen": "normal",
+     "args": [
+      690.0,
+      35.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "fan": {
+     "qk": "speed demand ratio",
+     "gen": "normal",
+     "args": [
+      0.86,
+      0.02
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    }
+   },
+   "aux": {
+    "ts": {
+     "kind": "time",
+     "scope": "event time",
+     "note": "",
+     "start": "2026-01-11T00:00:00",
+     "dt": 600
+    },
+    "shift": {
+     "kind": "choice",
+     "scope": "label",
+     "note": "",
+     "values": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    "qok": {
+     "kind": "choice",
+     "scope": "flag",
+     "note": "",
+     "values": [
+      true,
+      true,
+      true,
+      false
+     ]
+    }
+   },
+   "bindings": {
+    "DateTime": {
+     "aux": "ts",
+     "format": "iso_off:330"
+    },
+    "Shift": {
+     "aux": "shift",
+     "format": null
+    },
+    "Quality_OK": {
+     "aux": "qok",
+     "format": null
+    },
+    "KLN1_BZT": {
+     "signal": "t_bz",
+     "unit_key": "degC",
+     "view": "inst",
+     "reference": null
+    },
+    "KLN1_BET": {
+     "signal": "t_be",
+     "unit_key": "degC",
+     "view": "inst",
+     "reference": null
+    },
+    "KLN1_SHELL": {
+     "signal": "t_shell",
+     "unit_key": "degC",
+     "view": "array",
+     "reference": null
+    },
+    "KLN1_SPD": {
+     "signal": "n_kiln",
+     "unit_key": "rpm",
+     "view": "inst",
+     "reference": null
+    },
+    "KLN1_CO": {
+     "signal": "co",
+     "unit_key": "ppm",
+     "view": "inst",
+     "reference": null
+    },
+    "KLN1_O2": {
+     "signal": "o2",
+     "unit_key": "percent",
+     "view": "inst",
+     "reference": null
+    },
+    "KLN1_NOX": {
+     "signal": "nox",
+     "unit_key": "mg/Nm3",
+     "view": "inst",
+     "reference": null
+    },
+    "KLN1_FEED": {
+     "signal": "feed",
+     "unit_key": "t/h",
+     "view": "inst",
+     "reference": null
+    },
+    "KLN1_COAL": {
+     "signal": "coal",
+     "unit_key": "t/h",
+     "view": "inst",
+     "reference": null
+    },
+    "HOOD_DRAFT": {
+     "signal": "p_hood",
+     "unit_key": "mmH2O",
+     "view": "inst",
+     "reference": "gauge"
+    },
+    "MD_PWR": {
+     "signal": "p_md",
+     "unit_key": "kW",
+     "view": "inst",
+     "reference": null
+    },
+    "MD_CUR": {
+     "signal": "i_md",
+     "unit_key": "A",
+     "view": "inst",
+     "reference": null
+    },
+    "IDF_SPD": {
+     "signal": "fan",
+     "unit_key": "percent",
+     "view": "inst",
+     "reference": null
+    }
+   }
+  },
+  "S_03": {
+   "family": "CNC machining centre spindle",
+   "seed": [
+    20261215,
+    3
+   ],
+   "p_atm_pa": 101325.0,
+   "signals": {
+    "s_act": {
+     "qk": "rotational speed",
+     "gen": "normal",
+     "args": [
+      200.0,
+      0.6
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": "actual",
+     "note": ""
+    },
+    "s_cmd": {
+     "qk": "rotational speed",
+     "gen": "choice",
+     "args": [
+      [
+       200.0,
+       191.66666666666666
+      ]
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": "commanded",
+     "note": ""
+    },
+    "load": {
+     "qk": "load ratio",
+     "gen": "normal",
+     "args": [
+      0.47,
+      0.06
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "pwr": {
+     "qk": "active power",
+     "gen": "normal",
+     "args": [
+      9800.0,
+      800.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "f_act": {
+     "qk": "path feedrate",
+     "gen": "normal",
+     "args": [
+      0.04,
+      0.003
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": "actual",
+     "note": ""
+    },
+    "f_ovr": {
+     "qk": "feed override ratio",
+     "gen": "choice",
+     "args": [
+      [
+       1.0,
+       0.9,
+       1.1
+      ]
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "t_spdl": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      311.15,
+      2.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "t_cool": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      297.15,
+      1.5
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "vib": {
+     "qk": "acceleration RMS",
+     "gen": "normal",
+     "args": [
+      4.118792999999999,
+      0.5883989999999999
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "ct": {
+     "qk": "cycle duration",
+     "gen": "normal",
+     "args": [
+      412.0,
+      4.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    }
+   },
+   "aux": {
+    "ts": {
+     "kind": "time",
+     "scope": "event time (cycle start)",
+     "note": "",
+     "start": "2026-04-20T05:00:00",
+     "dt": 420,
+     "jitter": 20
+    },
+    "up": {
+     "kind": "lag",
+     "scope": "logging/processing time",
+     "note": "",
+     "ref": "ts",
+     "lo": 430,
+     "hi": 900,
+     "tz_min": 120
+    },
+    "idx": {
+     "kind": "seq",
+     "scope": "row index",
+     "note": "",
+     "start": 0,
+     "step": 1
+    },
+    "serial": {
+     "kind": "uniq",
+     "scope": "global part serial",
+     "note": "",
+     "fmt": "HSG-{:07d}",
+     "start": 1048200,
+     "maxgap": 3
+    },
+    "bpos": {
+     "kind": "batchidx",
+     "scope": "position within batch",
+     "note": "",
+     "size": 40,
+     "offset": 16
+    },
+    "prog": {
+     "kind": "choice",
+     "scope": "label",
+     "note": "",
+     "values": [
+      "O4711_HSG_OP10",
+      "O4712_HSG_OP20"
+     ]
+    },
+    "tool": {
+     "kind": "choice",
+     "scope": "code",
+     "note": "",
+     "values": [
+      3,
+      7,
+      12
+     ]
+    }
+   },
+   "bindings": {
+    "cycle_start_ms": {
+     "aux": "ts",
+     "format": "epoch_ms"
+    },
+    "uploaded": {
+     "aux": "up",
+     "format": "naive_local:120"
+    },
+    "idx": {
+     "aux": "idx",
+     "format": null
+    },
+    "PartSerial": {
+     "aux": "serial",
+     "format": null
+    },
+    "BatchPos": {
+     "aux": "bpos",
+     "format": null
+    },
+    "Prog": {
+     "aux": "prog",
+     "format": null
+    },
+    "Tool": {
+     "aux": "tool",
+     "format": null
+    },
+    "S_act": {
+     "signal": "s_act",
+     "unit_key": "rpm",
+     "view": "inst",
+     "reference": null
+    },
+    "S_cmd": {
+     "signal": "s_cmd",
+     "unit_key": "rpm",
+     "view": "inst",
+     "reference": null
+    },
+    "SpLoad": {
+     "signal": "load",
+     "unit_key": "percent",
+     "view": "inst",
+     "reference": null
+    },
+    "SpPwr": {
+     "signal": "pwr",
+     "unit_key": "kW",
+     "view": "inst",
+     "reference": null
+    },
+    "F_act": {
+     "signal": "f_act",
+     "unit_key": "mm/min",
+     "view": "inst",
+     "reference": null
+    },
+    "F_ovr": {
+     "signal": "f_ovr",
+     "unit_key": "percent",
+     "view": "inst",
+     "reference": null
+    },
+    "T_spdl": {
+     "signal": "t_spdl",
+     "unit_key": "degC",
+     "view": "inst",
+     "reference": null
+    },
+    "T_cool": {
+     "signal": "t_cool",
+     "unit_key": "degC",
+     "view": "inst",
+     "reference": null
+    },
+    "Vib_rms": {
+     "signal": "vib",
+     "unit_key": "g0",
+     "view": "inst",
+     "reference": null
+    },
+    "CycleTime_ms": {
+     "signal": "ct",
+     "unit_key": "ms",
+     "view": "inst",
+     "reference": null
+    }
+   }
+  },
+  "S_04": {
+   "family": "centrifugal water pump",
+   "seed": [
+    20261215,
+    4
+   ],
+   "p_atm_pa": 101325.0,
+   "signals": {
+    "p_suc": {
+     "qk": "pressure",
+     "gen": "normal",
+     "args": [
+      143325.0,
+      3000.0
+     ],
+     "n": 15,
+     "tsd": 1000.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "p_dis": {
+     "qk": "pressure",
+     "gen": "normal",
+     "args": [
+      711325.0,
+      15000.0
+     ],
+     "n": 15,
+     "tsd": 5000.0,
+     "ref": null,
+     "role": null,
+     "note": "vendor gauge; reference not documented"
+    },
+    "q": {
+     "qk": "volumetric flow",
+     "gen": "normal",
+     "args": [
+      0.06,
+      0.004
+     ],
+     "n": 15,
+     "tsd": 0.001,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "f_vfd": {
+     "qk": "frequency",
+     "gen": "normal",
+     "args": [
+      54.0,
+      1.5
+     ],
+     "n": 15,
+     "tsd": 0.2,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "i_m": {
+     "qk": "electric current",
+     "gen": "normal",
+     "args": [
+      148.0,
+      8.0
+     ],
+     "n": 15,
+     "tsd": 3.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "p_m": {
+     "qk": "active power",
+     "gen": "normal",
+     "args": [
+      78298.5,
+      4474.200000000001
+     ],
+     "n": 15,
+     "tsd": 1500.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "t_de": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      333.15,
+      2.0
+     ],
+     "n": 15,
+     "tsd": 0.3,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "t_nde": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      329.0,
+      2.0
+     ],
+     "n": 15,
+     "tsd": 0.3,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "t_wdg": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      361.0,
+      3.0
+     ],
+     "n": 15,
+     "tsd": 0.4,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "vib": {
+     "qk": "vibration velocity RMS",
+     "gen": "normal",
+     "args": [
+      0.002794,
+      0.000254
+     ],
+     "n": 15,
+     "tsd": 5.08e-05,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "tot": {
+     "qk": "volume (cumulative)",
+     "gen": "counter",
+     "args": [
+      155201.883144,
+      54.0,
+      3.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    }
+   },
+   "aux": {
+    "ts": {
+     "kind": "time",
+     "scope": "event time (interval end)",
+     "note": "",
+     "start": "2026-05-01T00:15:00",
+     "dt": 900
+    },
+    "tag": {
+     "kind": "const",
+     "scope": "asset tag",
+     "note": "",
+     "value": "P-201B"
+    },
+    "run": {
+     "kind": "choice",
+     "scope": "state",
+     "note": "",
+     "values": [
+      "RUNNING"
+     ]
+    },
+    "leak": {
+     "kind": "choice",
+     "scope": "flag",
+     "note": "",
+     "values": [
+      false,
+      false,
+      false,
+      false,
+      true
+     ]
+    }
+   },
+   "bindings": {
+    "TimeStamp": {
+     "aux": "ts",
+     "format": "naive_local:-300"
+    },
+    "PumpTag": {
+     "aux": "tag",
+     "format": null
+    },
+    "RUN_STS": {
+     "aux": "run",
+     "format": null
+    },
+    "SEAL_LEAK": {
+     "aux": "leak",
+     "format": null
+    },
+    "SUCT_PRESS": {
+     "signal": "p_suc",
+     "unit_key": "psi",
+     "view": "mean",
+     "reference": "gauge"
+    },
+    "DISCH_PRESS": {
+     "signal": "p_dis",
+     "unit_key": "psi",
+     "view": "mean",
+     "reference": "gauge"
+    },
+    "FLOW": {
+     "signal": "q",
+     "unit_key": "gpm",
+     "view": "mean",
+     "reference": null
+    },
+    "VFD_FREQ": {
+     "signal": "f_vfd",
+     "unit_key": "Hz",
+     "view": "mean",
+     "reference": null
+    },
+    "MTR_AMPS": {
+     "signal": "i_m",
+     "unit_key": "A",
+     "view": "mean",
+     "reference": null
+    },
+    "MTR_HP": {
+     "signal": "p_m",
+     "unit_key": "hp",
+     "view": "mean",
+     "reference": null
+    },
+    "BRG_DE_TEMP": {
+     "signal": "t_de",
+     "unit_key": "degF",
+     "view": "mean",
+     "reference": null
+    },
+    "BRG_NDE_TEMP": {
+     "signal": "t_nde",
+     "unit_key": "degF",
+     "view": "mean",
+     "reference": null
+    },
+    "MTR_WDG_TEMP": {
+     "signal": "t_wdg",
+     "unit_key": "degF",
+     "view": "mean",
+     "reference": null
+    },
+    "VIB_DE": {
+     "signal": "vib",
+     "unit_key": "in_s",
+     "view": "mean",
+     "reference": null
+    },
+    "TOTALIZER": {
+     "signal": "tot",
+     "unit_key": "usgal",
+     "view": "inst",
+     "reference": null
+    }
+   }
+  },
+  "S_05": {
+   "family": "single-screw plastic pipe extruder",
+   "seed": [
+    20261215,
+    5
+   ],
+   "p_atm_pa": 101325.0,
+   "signals": {
+    "z1": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      453.15,
+      1.2
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": "actual",
+     "note": ""
+    },
+    "z2": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      468.15,
+      1.2
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": "actual",
+     "note": ""
+    },
+    "z3": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      478.15,
+      1.5
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": "actual",
+     "note": "zone 3 is fan-cooled only, no heater set point"
+    },
+    "z4": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      483.15,
+      1.2
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": "actual",
+     "note": ""
+    },
+    "z1sp": {
+     "qk": "temperature",
+     "gen": "choice",
+     "args": [
+      [
+       453.15
+      ]
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": "commanded",
+     "note": ""
+    },
+    "z2sp": {
+     "qk": "temperature",
+     "gen": "choice",
+     "args": [
+      [
+       468.15,
+       470.15
+      ]
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": "commanded",
+     "note": ""
+    },
+    "z4sp": {
+     "qk": "temperature",
+     "gen": "choice",
+     "args": [
+      [
+       483.15
+      ]
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": "commanded",
+     "note": ""
+    },
+    "p_melt": {
+     "qk": "pressure",
+     "gen": "normal",
+     "args": [
+      24101325.0,
+      600000.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "t_melt": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      486.15,
+      1.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "n": {
+     "qk": "rotational speed",
+     "gen": "normal",
+     "args": [
+      1.0333333333333334,
+      0.008333333333333333
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": "actual",
+     "note": ""
+    },
+    "nsp": {
+     "qk": "rotational speed",
+     "gen": "choice",
+     "args": [
+      [
+       1.0333333333333334,
+       1.0
+      ]
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": "commanded",
+     "note": ""
+    },
+    "tq": {
+     "qk": "torque",
+     "gen": "normal",
+     "args": [
+      2900.0,
+      120.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "ld": {
+     "qk": "current ratio",
+     "gen": "normal",
+     "args": [
+      0.66,
+      0.03
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "out": {
+     "qk": "mass flow rate",
+     "gen": "normal",
+     "args": [
+      0.08611111111111111,
+      0.0016666666666666668
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "v_pull": {
+     "qk": "linear speed",
+     "gen": "normal",
+     "args": [
+      0.06666666666666667,
+      0.0008333333333333334
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "hop": {
+     "qk": "mass",
+     "gen": "normal",
+     "args": [
+      85.0,
+      10.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "vac": {
+     "qk": "pressure",
+     "gen": "normal",
+     "args": [
+      66325.0,
+      1000.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    }
+   },
+   "aux": {
+    "ts": {
+     "kind": "time",
+     "scope": "event time",
+     "note": "",
+     "start": "2026-06-03T08:00:00",
+     "dt": 5
+    },
+    "wo": {
+     "kind": "const",
+     "scope": "order",
+     "note": "",
+     "value": "WO-26-1183"
+    }
+   },
+   "bindings": {
+    "ts": {
+     "aux": "ts",
+     "format": "iso_z"
+    },
+    "OrderNo": {
+     "aux": "wo",
+     "format": null
+    },
+    "Z1_PV": {
+     "signal": "z1",
+     "unit_key": "degC",
+     "view": "inst",
+     "reference": null
+    },
+    "Z2_PV": {
+     "signal": "z2",
+     "unit_key": "degC",
+     "view": "inst",
+     "reference": null
+    },
+    "Z3_PV": {
+     "signal": "z3",
+     "unit_key": "degC",
+     "view": "inst",
+     "reference": null
+    },
+    "Z4_PV": {
+     "signal": "z4",
+     "unit_key": "degC",
+     "view": "inst",
+     "reference": null
+    },
+    "Z1_SP": {
+     "signal": "z1sp",
+     "unit_key": "degC",
+     "view": "inst",
+     "reference": null
+    },
+    "Z2_SP": {
+     "signal": "z2sp",
+     "unit_key": "degC",
+     "view": "inst",
+     "reference": null
+    },
+    "Z4_SP": {
+     "signal": "z4sp",
+     "unit_key": "degC",
+     "view": "inst",
+     "reference": null
+    },
+    "MeltP": {
+     "signal": "p_melt",
+     "unit_key": "psi",
+     "view": "inst",
+     "reference": "gauge"
+    },
+    "MeltT": {
+     "signal": "t_melt",
+     "unit_key": "degC",
+     "view": "inst",
+     "reference": null
+    },
+    "ScrewN": {
+     "signal": "n",
+     "unit_key": "rpm",
+     "view": "inst",
+     "reference": null
+    },
+    "ScrewN_SP": {
+     "signal": "nsp",
+     "unit_key": "rpm",
+     "view": "inst",
+     "reference": null
+    },
+    "DrvTq": {
+     "signal": "tq",
+     "unit_key": "pctTq4200",
+     "view": "inst",
+     "reference": null
+    },
+    "DrvLoad": {
+     "signal": "ld",
+     "unit_key": "percent",
+     "view": "inst",
+     "reference": null
+    },
+    "Output": {
+     "signal": "out",
+     "unit_key": "kg/h",
+     "view": "inst",
+     "reference": null
+    },
+    "HaulOff": {
+     "signal": "v_pull",
+     "unit_key": "ft/min",
+     "view": "inst",
+     "reference": null
+    },
+    "HopperWt": {
+     "signal": "hop",
+     "unit_key": "lb",
+     "view": "inst",
+     "reference": null
+    },
+    "Vac_tank": {
+     "signal": "vac",
+     "unit_key": "mbar",
+     "view": "inst",
+     "reference": "gauge"
+    }
+   }
+  },
+  "S_06": {
+   "family": "fire-tube steam boiler",
+   "seed": [
+    20261215,
+    6
+   ],
+   "p_atm_pa": 101325.0,
+   "signals": {
+    "p_st": {
+     "qk": "pressure",
+     "gen": "normal",
+     "args": [
+      1151325.0,
+      20000.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": "actual",
+     "note": ""
+    },
+    "p_sp": {
+     "qk": "pressure",
+     "gen": "choice",
+     "args": [
+      [
+       1151325.0,
+       1201325.0
+      ]
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": "commanded",
+     "note": ""
+    },
+    "p_fur": {
+     "qk": "pressure",
+     "gen": "normal",
+     "args": [
+      101412.1811185,
+      12.4544455
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "t_fw": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      378.15,
+      1.5
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "t_flue": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      458.15,
+      4.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "o2": {
+     "qk": "amount fraction O2",
+     "gen": "normal",
+     "args": [
+      0.031,
+      0.004
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "q_fw": {
+     "qk": "volumetric flow",
+     "gen": "normal",
+     "args": [
+      0.002638888888888889,
+      0.00011111111111111112
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "q_gas": {
+     "qk": "normal volumetric flow",
+     "gen": "normal",
+     "args": [
+      0.2,
+      0.008333333333333333
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "m_st": {
+     "qk": "mass flow rate",
+     "gen": "normal",
+     "args": [
+      2.5555555555555554,
+      0.08333333333333333
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "cond": {
+     "qk": "electrolytic conductivity",
+     "gen": "normal",
+     "args": [
+      0.0025,
+      0.0003
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "ph": {
+     "qk": "pH",
+     "gen": "normal",
+     "args": [
+      9.3,
+      0.1
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "zv": {
+     "qk": "valve opening ratio",
+     "gen": "normal",
+     "args": [
+      0.58,
+      0.05
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "fr": {
+     "qk": "firing rate ratio",
+     "gen": "normal",
+     "args": [
+      0.62,
+      0.05
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "lvl": {
+     "qk": "level deviation from NWL",
+     "gen": "normal",
+     "args": [
+      0.004,
+      0.012
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    }
+   },
+   "aux": {
+    "ts": {
+     "kind": "time",
+     "scope": "event time",
+     "note": "",
+     "start": "2026-01-28T00:00:00",
+     "dt": 60
+    },
+    "bd": {
+     "kind": "choice",
+     "scope": "flag",
+     "note": "",
+     "values": [
+      false,
+      false,
+      false,
+      true
+     ]
+    },
+    "bs": {
+     "kind": "choice",
+     "scope": "state",
+     "note": "",
+     "values": [
+      "HIGH_FIRE",
+      "MODULATING",
+      "MODULATING"
+     ]
+    }
+   },
+   "bindings": {
+    "Zeit": {
+     "aux": "ts",
+     "format": "iso_off:60"
+    },
+    "BD_VLV": {
+     "aux": "bd",
+     "format": null
+    },
+    "Burner_State": {
+     "aux": "bs",
+     "format": null
+    },
+    "PI_101": {
+     "signal": "p_st",
+     "unit_key": "MPa",
+     "view": "inst",
+     "reference": "gauge"
+    },
+    "PIC_101_SP": {
+     "signal": "p_sp",
+     "unit_key": "MPa",
+     "view": "inst",
+     "reference": "gauge"
+    },
+    "PI_102": {
+     "signal": "p_fur",
+     "unit_key": "inH2O",
+     "view": "inst",
+     "reference": "gauge"
+    },
+    "TI_201": {
+     "signal": "t_fw",
+     "unit_key": "degC",
+     "view": "inst",
+     "reference": null
+    },
+    "TI_301": {
+     "signal": "t_flue",
+     "unit_key": "degF",
+     "view": "inst",
+     "reference": null
+    },
+    "AI_301": {
+     "signal": "o2",
+     "unit_key": "percent",
+     "view": "inst",
+     "reference": null
+    },
+    "FI_201": {
+     "signal": "q_fw",
+     "unit_key": "m3/h",
+     "view": "inst",
+     "reference": null
+    },
+    "FI_401": {
+     "signal": "q_gas",
+     "unit_key": "Nm3/h",
+     "view": "inst",
+     "reference": null
+    },
+    "FI_501": {
+     "signal": "m_st",
+     "unit_key": "kg/h",
+     "view": "inst",
+     "reference": null
+    },
+    "CI_201": {
+     "signal": "cond",
+     "unit_key": "uS/cm",
+     "view": "inst",
+     "reference": null
+    },
+    "AI_202": {
+     "signal": "ph",
+     "unit_key": "pH",
+     "view": "inst",
+     "reference": null
+    },
+    "ZI_401": {
+     "signal": "zv",
+     "unit_key": "percent",
+     "view": "inst",
+     "reference": null
+    },
+    "FR_401": {
+     "signal": "fr",
+     "unit_key": "percent",
+     "view": "inst",
+     "reference": null
+    },
+    "LI_101": {
+     "signal": "lvl",
+     "unit_key": "mm",
+     "view": "inst",
+     "reference": null
+    }
+   }
+  },
+  "S_07": {
+   "family": "hydraulic injection moulding machine",
+   "seed": [
+    20261215,
+    7
+   ],
+   "p_atm_pa": 101325.0,
+   "signals": {
+    "p_inj": {
+     "qk": "pressure (time trace)",
+     "gen": "normal",
+     "args": [
+      125101325.0,
+      3000000.0
+     ],
+     "n": 40,
+     "tsd": 400000.0,
+     "ref": null,
+     "role": null,
+     "note": "40 equidistant samples over fill and pack",
+     "base": 101325.0
+    },
+    "p_hsp": {
+     "qk": "pressure",
+     "gen": "choice",
+     "args": [
+      [
+       65101325.0,
+       70101325.0
+      ]
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": "commanded",
+     "note": ""
+    },
+    "ct": {
+     "qk": "cycle duration",
+     "gen": "normal",
+     "args": [
+      38.2,
+      0.3
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "it": {
+     "qk": "injection duration",
+     "gen": "normal",
+     "args": [
+      1.85,
+      0.04
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "cool": {
+     "qk": "cooling duration",
+     "gen": "choice",
+     "args": [
+      [
+       22.0
+      ]
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "cush": {
+     "qk": "length",
+     "gen": "normal",
+     "args": [
+      0.0062,
+      0.0003
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "t_noz": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      563.15,
+      1.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "t_a": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      358.15,
+      0.8
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "t_b": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      353.15,
+      0.8
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "fc": {
+     "qk": "force",
+     "gen": "normal",
+     "args": [
+      1601359.78149378,
+      17792.886461042
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "sw": {
+     "qk": "mass",
+     "gen": "normal",
+     "args": [
+      0.2465,
+      0.0012
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    }
+   },
+   "aux": {
+    "ts": {
+     "kind": "time",
+     "scope": "event time (shot start)",
+     "note": "",
+     "start": "2026-07-14T06:00:00",
+     "dt": 38,
+     "jitter": 1
+    },
+    "rec": {
+     "kind": "lag",
+     "scope": "logging/processing time",
+     "note": "",
+     "ref": "ts",
+     "lo": 40,
+     "hi": 95
+    },
+    "shots": {
+     "kind": "seq",
+     "scope": "lifetime machine counter",
+     "note": "",
+     "start": 1843270,
+     "step": 1
+    },
+    "mshots": {
+     "kind": "seq",
+     "scope": "counter since mould mount",
+     "note": "",
+     "start": 2210,
+     "step": 1
+    },
+    "mold": {
+     "kind": "const",
+     "scope": "mould id",
+     "note": "",
+     "value": "M-0457"
+    },
+    "lot": {
+     "kind": "const",
+     "scope": "material lot",
+     "note": "",
+     "value": "LOT 26-0712-PA66"
+    },
+    "alarm": {
+     "kind": "choice",
+     "scope": "code",
+     "note": "",
+     "values": [
+      "",
+      "",
+      "",
+      "E107 CUSHION LOW"
+     ]
+    }
+   },
+   "bindings": {
+    "ShotTime": {
+     "aux": "ts",
+     "format": "iso_z"
+    },
+    "RecordedAt": {
+     "aux": "rec",
+     "format": "iso_z"
+    },
+    "ShotCounter": {
+     "aux": "shots",
+     "format": null
+    },
+    "MoldShots": {
+     "aux": "mshots",
+     "format": null
+    },
+    "MoldID": {
+     "aux": "mold",
+     "format": null
+    },
+    "MatLot": {
+     "aux": "lot",
+     "format": null
+    },
+    "Alarm": {
+     "aux": "alarm",
+     "format": null
+    },
+    "Cycle_s": {
+     "signal": "ct",
+     "unit_key": "s",
+     "view": "inst",
+     "reference": null
+    },
+    "InjTime_s": {
+     "signal": "it",
+     "unit_key": "s",
+     "view": "inst",
+     "reference": null
+    },
+    "CoolTime_s": {
+     "signal": "cool",
+     "unit_key": "s",
+     "view": "inst",
+     "reference": null
+    },
+    "P_inj_curve": {
+     "signal": "p_inj",
+     "unit_key": "bar",
+     "view": "array",
+     "reference": "gauge"
+    },
+    "P_hold_SP": {
+     "signal": "p_hsp",
+     "unit_key": "bar",
+     "view": "inst",
+     "reference": "gauge"
+    },
+    "Cushion": {
+     "signal": "cush",
+     "unit_key": "mm",
+     "view": "inst",
+     "reference": null
+    },
+    "T_nozzle": {
+     "signal": "t_noz",
+     "unit_key": "degC",
+     "view": "inst",
+     "reference": null
+    },
+    "T_mold_A": {
+     "signal": "t_a",
+     "unit_key": "degC",
+     "view": "inst",
+     "reference": null
+    },
+    "T_mold_B": {
+     "signal": "t_b",
+     "unit_key": "degC",
+     "view": "inst",
+     "reference": null
+    },
+    "ClampF": {
+     "signal": "fc",
+     "unit_key": "tonf_us",
+     "view": "inst",
+     "reference": null
+    },
+    "ShotWt": {
+     "signal": "sw",
+     "unit_key": "g",
+     "view": "inst",
+     "reference": null
+    }
+   }
+  },
+  "S_08": {
+   "family": "induction melting furnace",
+   "seed": [
+    20261215,
+    8
+   ],
+   "p_atm_pa": 101325.0,
+   "signals": {
+    "t_bath": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      1818.15,
+      10.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "t_tap": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      1783.15,
+      12.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "e_steps": {
+     "qk": "energy per melt step",
+     "gen": "normal",
+     "args": [
+      11880000000.0,
+      288000000.0
+     ],
+     "n": 6,
+     "tsd": 18000000.0,
+     "ref": null,
+     "role": null,
+     "note": "energy per melting step 1..6; heat energy = sum",
+     "base": 0.0
+    },
+    "p_avg": {
+     "qk": "active power (heat mean)",
+     "gen": "normal",
+     "args": [
+      3300000.0,
+      100000.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "f": {
+     "qk": "frequency",
+     "gen": "normal",
+     "args": [
+      250.0,
+      4.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "u": {
+     "qk": "voltage",
+     "gen": "normal",
+     "args": [
+      2800.0,
+      60.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "t_cwi": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      301.15,
+      1.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "t_cwo": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      314.15,
+      1.5
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "q_cw": {
+     "qk": "volumetric flow",
+     "gen": "normal",
+     "args": [
+      0.007,
+      0.00016666666666666666
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "m_ch": {
+     "qk": "mass",
+     "gen": "normal",
+     "args": [
+      6050.0,
+      150.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "m_tap": {
+     "qk": "mass",
+     "gen": "normal",
+     "args": [
+      5900.0,
+      150.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "dur": {
+     "qk": "power-on duration",
+     "gen": "normal",
+     "args": [
+      3720.0,
+      180.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    }
+   },
+   "aux": {
+    "ts": {
+     "kind": "time",
+     "scope": "event time (power on)",
+     "note": "",
+     "start": "2026-02-16T03:00:00",
+     "dt": 5400,
+     "jitter": 300
+    },
+    "te": {
+     "kind": "lag",
+     "scope": "event time (tap)",
+     "note": "",
+     "ref": "ts",
+     "lo": 3800,
+     "hi": 4600
+    },
+    "hid": {
+     "kind": "uniq",
+     "scope": "global heat id",
+     "note": "",
+     "fmt": "26-{:06d}",
+     "start": 4120,
+     "maxgap": 1
+    },
+    "hday": {
+     "kind": "batchidx",
+     "scope": "heat number within day",
+     "note": "",
+     "size": 16,
+     "offset": 3
+    },
+    "op": {
+     "kind": "choice",
+     "scope": "operator badge",
+     "note": "",
+     "values": [
+      "B1027",
+      "B1188",
+      "B0954"
+     ]
+    }
+   },
+   "bindings": {
+    "HeatID": {
+     "aux": "hid",
+     "format": null
+    },
+    "HeatNoDay": {
+     "aux": "hday",
+     "format": null
+    },
+    "Start": {
+     "aux": "ts",
+     "format": "iso_z"
+    },
+    "End": {
+     "aux": "te",
+     "format": "iso_z"
+    },
+    "Operator": {
+     "aux": "op",
+     "format": null
+    },
+    "T_bath": {
+     "signal": "t_bath",
+     "unit_key": "degC",
+     "view": "inst",
+     "reference": null
+    },
+    "T_tap": {
+     "signal": "t_tap",
+     "unit_key": "degC",
+     "view": "inst",
+     "reference": null
+    },
+    "E_steps": {
+     "signal": "e_steps",
+     "unit_key": "kWh",
+     "view": "array",
+     "reference": null
+    },
+    "P_avg": {
+     "signal": "p_avg",
+     "unit_key": "kW",
+     "view": "inst",
+     "reference": null
+    },
+    "f_coil": {
+     "signal": "f",
+     "unit_key": "Hz",
+     "view": "inst",
+     "reference": null
+    },
+    "U_coil": {
+     "signal": "u",
+     "unit_key": "V",
+     "view": "inst",
+     "reference": null
+    },
+    "Temp_1": {
+     "signal": "t_cwi",
+     "unit_key": "degC",
+     "view": "inst",
+     "reference": null
+    },
+    "Temp_2": {
+     "signal": "t_cwo",
+     "unit_key": "degC",
+     "view": "inst",
+     "reference": null
+    },
+    "CW_flow": {
+     "signal": "q_cw",
+     "unit_key": "L/min",
+     "view": "inst",
+     "reference": null
+    },
+    "ChargeWt": {
+     "signal": "m_ch",
+     "unit_key": "t",
+     "view": "inst",
+     "reference": null
+    },
+    "TapWt": {
+     "signal": "m_tap",
+     "unit_key": "t",
+     "view": "inst",
+     "reference": null
+    },
+    "MeltDur": {
+     "signal": "dur",
+     "unit_key": "min",
+     "view": "inst",
+     "reference": null
+    }
+   }
+  },
+  "S_09": {
+   "family": "hydraulic stamping press",
+   "seed": [
+    20261215,
+    9
+   ],
+   "p_atm_pa": 101325.0,
+   "signals": {
+    "force": {
+     "qk": "force (stroke trace)",
+     "gen": "normal",
+     "args": [
+      3600000.0,
+      100000.0
+     ],
+     "n": 30,
+     "tsd": 10000.0,
+     "ref": null,
+     "role": null,
+     "note": "30 samples over the working stroke",
+     "base": 0.0
+    },
+    "spm": {
+     "qk": "stroke frequency",
+     "gen": "normal",
+     "args": [
+      0.25,
+      0.005
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "p_sys": {
+     "qk": "pressure",
+     "gen": "normal",
+     "args": [
+      21101325.0,
+      300000.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": "gauge transmitter; reference not documented"
+    },
+    "p_cush": {
+     "qk": "pressure",
+     "gen": "normal",
+     "args": [
+      9601325.0,
+      200000.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "t_oil": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      319.15,
+      1.5
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "lvl": {
+     "qk": "fill ratio",
+     "gen": "normal",
+     "args": [
+      0.72,
+      0.02
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "bdc": {
+     "qk": "length",
+     "gen": "normal",
+     "args": [
+      0.6096,
+      0.0002
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "i": {
+     "qk": "electric current",
+     "gen": "normal",
+     "args": [
+      165.0,
+      9.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "v_appr": {
+     "qk": "linear speed",
+     "gen": "normal",
+     "args": [
+      0.35,
+      0.01
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "t_hall": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      295.15,
+      1.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    }
+   },
+   "aux": {
+    "ts": {
+     "kind": "time",
+     "scope": "event time (stroke)",
+     "note": "",
+     "start": "2026-09-01T06:00:00",
+     "dt": 4
+    },
+    "shift": {
+     "kind": "choice",
+     "scope": "label",
+     "note": "",
+     "values": [
+      "Early",
+      "Late"
+     ]
+    },
+    "tot": {
+     "kind": "seq",
+     "scope": "lifetime press counter",
+     "note": "",
+     "start": 9120455,
+     "step": 1
+    },
+    "die": {
+     "kind": "seq",
+     "scope": "counter since die change",
+     "note": "",
+     "start": 311,
+     "step": 1
+    },
+    "did": {
+     "kind": "const",
+     "scope": "die id",
+     "note": "",
+     "value": "D-2231"
+    },
+    "ok": {
+     "kind": "choice",
+     "scope": "flag",
+     "note": "",
+     "values": [
+      true,
+      true,
+      true,
+      true,
+      false
+     ]
+    }
+   },
+   "bindings": {
+    "epoch": {
+     "aux": "ts",
+     "format": "epoch_s"
+    },
+    "StrokeTotal": {
+     "aux": "tot",
+     "format": null
+    },
+    "DieStrokes": {
+     "aux": "die",
+     "format": null
+    },
+    "DieID": {
+     "aux": "did",
+     "format": null
+    },
+    "PartOK": {
+     "aux": "ok",
+     "format": null
+    },
+    "Force_kN": {
+     "signal": "force",
+     "unit_key": "kN",
+     "view": "array",
+     "reference": null
+    },
+    "SPM": {
+     "signal": "spm",
+     "unit_key": "per_min",
+     "view": "inst",
+     "reference": null
+    },
+    "P_sys": {
+     "signal": "p_sys",
+     "unit_key": "bar",
+     "view": "inst",
+     "reference": "gauge"
+    },
+    "P_cush": {
+     "signal": "p_cush",
+     "unit_key": "bar",
+     "view": "inst",
+     "reference": "gauge"
+    },
+    "T_oil": {
+     "signal": "t_oil",
+     "unit_key": "degC",
+     "view": "inst",
+     "reference": null
+    },
+    "L_tank": {
+     "signal": "lvl",
+     "unit_key": "percent",
+     "view": "inst",
+     "reference": null
+    },
+    "Ram_BDC": {
+     "signal": "bdc",
+     "unit_key": "in",
+     "view": "inst",
+     "reference": null
+    },
+    "I_pump": {
+     "signal": "i",
+     "unit_key": "A",
+     "view": "inst",
+     "reference": null
+    },
+    "V_appr": {
+     "signal": "v_appr",
+     "unit_key": "mm/s",
+     "view": "inst",
+     "reference": null
+    },
+    "T_hall": {
+     "signal": "t_hall",
+     "unit_key": "degC",
+     "view": "inst",
+     "reference": null
+    },
+    "Shift": {
+     "aux": "shift",
+     "format": null
+    }
+   }
+  },
+  "S_10": {
+   "family": "vacuum heat-treatment furnace",
+   "seed": [
+    20261215,
+    10
+   ],
+   "p_atm_pa": 101325.0,
+   "signals": {
+    "p_ch": {
+     "qk": "pressure",
+     "gen": "normal",
+     "args": [
+      0.33,
+      0.03
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": "absolute vacuum"
+    },
+    "p_bf": {
+     "qk": "pressure",
+     "gen": "normal",
+     "args": [
+      201325.0,
+      5000.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "tc": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      1325.15,
+      1.5
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": "actual",
+     "note": ""
+    },
+    "tov": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      1333.15,
+      1.5
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "tl": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      1313.15,
+      3.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "sp": {
+     "qk": "temperature",
+     "gen": "choice",
+     "args": [
+      [
+       1323.15
+      ]
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": "commanded",
+     "note": ""
+    },
+    "ho": {
+     "qk": "output ratio",
+     "gen": "normal",
+     "args": [
+      0.38,
+      0.03
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "fan": {
+     "qk": "rotational speed",
+     "gen": "normal",
+     "args": [
+      24.666666666666668,
+      0.08333333333333333
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "tcw": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      304.15,
+      1.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "el": {
+     "qk": "elapsed cycle time",
+     "gen": "counter",
+     "args": [
+      5700.0,
+      60.0,
+      0.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "leak": {
+     "qk": "gas throughput",
+     "gen": "normal",
+     "args": [
+      0.0004,
+      5e-05
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    }
+   },
+   "aux": {
+    "ts": {
+     "kind": "time",
+     "scope": "event time",
+     "note": "",
+     "start": "2026-10-05T00:00:00",
+     "dt": 60
+    },
+    "load": {
+     "kind": "const",
+     "scope": "load (batch) id",
+     "note": "",
+     "value": "L26-4471"
+    },
+    "rcp": {
+     "kind": "const",
+     "scope": "recipe",
+     "note": "",
+     "value": "HT-17-4PH-H1025"
+    },
+    "step": {
+     "kind": "choice",
+     "scope": "code",
+     "note": "",
+     "values": [
+      4
+     ]
+    }
+   },
+   "bindings": {
+    "Time": {
+     "aux": "ts",
+     "format": "iso_z"
+    },
+    "LoadNo": {
+     "aux": "load",
+     "format": null
+    },
+    "Recipe": {
+     "aux": "rcp",
+     "format": null
+    },
+    "Step": {
+     "aux": "step",
+     "format": null
+    },
+    "Elapsed": {
+     "signal": "el",
+     "unit_key": "min",
+     "view": "inst",
+     "reference": null
+    },
+    "P_chamber": {
+     "signal": "p_ch",
+     "unit_key": "Torr",
+     "view": "inst",
+     "reference": "absolute"
+    },
+    "P_backfill": {
+     "signal": "p_bf",
+     "unit_key": "bar",
+     "view": "inst",
+     "reference": "gauge"
+    },
+    "TC_ctrl": {
+     "signal": "tc",
+     "unit_key": "degC",
+     "view": "inst",
+     "reference": null
+    },
+    "TC_ovt": {
+     "signal": "tov",
+     "unit_key": "degC",
+     "view": "inst",
+     "reference": null
+    },
+    "TC_load": {
+     "signal": "tl",
+     "unit_key": "degF",
+     "view": "inst",
+     "reference": null
+    },
+    "SP_temp": {
+     "signal": "sp",
+     "unit_key": "degC",
+     "view": "inst",
+     "reference": null
+    },
+    "HeatOut": {
+     "signal": "ho",
+     "unit_key": "percent",
+     "view": "inst",
+     "reference": null
+    },
+    "FanSpd": {
+     "signal": "fan",
+     "unit_key": "rpm",
+     "view": "inst",
+     "reference": null
+    },
+    "T_cw": {
+     "signal": "tcw",
+     "unit_key": "degC",
+     "view": "inst",
+     "reference": null
+    },
+    "LeakRate": {
+     "signal": "leak",
+     "unit_key": "mbarL/s",
+     "view": "inst",
+     "reference": null
+    }
+   }
+  },
+  "S_11": {
+   "family": "baghouse dust collector with ID fan",
+   "seed": [
+    20261215,
+    11
+   ],
+   "p_atm_pa": 101325.0,
+   "signals": {
+    "dp": {
+     "qk": "differential pressure",
+     "gen": "normal",
+     "args": [
+      1046.173422,
+      74.72667299999999
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": "differential",
+     "role": null,
+     "note": ""
+    },
+    "p_duct": {
+     "qk": "pressure",
+     "gen": "normal",
+     "args": [
+      99475.0,
+      60.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "p_pulse": {
+     "qk": "pressure",
+     "gen": "normal",
+     "args": [
+      721853.1563851526,
+      15000.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "n": {
+     "qk": "rotational speed",
+     "gen": "normal",
+     "args": [
+      19.666666666666668,
+      0.06666666666666667
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "f": {
+     "qk": "frequency",
+     "gen": "normal",
+     "args": [
+      49.5,
+      0.6
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "cmd": {
+     "qk": "speed demand ratio",
+     "gen": "normal",
+     "args": [
+      0.83,
+      0.02
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": "commanded",
+     "note": ""
+    },
+    "i": {
+     "qk": "electric current",
+     "gen": "normal",
+     "args": [
+      212.0,
+      7.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "vib": {
+     "qk": "vibration velocity RMS",
+     "gen": "normal",
+     "args": [
+      0.0028,
+      0.0003
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "t": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      401.15,
+      3.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "rh": {
+     "qk": "relative humidity",
+     "gen": "normal",
+     "args": [
+      0.18,
+      0.02
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "dust": {
+     "qk": "mass concentration",
+     "gen": "normal",
+     "args": [
+      3.1e-06,
+      6e-07
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "t_out": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      394.15,
+      3.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    }
+   },
+   "aux": {
+    "ts": {
+     "kind": "time",
+     "scope": "event time",
+     "note": "",
+     "start": "2026-11-02T14:00:00",
+     "dt": 30
+    },
+    "pulses": {
+     "kind": "mono",
+     "scope": "lifetime activation counter",
+     "note": "",
+     "start": 551200,
+     "lo": 0,
+     "hi": 3
+    },
+    "comp": {
+     "kind": "choice",
+     "scope": "code",
+     "note": "",
+     "values": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "none"
+     ]
+    },
+    "hop": {
+     "kind": "choice",
+     "scope": "flag",
+     "note": "",
+     "values": [
+      false,
+      false,
+      false,
+      true
+     ]
+    }
+   },
+   "bindings": {
+    "ts_utc": {
+     "aux": "ts",
+     "format": "naive_ms"
+    },
+    "PULSES": {
+     "aux": "pulses",
+     "format": null
+    },
+    "COMPARTMENT": {
+     "aux": "comp",
+     "format": null
+    },
+    "DP_BAGS": {
+     "signal": "dp",
+     "unit_key": "inH2O",
+     "view": "inst",
+     "reference": null
+    },
+    "P_DUCT": {
+     "signal": "p_duct",
+     "unit_key": "Pa",
+     "view": "inst",
+     "reference": "gauge"
+    },
+    "P_PULSE": {
+     "signal": "p_pulse",
+     "unit_key": "psi",
+     "view": "inst",
+     "reference": "gauge"
+    },
+    "FAN_RPM": {
+     "signal": "n",
+     "unit_key": "rpm",
+     "view": "inst",
+     "reference": null
+    },
+    "FAN_HZ": {
+     "signal": "f",
+     "unit_key": "Hz",
+     "view": "inst",
+     "reference": null
+    },
+    "FAN_SPD_CMD": {
+     "signal": "cmd",
+     "unit_key": "percent",
+     "view": "inst",
+     "reference": null
+    },
+    "FAN_AMPS": {
+     "signal": "i",
+     "unit_key": "A",
+     "view": "inst",
+     "reference": null
+    },
+    "FAN_VIB": {
+     "signal": "vib",
+     "unit_key": "mm/s",
+     "view": "inst",
+     "reference": null
+    },
+    "T_IN": {
+     "signal": "t",
+     "unit_key": "degC",
+     "view": "inst",
+     "reference": null
+    },
+    "T_OUT": {
+     "signal": "t_out",
+     "unit_key": "degC",
+     "view": "inst",
+     "reference": null
+    },
+    "HOPPER_HI": {
+     "aux": "hop",
+     "format": null
+    },
+    "RH_IN": {
+     "signal": "rh",
+     "unit_key": "percent",
+     "view": "inst",
+     "reference": null
+    },
+    "DUST_OUT": {
+     "signal": "dust",
+     "unit_key": "mg/m3",
+     "view": "inst",
+     "reference": null
+    }
+   }
+  },
+  "S_12": {
+   "family": "diesel generating set",
+   "seed": [
+    20261215,
+    12
+   ],
+   "p_atm_pa": 101325.0,
+   "signals": {
+    "n": {
+     "qk": "rotational speed",
+     "gen": "normal",
+     "args": [
+      25.0,
+      0.025
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "f": {
+     "qk": "frequency",
+     "gen": "normal",
+     "args": [
+      50.0,
+      0.05
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "u": {
+     "qk": "voltage (AC rms)",
+     "gen": "normal",
+     "args": [
+      400.0,
+      2.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "i": {
+     "qk": "electric current (3-phase mean)",
+     "gen": "normal",
+     "args": [
+      720.0,
+      30.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "p": {
+     "qk": "active power",
+     "gen": "normal",
+     "args": [
+      450000.0,
+      20000.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "s": {
+     "qk": "apparent power",
+     "gen": "normal",
+     "args": [
+      520000.0,
+      20000.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "q": {
+     "qk": "reactive power",
+     "gen": "normal",
+     "args": [
+      255000.0,
+      12000.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "pf": {
+     "qk": "power factor",
+     "gen": "normal",
+     "args": [
+      0.87,
+      0.02
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "fuel": {
+     "qk": "volumetric flow",
+     "gen": "normal",
+     "args": [
+      3.194444444444445e-05,
+      1.6666666666666667e-06
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "lvl": {
+     "qk": "fill ratio",
+     "gen": "normal",
+     "args": [
+      0.64,
+      0.03
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "t_cool": {
+     "qk": "temperature",
+     "gen": "normal",
+     "args": [
+      359.15,
+      1.5
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "t_exh": {
+     "qk": "temperature (per cylinder)",
+     "gen": "normal",
+     "args": [
+      743.15,
+      10.0
+     ],
+     "n": 12,
+     "tsd": 12.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "p_oil": {
+     "qk": "pressure",
+     "gen": "normal",
+     "args": [
+      521325.0,
+      12000.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": "gauge sender; reference not documented"
+    },
+    "vb": {
+     "qk": "voltage (DC)",
+     "gen": "normal",
+     "args": [
+      27.4,
+      0.2
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    },
+    "hrs": {
+     "qk": "operating time",
+     "gen": "counter",
+     "args": [
+      31723200.0,
+      60.0,
+      0.0
+     ],
+     "n": null,
+     "tsd": 0.0,
+     "ref": null,
+     "role": null,
+     "note": ""
+    }
+   },
+   "aux": {
+    "ts": {
+     "kind": "time",
+     "scope": "event time",
+     "note": "",
+     "start": "2026-12-01T00:00:00",
+     "dt": 60
+    },
+    "gs": {
+     "kind": "const",
+     "scope": "asset tag",
+     "note": "",
+     "value": "DG-03"
+    }
+   },
+   "bindings": {
+    "RecTime": {
+     "aux": "ts",
+     "format": "epoch_ms"
+    },
+    "GenSet": {
+     "aux": "gs",
+     "format": null
+    },
+    "EngSpd": {
+     "signal": "n",
+     "unit_key": "rpm",
+     "view": "inst",
+     "reference": null
+    },
+    "GenFreq": {
+     "signal": "f",
+     "unit_key": "Hz",
+     "view": "inst",
+     "reference": null
+    },
+    "GenV_LL": {
+     "signal": "u",
+     "unit_key": "V",
+     "view": "inst",
+     "reference": null
+    },
+    "GenI_avg": {
+     "signal": "i",
+     "unit_key": "A",
+     "view": "inst",
+     "reference": null
+    },
+    "GenP": {
+     "signal": "p",
+     "unit_key": "kW",
+     "view": "inst",
+     "reference": null
+    },
+    "GenS": {
+     "signal": "s",
+     "unit_key": "kVA",
+     "view": "inst",
+     "reference": null
+    },
+    "GenQ": {
+     "signal": "q",
+     "unit_key": "kvar",
+     "view": "inst",
+     "reference": null
+    },
+    "PF": {
+     "signal": "pf",
+     "unit_key": "fraction",
+     "view": "inst",
+     "reference": null
+    },
+    "FuelRate": {
+     "signal": "fuel",
+     "unit_key": "L/h",
+     "view": "inst",
+     "reference": null
+    },
+    "FuelLvl": {
+     "signal": "lvl",
+     "unit_key": "percent",
+     "view": "inst",
+     "reference": null
+    },
+    "T_cool": {
+     "signal": "t_cool",
+     "unit_key": "degF",
+     "view": "inst",
+     "reference": null
+    },
+    "T_exh": {
+     "signal": "t_exh",
+     "unit_key": "degC",
+     "view": "array",
+     "reference": null
+    },
+    "P_oil": {
+     "signal": "p_oil",
+     "unit_key": "kPa",
+     "view": "inst",
+     "reference": "gauge"
+    },
+    "V_batt": {
+     "signal": "vb",
+     "unit_key": "Vdc",
+     "view": "inst",
+     "reference": null
+    },
+    "RunHrs": {
+     "signal": "hrs",
+     "unit_key": "h",
+     "view": "inst",
+     "reference": null
+    }
+   }
+  }
+ }
+}

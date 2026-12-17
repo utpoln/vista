@@ -1,0 +1,250 @@
+{
+ "pair_id": "C_test_06",
+ "dataset": "C",
+ "family": "injection_molding",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_06_source",
+  "role": "source",
+  "family": "injection_molding",
+  "description": "Synthetic injection molding telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "SY-224",
+    "datatype": "float",
+    "description": "frequency sensed at barrel",
+    "unit": "Hz",
+    "sample_values": [
+     48.3667,
+     53.97742,
+     47.98585
+    ]
+   },
+   {
+    "name": "machine_seq",
+    "datatype": "integer",
+    "description": "sequence counter of the machine, resets every shift",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "Barrel temperature",
+    "datatype": "float",
+    "description": "temperature sensed at barrel in Celsius",
+    "sample_values": [
+     38.26191,
+     30.43929,
+     78.23574
+    ]
+   },
+   {
+    "name": "scrdri_hours",
+    "datatype": "float",
+    "description": "operating time, screw drive",
+    "unit": "hrs",
+    "sample_values": [
+     252.37475,
+     513.37731,
+     155.53647
+    ]
+   },
+   {
+    "name": "load_ts",
+    "datatype": "timestamp",
+    "description": "time the historian received the value",
+    "sample_values": [
+     "2026-03-01T08:08:11",
+     "2026-03-01T08:02:35",
+     "2026-03-01T08:08:06"
+    ]
+   },
+   {
+    "name": "ST-223A",
+    "datatype": "float",
+    "description": "rotational speed at barrel, averaged per 10 s window",
+    "unit": "rps",
+    "sample_values": [
+     12.58505,
+     9.00955,
+     24.18194
+    ]
+   },
+   {
+    "name": "bar_rpm_max [rps]",
+    "datatype": "float",
+    "description": "highest rotational speed at barrel within the logging interval",
+    "sample_values": [
+     13.98372,
+     9.75067,
+     25.6902
+    ]
+   },
+   {
+    "name": "hyduni_wt",
+    "datatype": "float",
+    "description": "hydraulic unit: mass reading in g",
+    "sample_values": [
+     27618.2668,
+     38848.69425,
+     11640.70635
+    ]
+   },
+   {
+    "name": "t_meas",
+    "datatype": "timestamp",
+    "description": "observation time reported by the PLC",
+    "sample_values": [
+     "2026-03-01T08:00:01",
+     "2026-03-01T08:01:04",
+     "2026-03-01T08:02:03"
+    ]
+   },
+   {
+    "name": "MachineUUID",
+    "datatype": "string",
+    "description": "globally unique identifier (GUID) of the machine",
+    "sample_values": [
+     "f1cae3ef-cce9-4435-a167-d9b31d4901af",
+     "1842a65c-28d7-4467-a0a9-a89ede37bf4d",
+     "a0f11be9-f0e2-4094-a7ad-3bbb94058dda"
+    ]
+   },
+   {
+    "name": "WI-225",
+    "datatype": "float",
+    "description": "barrel: load reading in %",
+    "sample_values": [
+     33.24734,
+     81.68912,
+     84.11297
+    ]
+   },
+   {
+    "name": "JT-222",
+    "datatype": "float",
+    "description": "power, hydraulic unit in kW",
+    "sample_values": [
+     32.89095,
+     44.36415,
+     13.06326
+    ]
+   },
+   {
+    "name": "Hydraulic unit power [KW]",
+    "datatype": "float",
+    "description": "power, hydraulic unit",
+    "sample_values": [
+     32.89095,
+     44.36415,
+     13.06326
+    ]
+   },
+   {
+    "name": "Barrel pressure [bar(a)]",
+    "datatype": "float",
+    "description": "barrel pressure, absolute",
+    "sample_values": [
+     3.30675,
+     5.84262,
+     8.58563
+    ]
+   },
+   {
+    "name": "PT-220",
+    "datatype": "float",
+    "description": "barrel pressure above ambient",
+    "unit": "kPa(g)",
+    "sample_values": [
+     229.34983,
+     482.93702,
+     757.23849
+    ]
+   },
+   {
+    "name": "Mold temperature",
+    "datatype": "float",
+    "description": "temperature sensed at mold in F",
+    "sample_values": [
+     186.28556,
+     92.59353,
+     154.15671
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_06_target",
+  "role": "target",
+  "family": "injection_molding",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "Machine/DeviceUuid",
+    "category": "EVENT",
+    "type": "DEVICE_UUID",
+    "datatype": "string",
+    "description": "MTConnect DEVICE_UUID: identifier of another piece of equipment that is temporarily associated with a component of this piece of equipment to perform a particular function. Component: machine."
+   },
+   {
+    "name": "InjectionMolding/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: injection molding."
+   },
+   {
+    "name": "Barrel/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: barrel."
+   },
+   {
+    "name": "HydraulicUnit/Wattage",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: hydraulic unit."
+   },
+   {
+    "name": "HydraulicUnit/Load",
+    "category": "SAMPLE",
+    "type": "LOAD",
+    "unit": "PERCENT",
+    "datatype": "float",
+    "description": "MTConnect LOAD: actual versus the standard rating of a piece of equipment. Component: hydraulic unit."
+   },
+   {
+    "name": "Mold/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: mold."
+   },
+   {
+    "name": "Barrel/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: barrel."
+   },
+   {
+    "name": "Barrel/RotaryVelocity.average",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: barrel. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   }
+  ]
+ }
+}

@@ -1,0 +1,191 @@
+{
+ "pair_id": "C_test_31",
+ "dataset": "C",
+ "family": "injection_molding",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_31_source",
+  "role": "source",
+  "family": "injection_molding",
+  "description": "Synthetic injection molding telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "HydraulicUnitPwr",
+    "datatype": "float",
+    "description": "hydraulic unit: power reading",
+    "unit": "W",
+    "sample_values": [
+     27464.49325,
+     34960.00228,
+     17825.98569
+    ]
+   },
+   {
+    "name": "ZT-417",
+    "datatype": "float",
+    "description": "barrel: position reading",
+    "unit": "cm",
+    "sample_values": [
+     28.2963,
+     45.47544,
+     17.83592
+    ]
+   },
+   {
+    "name": "load_ts",
+    "datatype": "timestamp",
+    "description": "time the historian received the value",
+    "sample_values": [
+     "2026-03-01T08:01:25",
+     "2026-03-01T08:08:49",
+     "2026-03-01T08:06:42"
+    ]
+   },
+   {
+    "name": "TT-420",
+    "datatype": "float",
+    "description": "temperature sensed at hydraulic unit",
+    "unit": "F",
+    "sample_values": [
+     150.8234,
+     173.44546,
+     112.80459
+    ]
+   },
+   {
+    "name": "JT-421",
+    "datatype": "float",
+    "description": "power, screw drive",
+    "unit": "kW",
+    "sample_values": [
+     48.67306,
+     11.94592,
+     31.79972
+    ]
+   },
+   {
+    "name": "Mold torque max",
+    "datatype": "float",
+    "description": "highest torque at mold within the logging interval",
+    "unit": "N-m",
+    "sample_values": [
+     86.96506,
+     40.17545,
+     15.5193
+    ]
+   },
+   {
+    "name": "FT-422",
+    "datatype": "float",
+    "description": "volume flow, mold in m³/h",
+    "sample_values": [
+     15.79007,
+     14.69046,
+     9.41974
+    ]
+   },
+   {
+    "name": "WT-418",
+    "datatype": "float",
+    "description": "torque sensed at hydraulic unit in N-m",
+    "sample_values": [
+     13.85255,
+     61.60731,
+     78.62954
+    ]
+   },
+   {
+    "name": "WT-419A",
+    "datatype": "float",
+    "description": "torque at mold, averaged per 10 s window in N-m",
+    "sample_values": [
+     83.68051,
+     38.76605,
+     14.91133
+    ]
+   },
+   {
+    "name": "AssetNumber",
+    "datatype": "integer",
+    "description": "local asset number on this line",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_31_target",
+  "role": "target",
+  "family": "injection_molding",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "Barrel/Position",
+    "category": "SAMPLE",
+    "type": "POSITION",
+    "unit": "MILLIMETER",
+    "datatype": "float",
+    "description": "MTConnect POSITION: point along an axis in a {{term(cartesian coordinate system)}}. Component: barrel."
+   },
+   {
+    "name": "HydraulicUnit/RotaryVelocity",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: hydraulic unit."
+   },
+   {
+    "name": "Mold/Torque.maximum",
+    "category": "SAMPLE",
+    "type": "TORQUE",
+    "unit": "NEWTON_METER",
+    "datatype": "float",
+    "description": "MTConnect TORQUE: turning force exerted on an object or by an object. Component: mold. Statistic: MAXIMUM over the reporting interval.",
+    "statistic": "MAXIMUM"
+   },
+   {
+    "name": "Asset/DeviceUuid",
+    "category": "EVENT",
+    "type": "DEVICE_UUID",
+    "datatype": "string",
+    "description": "MTConnect DEVICE_UUID: identifier of another piece of equipment that is temporarily associated with a component of this piece of equipment to perform a particular function. Component: asset."
+   },
+   {
+    "name": "InjectionMolding/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: injection molding."
+   },
+   {
+    "name": "HydraulicUnit/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: hydraulic unit."
+   },
+   {
+    "name": "HydraulicUnit/Wattage",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: hydraulic unit."
+   },
+   {
+    "name": "Barrel/Wattage",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: barrel."
+   }
+  ]
+ }
+}

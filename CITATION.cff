@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software or data, please cite the repository. The accompanying manuscript is unpublished;
+  no DOI exists yet.
+title: "VISTA: Constraint-Guided Semantic Validation of LLM-Generated Schema Mappings (research implementation, VISTA v2)"
+type: software
+authors:
+  - family-names: Naha
+    given-names: Kallol
+    affiliation: "Department of Computer Science, University of Idaho, Moscow, Idaho, USA"
+    email: naha7197@vandals.uidaho.edu
+repository-code: "https://github.com/utpoln/vista"
+version: 1.0.0
+date-released: "2026-12-16"
+keywords:
+  - schema mapping
+  - large language models
+  - semantic validation
+  - units of measurement
+  - industrial data integration
+  - MTConnect
+references:
+  - type: unpublished
+    title: "VISTA: Constraint-Guided Semantic Validation of LLM-Generated Schema Mappings for Trustworthy Industrial Data Integration"
+    authors:
+      - family-names: Naha
+        given-names: Kallol
+    year: 2026
+    notes: "Manuscript prepared for submission to the Journal of Intelligent Information Systems; not yet published."
+  - type: conference-paper
+    title: "MindRouter: Open-Source LLM Inference Gateway for Institutional AI Sovereignty"
+    authors:
+      - family-names: Sheneman
+        given-names: Lucas
+    collection-title: "Proceedings of the Practice and Experience in Advanced Research Computing 2026: Resilient Roots + Empowered Communities"
+    publisher:
+      name: Association for Computing Machinery
+    year: 2026
+    doi: 10.1145/3785462.3815861

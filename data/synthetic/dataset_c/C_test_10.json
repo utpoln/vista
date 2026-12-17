@@ -1,0 +1,227 @@
+{
+ "pair_id": "C_test_10",
+ "dataset": "C",
+ "family": "furnace",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_10_source",
+  "role": "source",
+  "family": "furnace",
+  "description": "Synthetic furnace telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "TT-895S",
+    "datatype": "float",
+    "description": "requested temperature, combustion air fan in °R",
+    "sample_values": [
+     624.87,
+     603.27,
+     650.07
+    ]
+   },
+   {
+    "name": "BurnerOp_time [minutes]",
+    "datatype": "float",
+    "description": "operating time, burner",
+    "sample_values": [
+     2407.18208,
+     5119.87991,
+     38780.41797
+    ]
+   },
+   {
+    "name": "Combustion air fan operating time [sec]",
+    "datatype": "float",
+    "description": "operating time, combustion air fan",
+    "sample_values": [
+     2362414.95381,
+     141661.76236,
+     1024174.23628
+    ]
+   },
+   {
+    "name": "Combustion air fan temperature act [°R]",
+    "datatype": "float",
+    "description": "physical temperature of combustion air fan",
+    "sample_values": [
+     624.68319,
+     602.59234,
+     648.50913
+    ]
+   },
+   {
+    "name": "ExhaustStackPower",
+    "datatype": "float",
+    "description": "power sensed at exhaust stack in HP",
+    "sample_values": [
+     17.62115,
+     5.02782,
+     51.13225
+    ]
+   },
+   {
+    "name": "IT-894",
+    "datatype": "float",
+    "description": "50-point current trace per cycle at combustion air fan",
+    "structure": "array[50]",
+    "unit": "A",
+    "sample_values": [
+     [
+      30.36542,
+      30.67124,
+      31.09519,
+      31.61252,
+      31.29722,
+      31.71737
+     ],
+     [
+      29.81878,
+      30.29691,
+      30.46879,
+      30.92771,
+      30.64978,
+      30.95184
+     ]
+    ]
+   },
+   {
+    "name": "Burner volume flow max",
+    "datatype": "float",
+    "description": "burner volume flow (1-minute max)",
+    "unit": "lpm",
+    "sample_values": [
+     830.68875,
+     67.33813,
+     973.32842
+    ]
+   },
+   {
+    "name": "IT-892",
+    "datatype": "float",
+    "description": "current sensed at burner in mA",
+    "sample_values": [
+     8865.87599,
+     6903.37369,
+     17751.11749
+    ]
+   },
+   {
+    "name": "bur_flw_avg",
+    "datatype": "float",
+    "description": "mean volume flow at burner across the logging interval",
+    "unit": "lpm",
+    "sample_values": [
+     774.43911,
+     64.3028,
+     876.71461
+    ]
+   },
+   {
+    "name": "ET-893",
+    "datatype": "float",
+    "description": "burner: voltage reading in volts",
+    "sample_values": [
+     411.7031,
+     413.8801,
+     401.87473
+    ]
+   },
+   {
+    "name": "CombustionAirFanP [MPa]",
+    "datatype": "float",
+    "description": "gage pressure, combustion air fan",
+    "sample_values": [
+     0.69993,
+     0.58509,
+     0.24426
+    ]
+   },
+   {
+    "name": "CombustionAirFanT",
+    "datatype": "float",
+    "description": "combustion air fan: temperature reading",
+    "unit": "Kelvin",
+    "sample_values": [
+     347.5902,
+     335.00947,
+     361.32412
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_10_target",
+  "role": "target",
+  "family": "furnace",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "CombustionAirFan/Temperature.commanded",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: combustion air fan. subType: COMMANDED.",
+    "subtype": "COMMANDED"
+   },
+   {
+    "name": "Burner/Flow.maximum",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: burner. Statistic: MAXIMUM over the reporting interval.",
+    "statistic": "MAXIMUM"
+   },
+   {
+    "name": "CombustionAirFan/AccumulatedTime",
+    "category": "SAMPLE",
+    "type": "ACCUMULATED_TIME",
+    "unit": "SECOND",
+    "datatype": "float",
+    "description": "MTConnect ACCUMULATED_TIME: accumulated time for an activity or event. Component: combustion air fan."
+   },
+   {
+    "name": "Burner/AccumulatedTime",
+    "category": "SAMPLE",
+    "type": "ACCUMULATED_TIME",
+    "unit": "SECOND",
+    "datatype": "float",
+    "description": "MTConnect ACCUMULATED_TIME: accumulated time for an activity or event. Component: burner."
+   },
+   {
+    "name": "CombustionAirFan/AmperageAc",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: combustion air fan."
+   },
+   {
+    "name": "CombustionAirFan/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: combustion air fan."
+   },
+   {
+    "name": "Burner/VoltageAc",
+    "category": "SAMPLE",
+    "type": "VOLTAGE_AC",
+    "unit": "VOLT",
+    "datatype": "float",
+    "description": "MTConnect VOLTAGE_AC: electrical potential between two points in an electrical circuit in which the current periodically reverses direction. Component: burner."
+   },
+   {
+    "name": "CombustionAirFan/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: combustion air fan."
+   }
+  ]
+ }
+}

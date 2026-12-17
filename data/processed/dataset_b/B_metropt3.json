@@ -1,0 +1,288 @@
+{
+ "pair_id": "B_metropt3",
+ "dataset": "B",
+ "family": "metropt3",
+ "split": "test",
+ "source": {
+  "schema_id": "B_metropt3_source",
+  "role": "source",
+  "family": "metropt3",
+  "description": "MetroPT-3 Dataset (UCI id 791): readings from the air production unit (APU) of a metro train compressor, collected at 0.1 Hz from February to August 2020; 7 analogue and 8 digital sensors.",
+  "attributes": [
+   {
+    "name": "index",
+    "datatype": "integer",
+    "unit": null,
+    "description": "index of data",
+    "sample_values": [
+     0,
+     10,
+     20
+    ],
+    "extra": {
+     "column": "index"
+    }
+   },
+   {
+    "name": "timestamp",
+    "datatype": "timestamp",
+    "unit": null,
+    "description": "date time",
+    "sample_values": [
+     "2020-02-01 00:00:00",
+     "2020-02-01 00:00:10",
+     "2020-02-01 00:00:19"
+    ],
+    "extra": {
+     "column": "timestamp"
+    }
+   },
+   {
+    "name": "TP2",
+    "datatype": "float",
+    "unit": "bar",
+    "description": "the measure of the pressure on the compressor",
+    "sample_values": [
+     -0.012,
+     -0.014,
+     -0.012
+    ],
+    "extra": {
+     "column": "TP2"
+    }
+   },
+   {
+    "name": "TP3",
+    "datatype": "float",
+    "unit": "bar",
+    "description": "the measure of the pressure generated at the pneumatic panel",
+    "sample_values": [
+     9.358,
+     9.348,
+     9.338
+    ],
+    "extra": {
+     "column": "TP3"
+    }
+   },
+   {
+    "name": "H1",
+    "datatype": "float",
+    "unit": "bar",
+    "description": "the measure of the pressure generated due to pressure drop when the discharge of the cyclonic separator filter occurs",
+    "sample_values": [
+     9.34,
+     9.332,
+     9.322
+    ],
+    "extra": {
+     "column": "H1"
+    }
+   },
+   {
+    "name": "DV_pressure",
+    "datatype": "float",
+    "unit": "bar",
+    "description": "the measure of the pressure drop generated when the towers discharge air dryers; a zero reading indicates that the compressor is operating under load",
+    "sample_values": [
+     -0.024,
+     -0.022,
+     -0.022
+    ],
+    "extra": {
+     "column": "DV_pressure"
+    }
+   },
+   {
+    "name": "Reservoirs",
+    "datatype": "float",
+    "unit": "bar",
+    "description": "the measure of the downstream pressure of the reservoirs, which should be close to the pneumatic panel pressure (TP3)",
+    "sample_values": [
+     9.358,
+     9.348,
+     9.338
+    ],
+    "extra": {
+     "column": "Reservoirs"
+    }
+   },
+   {
+    "name": "Oil_temperature",
+    "datatype": "float",
+    "unit": "0C",
+    "description": "the measure of the oil temperature on the compressor",
+    "sample_values": [
+     53.6,
+     53.675,
+     53.6
+    ],
+    "extra": {
+     "column": "Oil_temperature"
+    }
+   },
+   {
+    "name": "Motor_current",
+    "datatype": "float",
+    "unit": "A",
+    "description": "the measure of the current of one phase of the three-phase motor; values close to 0A when it turns off, 4A when working offloaded, 7A under load, 9A when it starts",
+    "sample_values": [
+     0.04,
+     0.04,
+     0.0425
+    ],
+    "extra": {
+     "column": "Motor_current"
+    }
+   },
+   {
+    "name": "COMP",
+    "datatype": "float",
+    "unit": null,
+    "description": "the electrical signal of the air intake valve on the compressor; active when there is no air intake",
+    "sample_values": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "extra": {
+     "column": "COMP"
+    }
+   },
+   {
+    "name": "DV_eletric",
+    "datatype": "float",
+    "unit": null,
+    "description": "the electrical signal that controls the compressor outlet valve",
+    "sample_values": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "extra": {
+     "column": "DV_eletric"
+    }
+   },
+   {
+    "name": "Towers",
+    "datatype": "float",
+    "unit": null,
+    "description": "the signal that defines the tower responsible for drying the air",
+    "sample_values": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "extra": {
+     "column": "Towers"
+    }
+   },
+   {
+    "name": "MPG",
+    "datatype": "float",
+    "unit": null,
+    "description": "the electrical signal responsible for starting the compressor under load when the pressure in the air production unit (APU) falls below 8.2 bar",
+    "sample_values": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "extra": {
+     "column": "MPG"
+    }
+   },
+   {
+    "name": "Oil_level",
+    "datatype": "float",
+    "unit": null,
+    "description": "the electrical signal of the oil level detector",
+    "sample_values": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "extra": {
+     "column": "Oil_level"
+    }
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "B_metropt3_target",
+  "role": "target",
+  "family": "metropt3",
+  "description": "MTConnect 2.7 device information model (researcher-constructed selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "Device/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: Air production unit (APU) of a metro train."
+   },
+   {
+    "name": "Compressor/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: Air compressor."
+   },
+   {
+    "name": "PneumaticPanel/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: Pneumatic panel."
+   },
+   {
+    "name": "Reservoir/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: Air reservoirs (downstream)."
+   },
+   {
+    "name": "Reservoir/PressureAbsolute",
+    "category": "SAMPLE",
+    "type": "PRESSURE_ABSOLUTE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE_ABSOLUTE: force per unit area measured relative to a vacuum. Component: Air reservoirs (downstream)."
+   },
+   {
+    "name": "CompressorMotor/AmperageAC",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: Compressor three-phase motor."
+   },
+   {
+    "name": "CompressorMotor/VoltageAC",
+    "category": "SAMPLE",
+    "type": "VOLTAGE_AC",
+    "unit": "VOLT",
+    "datatype": "float",
+    "description": "MTConnect VOLTAGE_AC: electrical potential between two points in an electrical circuit in which the current periodically reverses direction. Component: Compressor three-phase motor."
+   },
+   {
+    "name": "Compressor/Temperature.oil",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: Compressor oil."
+   },
+   {
+    "name": "Device/DeviceUuid",
+    "category": "EVENT",
+    "type": "DEVICE_UUID",
+    "datatype": "string",
+    "description": "MTConnect DEVICE_UUID: identifier of another piece of equipment that is temporarily associated with a component of this piece of equipment to perform a particular function. Component: Air production unit."
+   }
+  ]
+ }
+}

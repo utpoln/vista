@@ -1,0 +1,213 @@
+{
+ "pair_id": "C_test_35",
+ "dataset": "C",
+ "family": "furnace",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_35_source",
+  "role": "source",
+  "family": "furnace",
+  "description": "Synthetic furnace telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "FT-253",
+    "datatype": "float",
+    "description": "volume flow sensed at burner in l/s",
+    "sample_values": [
+     1.07085,
+     9.40522,
+     16.06551
+    ]
+   },
+   {
+    "name": "exhsta_q [gpm]",
+    "datatype": "float",
+    "description": "volume flow sensed at exhaust stack",
+    "sample_values": [
+     163.40011,
+     70.17477,
+     51.54662
+    ]
+   },
+   {
+    "name": "CombustionAirFanT",
+    "datatype": "float",
+    "description": "temperature, combustion air fan",
+    "unit": "deg F",
+    "sample_values": [
+     135.98571,
+     127.25698,
+     153.41951
+    ]
+   },
+   {
+    "name": "exhsta_tmp_max",
+    "datatype": "float",
+    "description": "exhaust stack temperature (1-minute max)",
+    "unit": "Celsius",
+    "sample_values": [
+     32.64471,
+     84.17872,
+     58.7452
+    ]
+   },
+   {
+    "name": "load_ts",
+    "datatype": "timestamp",
+    "description": "server-side processing timestamp (ETL load)",
+    "sample_values": [
+     "2026-03-01T08:05:16",
+     "2026-03-01T08:04:04",
+     "2026-03-01T08:02:32"
+    ]
+   },
+   {
+    "name": "comcha_u",
+    "datatype": "float",
+    "description": "combustion chamber: voltage reading",
+    "unit": "V",
+    "sample_values": [
+     383.84974,
+     380.60218,
+     387.99502
+    ]
+   },
+   {
+    "name": "Burner position",
+    "datatype": "float",
+    "description": "position, burner",
+    "sample_values": [
+     9.09906,
+     7.19567,
+     15.22399
+    ]
+   },
+   {
+    "name": "BurnerTorque",
+    "datatype": "float",
+    "description": "torque, burner in N.m",
+    "sample_values": [
+     77.80217,
+     59.46257,
+     79.83853
+    ]
+   },
+   {
+    "name": "TT-254A",
+    "datatype": "float",
+    "description": "temperature at exhaust stack, averaged per 10 s window",
+    "unit": "Celsius",
+    "sample_values": [
+     30.25641,
+     80.48407,
+     55.17634
+    ]
+   },
+   {
+    "name": "Combustion air fan relative humidity",
+    "datatype": "float",
+    "description": "relative humidity, combustion air fan",
+    "unit": "%RH",
+    "sample_values": [
+     29.84586,
+     58.04326,
+     53.51296
+    ]
+   },
+   {
+    "name": "JT-252",
+    "datatype": "float",
+    "description": "burner: power reading",
+    "unit": "HP",
+    "sample_values": [
+     13.79448,
+     36.79474,
+     2.30615
+    ]
+   },
+   {
+    "name": "t_meas",
+    "datatype": "timestamp",
+    "description": "observation time reported by the PLC",
+    "sample_values": [
+     "2026-03-01T08:00:03",
+     "2026-03-01T08:01:02",
+     "2026-03-01T08:02:04"
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_35_target",
+  "role": "target",
+  "family": "furnace",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "Burner/Torque",
+    "category": "SAMPLE",
+    "type": "TORQUE",
+    "unit": "NEWTON_METER",
+    "datatype": "float",
+    "description": "MTConnect TORQUE: turning force exerted on an object or by an object. Component: burner."
+   },
+   {
+    "name": "ExhaustStack/Temperature.maximum",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: exhaust stack. Statistic: MAXIMUM over the reporting interval.",
+    "statistic": "MAXIMUM"
+   },
+   {
+    "name": "Burner/AmperageAc",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: burner."
+   },
+   {
+    "name": "ExhaustStack/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: exhaust stack."
+   },
+   {
+    "name": "Burner/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: burner."
+   },
+   {
+    "name": "Burner/Position",
+    "category": "SAMPLE",
+    "type": "POSITION",
+    "unit": "MILLIMETER",
+    "datatype": "float",
+    "description": "MTConnect POSITION: point along an axis in a {{term(cartesian coordinate system)}}. Component: burner."
+   },
+   {
+    "name": "Furnace/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: furnace."
+   },
+   {
+    "name": "CombustionAirFan/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: combustion air fan."
+   }
+  ]
+ }
+}

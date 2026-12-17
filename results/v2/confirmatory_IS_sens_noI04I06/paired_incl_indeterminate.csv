@@ -1,0 +1,41 @@
+scope,a,b,key,metric,diff,lo,hi,p_perm,pairs
+I,VISTA v2,Direct proposer,vista_v2-direct,silent,-0.2911111111111111,-0.3884514435695538,-0.20495495495495494,0.001953125,10
+I,VISTA v2,Direct proposer,vista_v2-direct,missing,0.1711111111111111,0.05057471264367816,0.30666666666666664,0.0625,10
+I,VISTA v2,Direct proposer,vista_v2-direct,accuracy,-0.006666666666666667,-0.09112709832134293,0.0641025641025641,0.921875,10
+I,VISTA v2,Direct proposer,vista_v2-direct,value_cov,-0.37333333333333335,-0.5548245614035088,-0.21333333333333335,0.001953125,10
+I,VISTA v2,Direct proposer,vista_v2-direct,completeness,-0.17874396135265697,-0.38518518518518513,-0.008130081300813052,,10
+I,VISTA v2,B8 two-valued with repair (v2),vista_v2-b8,silent,-0.15555555555555556,-0.21505376344086022,-0.10311750599520383,0.00390625,10
+I,VISTA v2,B8 two-valued with repair (v2),vista_v2-b8,missing,0.12666666666666668,0.03792415169660679,0.22875816993464052,0.0625,10
+I,VISTA v2,B8 two-valued with repair (v2),vista_v2-b8,accuracy,-0.09777777777777778,-0.1870967741935484,-0.021897810218978103,0.0625,10
+I,VISTA v2,B8 two-valued with repair (v2),vista_v2-b8,value_cov,-0.2644444444444444,-0.3945578231292517,-0.14786967418546365,0.00390625,10
+I,VISTA v2,B8 two-valued with repair (v2),vista_v2-b8,completeness,-0.23671497584541062,-0.4324324324324324,-0.0757575757575758,,10
+I,VISTA v2,VISTA v1,vista_v2-vista_v1,silent,0.006666666666666667,0.0,0.021897810218978103,1.0,10
+I,VISTA v2,VISTA v1,vista_v2-vista_v1,missing,0.0,0.0,0.0,1.0,10
+I,VISTA v2,VISTA v1,vista_v2-vista_v1,accuracy,0.0,0.0,0.0,1.0,10
+I,VISTA v2,VISTA v1,vista_v2-vista_v1,value_cov,0.006666666666666667,0.0,0.021897810218978103,1.0,10
+I,VISTA v2,VISTA v1,vista_v2-vista_v1,completeness,0.0,0.0,0.0,,10
+I,B8 two-valued with repair (v2),Direct proposer,b8-direct,silent,-0.13555555555555557,-0.19047619047619047,-0.09022556390977443,0.001953125,10
+I,B8 two-valued with repair (v2),Direct proposer,b8-direct,missing,0.044444444444444446,0.005509641873278237,0.09188034188034189,0.125,10
+I,B8 two-valued with repair (v2),Direct proposer,b8-direct,accuracy,0.09111111111111111,0.0748792270531401,0.1079136690647482,0.001953125,10
+I,B8 two-valued with repair (v2),Direct proposer,b8-direct,value_cov,-0.10888888888888888,-0.17471264367816092,-0.05421686746987952,0.00390625,10
+I,B8 two-valued with repair (v2),Direct proposer,b8-direct,completeness,0.05797101449275366,0.019607843137254943,0.10648148148148151,,10
+I,B8 two-valued with repair (v2),"B8- two-valued, no repair (v2)",b8-b8minus,silent,0.07111111111111111,0.04526748971193416,0.10192837465564739,0.00390625,10
+I,B8 two-valued with repair (v2),"B8- two-valued, no repair (v2)",b8-b8minus,missing,-0.03333333333333333,-0.05517241379310345,-0.013605442176870748,0.03125,10
+I,B8 two-valued with repair (v2),"B8- two-valued, no repair (v2)",b8-b8minus,accuracy,-0.03777777777777778,-0.07511737089201878,-0.0045045045045045045,0.078125,10
+I,B8 two-valued with repair (v2),"B8- two-valued, no repair (v2)",b8-b8minus,value_cov,0.09777777777777778,0.0639269406392694,0.13279132791327913,0.00390625,10
+I,B8 two-valued with repair (v2),"B8- two-valued, no repair (v2)",b8-b8minus,completeness,0.05797101449275366,0.019607843137254943,0.10648148148148151,,10
+I,"VISTA v2, dimensional obligations (ext.)",VISTA v2,vista_v2_dimensional-vista_v2,silent,0.07777777777777778,0.029914529914529916,0.13082437275985664,0.03125,10
+I,"VISTA v2, dimensional obligations (ext.)",VISTA v2,vista_v2_dimensional-vista_v2,missing,0.0,0.0,0.0,1.0,10
+I,"VISTA v2, dimensional obligations (ext.)",VISTA v2,vista_v2_dimensional-vista_v2,accuracy,-0.0022222222222222222,-0.006060606060606061,0.0,1.0,10
+I,"VISTA v2, dimensional obligations (ext.)",VISTA v2,vista_v2_dimensional-vista_v2,value_cov,0.07777777777777778,0.029914529914529916,0.13082437275985664,0.03125,10
+I,"VISTA v2, dimensional obligations (ext.)",VISTA v2,vista_v2_dimensional-vista_v2,completeness,0.0,0.0,0.0,,10
+I,"VISTA v2, dimensional obligations (ext.)",B8 two-valued with repair (v2),vista_v2_dimensional-b8,silent,-0.07777777777777778,-0.13711583924349882,-0.028455284552845527,0.03125,10
+I,"VISTA v2, dimensional obligations (ext.)",B8 two-valued with repair (v2),vista_v2_dimensional-b8,missing,0.12666666666666668,0.03792415169660679,0.22875816993464052,0.0625,10
+I,"VISTA v2, dimensional obligations (ext.)",B8 two-valued with repair (v2),vista_v2_dimensional-b8,accuracy,-0.1,-0.18779342723004694,-0.02528735632183908,0.0625,10
+I,"VISTA v2, dimensional obligations (ext.)",B8 two-valued with repair (v2),vista_v2_dimensional-b8,value_cov,-0.18666666666666668,-0.3264367816091954,-0.06827309236947791,0.03125,10
+I,"VISTA v2, dimensional obligations (ext.)",B8 two-valued with repair (v2),vista_v2_dimensional-b8,completeness,-0.23671497584541062,-0.4324324324324324,-0.0757575757575758,,10
+I,VISTA v1,B8 two-valued with repair (v2),vista_v1-b8,silent,-0.1622222222222222,-0.22988505747126436,-0.10497237569060773,0.00390625,10
+I,VISTA v1,B8 two-valued with repair (v2),vista_v1-b8,missing,0.12666666666666668,0.03792415169660679,0.22875816993464052,0.0625,10
+I,VISTA v1,B8 two-valued with repair (v2),vista_v1-b8,accuracy,-0.09777777777777778,-0.1870967741935484,-0.021897810218978103,0.0625,10
+I,VISTA v1,B8 two-valued with repair (v2),vista_v1-b8,value_cov,-0.27111111111111114,-0.40350877192982454,-0.15132924335378323,0.00390625,10
+I,VISTA v1,B8 two-valued with repair (v2),vista_v1-b8,completeness,-0.23671497584541062,-0.4324324324324324,-0.0757575757575758,,10

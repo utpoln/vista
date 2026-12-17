@@ -1,0 +1,249 @@
+{
+ "pair_id": "C_test_38",
+ "dataset": "C",
+ "family": "chiller",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_38_source",
+  "role": "source",
+  "family": "chiller",
+  "description": "Synthetic chiller telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "PT-299",
+    "datatype": "float",
+    "description": "evaporator pressure above ambient in kPa(g)",
+    "sample_values": [
+     314.31699,
+     553.10757,
+     201.56877
+    ]
+   },
+   {
+    "name": "machine_no",
+    "datatype": "integer",
+    "description": "local machine number on this line",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "Condenser position",
+    "datatype": "float",
+    "description": "position, condenser",
+    "unit": "cm",
+    "sample_values": [
+     21.36617,
+     36.7191,
+     16.79472
+    ]
+   },
+   {
+    "name": "Chilled water loop voltage",
+    "datatype": "float",
+    "description": "chilled water loop: voltage reading",
+    "unit": "volts",
+    "sample_values": [
+     398.37938,
+     382.54379,
+     382.42082
+    ]
+   },
+   {
+    "name": "ts",
+    "datatype": "timestamp",
+    "description": "timestamp when the value was sampled by the sensor",
+    "sample_values": [
+     "2026-03-01T08:00:04",
+     "2026-03-01T08:01:02",
+     "2026-03-01T08:02:04"
+    ]
+   },
+   {
+    "name": "insert_time",
+    "datatype": "timestamp",
+    "description": "time the historian received the value",
+    "sample_values": [
+     "2026-03-01T08:09:42",
+     "2026-03-01T08:05:17",
+     "2026-03-01T08:09:04"
+    ]
+   },
+   {
+    "name": "JT-300A",
+    "datatype": "float",
+    "description": "chilled water loop power (1-minute averaged)",
+    "unit": "KW",
+    "sample_values": [
+     30.25367,
+     43.64683,
+     35.73952
+    ]
+   },
+   {
+    "name": "IT-301",
+    "datatype": "float",
+    "description": "50-point current trace per cycle at evaporator in mA",
+    "structure": "array[50]",
+    "sample_values": [
+     [
+      38191.04679,
+      38709.61869,
+      38839.08642,
+      39105.39349,
+      39012.20733,
+      39118.12902
+     ],
+     [
+      39438.28317,
+      38697.66909,
+      39844.76276,
+      39994.26057,
+      40022.56667,
+      40279.63144
+     ]
+    ]
+   },
+   {
+    "name": "Condenser power",
+    "datatype": "float",
+    "description": "power sensed at condenser",
+    "unit": "HP",
+    "sample_values": [
+     19.50997,
+     2.67509,
+     34.75765
+    ]
+   },
+   {
+    "name": "ChilledWaterLoopPowerMax",
+    "datatype": "float",
+    "description": "highest power at chilled water loop within the logging interval",
+    "unit": "KW",
+    "sample_values": [
+     32.47454,
+     46.19855,
+     37.54131
+    ]
+   },
+   {
+    "name": "Chilled water loop temperature",
+    "datatype": "float",
+    "description": "temperature sensed at chilled water loop",
+    "sample_values": [
+     50.86334,
+     60.56188,
+     39.24093
+    ]
+   },
+   {
+    "name": "ChilledWaterLoopTempSp",
+    "datatype": "float",
+    "description": "requested temperature, chilled water loop",
+    "unit": "C",
+    "sample_values": [
+     51.0,
+     61.0,
+     39.0
+    ]
+   },
+   {
+    "name": "Chilled water loop temperature act",
+    "datatype": "float",
+    "description": "chilled water loop temperature, actual",
+    "unit": "C",
+    "sample_values": [
+     51.21959,
+     60.28809,
+     38.29025
+    ]
+   },
+   {
+    "name": "machine_guid",
+    "datatype": "string",
+    "description": "globally unique identifier (GUID) of the machine",
+    "sample_values": [
+     "7a7ffca3-30c1-419a-ad58-e623aeb65b6e",
+     "1ef4342e-1c2f-43fe-a4e5-9f0721653e24",
+     "244790ce-94bc-4e46-a31f-87a8c414126f"
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_38_target",
+  "role": "target",
+  "family": "chiller",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "ChilledWaterLoop/Temperature.commanded",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: chilled water loop. subType: COMMANDED.",
+    "subtype": "COMMANDED"
+   },
+   {
+    "name": "Evaporator/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: evaporator."
+   },
+   {
+    "name": "Machine/DeviceUuid",
+    "category": "EVENT",
+    "type": "DEVICE_UUID",
+    "datatype": "string",
+    "description": "MTConnect DEVICE_UUID: identifier of another piece of equipment that is temporarily associated with a component of this piece of equipment to perform a particular function. Component: machine."
+   },
+   {
+    "name": "ChilledWaterLoop/VoltageAc",
+    "category": "SAMPLE",
+    "type": "VOLTAGE_AC",
+    "unit": "VOLT",
+    "datatype": "float",
+    "description": "MTConnect VOLTAGE_AC: electrical potential between two points in an electrical circuit in which the current periodically reverses direction. Component: chilled water loop."
+   },
+   {
+    "name": "Chiller/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: chiller."
+   },
+   {
+    "name": "ChilledWaterLoop/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: chilled water loop."
+   },
+   {
+    "name": "Evaporator/AmperageAc.average",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: evaporator. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "ChilledWaterLoop/Wattage.average",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: chilled water loop. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   }
+  ]
+ }
+}

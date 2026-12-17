@@ -1,0 +1,299 @@
+{
+ "pair_id": "I_10",
+ "dataset": "I",
+ "family": "district_heating_substation",
+ "split": "fresh",
+ "lexicon": "public-documentation",
+ "provenance": {
+  "dataset": "PreDist dataset (enercity / Fraunhofer IEE)",
+  "url": "https://doi.org/10.5281/zenodo.17522255",
+  "file": "predist_dataset.zip / manufacturer 1/operational_data/substation_1.csv (lowest substation ID)",
+  "licence": "CC-BY-4.0",
+  "documentation": "manufacturer 1/feature_descriptions.csv, README.md"
+ },
+ "source": {
+  "schema_id": "I_10_source",
+  "role": "source",
+  "family": "district_heating_substation",
+  "description": "PreDist dataset (enercity), district heating substation 1 of manufacturer 1, 10-minute operational data, file manufacturer 1/operational_data/substation_1.csv. Per-feature documentation: feature_descriptions.csv (description, unit). README naming convention (verbatim): ### Feature description In the `feature_descriptions.csv` file you will find a short description (M1) and the measurement unit of the features in the operational datasets. Note that not all datasets have the same features; for some only a subset is available, due to the different configurations of the substations. The column names have been standardized for both datasets. The names are structured as follows: - Primary or secondary side, indicated by 'p' or 's' - Heat circuit or DHW, indicated as, for example, hc1, hc1.1, dhw - Place, indicated as 'supply', 'return', 'upper', 'lower'', 'room' - Component, e.g., control unit, storage, circulation pump - Dimension, e.g. temperature, status, flow, power - Metric type, e.g. setpoint, mode (measurement if not specified) For example: `p_hc1_return_temperature` is the primary side return temperature of heat circuit 1 and `p_hc1_return_temperature_setpoint` is the setpoint for this measurement. ",
+  "attributes": [
+   {
+    "name": "timestamp",
+    "datatype": "timestamp",
+    "sample_values": [
+     "2018-06-20 14:50:00",
+     "2018-06-20 15:00:00",
+     "2018-06-20 15:10:00"
+    ]
+   },
+   {
+    "name": "outdoor_temperature",
+    "description": "Outdoor temperature",
+    "unit": "°C",
+    "sample_values": [
+     25.4,
+     25.5,
+     25.9
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "s_hc1_supply_temperature",
+    "description": "Heat circuit 1 flow temperature (secondary)",
+    "unit": "°C",
+    "sample_values": [
+     27.0,
+     27.3,
+     26.7
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "s_hc1_supply_temperature_setpoint",
+    "description": "Heat circuit 1 reference flow temperature (secondary)",
+    "unit": "°C",
+    "sample_values": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "s_dhw_supply_temperature",
+    "description": "Heat circuit 2 flow temperature (secondary)",
+    "unit": "°C",
+    "sample_values": [
+     55.4,
+     55.8,
+     55.5
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "s_dhw_supply_temperature_setpoint",
+    "description": "Heat circuit 2 reference flow temperature (secondary)",
+    "unit": "°C",
+    "sample_values": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "p_hc1_return_temperature",
+    "description": "Heat circuit 1 return temperature (primary side)",
+    "unit": "°C",
+    "sample_values": [
+     32.85,
+     33.5,
+     32.2
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "s_dhw_upper_storage_temperature",
+    "description": "DHW upper temperature",
+    "unit": "°C",
+    "sample_values": [
+     59.35,
+     61.7,
+     57.4
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "s_dhw_lower_storage_temperature",
+    "description": "DHW lower temperature",
+    "unit": "°C",
+    "sample_values": [
+     54.6,
+     54.7,
+     54.6
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "p_net_meter_energy",
+    "description": "Energy",
+    "unit": "kWh",
+    "sample_values": [
+     933864.0,
+     933865.2,
+     933866.4
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "p_net_meter_volume",
+    "description": "Volume",
+    "unit": "m3",
+    "sample_values": [
+     18733.98,
+     18734.024,
+     18734.068
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "p_net_meter_heat_power",
+    "description": "Power",
+    "unit": "kW",
+    "sample_values": [
+     34.0,
+     27.2,
+     20.4
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "p_net_meter_flow",
+    "description": "Flow",
+    "unit": "l/h",
+    "sample_values": [
+     1069.0,
+     855.4,
+     641.8
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "p_net_supply_temperature",
+    "description": "Primary flow temperature",
+    "unit": "°C",
+    "sample_values": [
+     81.0,
+     79.4,
+     77.8
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "p_net_return_temperature",
+    "description": "Primary return temperature",
+    "unit": "°C",
+    "sample_values": [
+     53.0,
+     53.2,
+     53.4
+    ],
+    "datatype": "float"
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "I_10_target",
+  "role": "target",
+  "family": "district_heating_substation",
+  "description": "MTConnect 2.7 device information model (selection of standard DataItem types by the dataset builder).",
+  "attributes": [
+   {
+    "name": "Environment/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: outdoor air at the substation."
+   },
+   {
+    "name": "HeatingCircuit1/Temperature.supply",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: heating circuit 1, secondary-side supply (flow).",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "HeatingCircuit1/Temperature.supply.target",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: heating circuit 1, secondary-side supply (flow).",
+    "subtype": "TARGET"
+   },
+   {
+    "name": "HeatingCircuit1/Temperature.return",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: heating circuit 1, primary-side return."
+   },
+   {
+    "name": "HotWaterStorage/Temperature.upper",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: domestic hot water storage tank, upper sensor."
+   },
+   {
+    "name": "HotWaterStorage/Temperature.lower",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: domestic hot water storage tank, lower sensor."
+   },
+   {
+    "name": "DistrictNetwork/Temperature.supply",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: district heating network, primary-side supply."
+   },
+   {
+    "name": "DistrictNetwork/Temperature.return",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: district heating network, primary-side return."
+   },
+   {
+    "name": "HeatMeter/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: heat meter on the primary side."
+   },
+   {
+    "name": "HeatMeter/Wattage",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: heat meter on the primary side."
+   },
+   {
+    "name": "HeatMeter/VolumeFluid",
+    "category": "SAMPLE",
+    "type": "VOLUME_FLUID",
+    "unit": "MILLILITER",
+    "datatype": "float",
+    "description": "MTConnect VOLUME_FLUID: fluid volume of an object or container. Component: heat meter on the primary side (accumulated volume)."
+   },
+   {
+    "name": "HeatMeter/ElectricalEnergy",
+    "category": "SAMPLE",
+    "type": "ELECTRICAL_ENERGY",
+    "unit": "WATT_SECOND",
+    "datatype": "float",
+    "description": "MTConnect ELECTRICAL_ENERGY: {{block(Wattage)}} used or generated by a component over an interval of time. Component: heat meter on the primary side."
+   },
+   {
+    "name": "HotWaterCirculation/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: domestic hot water circulation line."
+   }
+  ]
+ }
+}

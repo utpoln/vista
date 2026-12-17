@@ -1,0 +1,235 @@
+{
+ "pair_id": "C_test_08",
+ "dataset": "C",
+ "family": "chiller",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_08_source",
+  "role": "source",
+  "family": "chiller",
+  "description": "Synthetic chiller telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "Chilled water loop position",
+    "datatype": "float",
+    "description": "chilled water loop: position reading",
+    "unit": "µm",
+    "sample_values": [
+     448903.40812,
+     372940.34109,
+     9254.20799
+    ]
+   },
+   {
+    "name": "TT-734",
+    "datatype": "float",
+    "description": "chilled water loop: temperature reading in C",
+    "sample_values": [
+     25.55553,
+     87.35084,
+     43.61931
+    ]
+   },
+   {
+    "name": "ChillerCompressorFAct [m/min]",
+    "datatype": "float",
+    "description": "physical feed rate of chiller compressor",
+    "sample_values": [
+     1.78977,
+     2.72063,
+     1.4842
+    ]
+   },
+   {
+    "name": "chicom_f_sp",
+    "datatype": "float",
+    "description": "chiller compressor feed rate demand",
+    "unit": "m/min",
+    "sample_values": [
+     1.8,
+     2.76,
+     1.5
+    ]
+   },
+   {
+    "name": "part_serial",
+    "datatype": "string",
+    "description": "serial no. of the part",
+    "sample_values": [
+     "SN-_08-18214",
+     "SN-_08-62396",
+     "SN-_08-49418"
+    ]
+   },
+   {
+    "name": "Evaporator pressure",
+    "datatype": "float",
+    "description": "gage pressure, evaporator",
+    "unit": "kgf/cm2",
+    "sample_values": [
+     6.97018,
+     7.17593,
+     2.5901
+    ]
+   },
+   {
+    "name": "ChillerCompressorTMax",
+    "datatype": "float",
+    "description": "highest temperature at chiller compressor within the logging interval",
+    "unit": "F",
+    "sample_values": [
+     92.14539,
+     170.87382,
+     140.84927
+    ]
+   },
+   {
+    "name": "PT-736G",
+    "datatype": "float",
+    "description": "chilled water loop pressure above ambient",
+    "unit": "PSI",
+    "sample_values": [
+     35.15962,
+     108.73008,
+     64.88429
+    ]
+   },
+   {
+    "name": "ts_ingest",
+    "datatype": "timestamp",
+    "description": "time the historian received the value",
+    "sample_values": [
+     "2026-03-01T08:07:06",
+     "2026-03-01T08:02:34",
+     "2026-03-01T08:07:59"
+    ]
+   },
+   {
+    "name": "TT-735A",
+    "datatype": "float",
+    "description": "mean temperature at chiller compressor across the logging interval",
+    "unit": "F",
+    "sample_values": [
+     88.49423,
+     159.10356,
+     136.22758
+    ]
+   },
+   {
+    "name": "PartNumber",
+    "datatype": "integer",
+    "description": "local part number on this line",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "EvaporatorX",
+    "datatype": "float",
+    "description": "evaporator: position reading",
+    "unit": "µm",
+    "sample_values": [
+     65220.33073,
+     389198.04433,
+     152393.28978
+    ]
+   },
+   {
+    "name": "SI-737",
+    "datatype": "float",
+    "description": "feed rate, evaporator in ipm",
+    "sample_values": [
+     47.77957,
+     5.95237,
+     98.61552
+    ]
+   },
+   {
+    "name": "WI-739",
+    "datatype": "float",
+    "description": "chiller compressor: load reading",
+    "unit": "pct",
+    "sample_values": [
+     86.24976,
+     16.81923,
+     56.91485
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_08_target",
+  "role": "target",
+  "family": "chiller",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "ChilledWaterLoop/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: chilled water loop."
+   },
+   {
+    "name": "ChillerCompressor/PathFeedrate.actual",
+    "category": "SAMPLE",
+    "type": "PATH_FEEDRATE",
+    "unit": "MILLIMETER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect PATH_FEEDRATE: feedrate for the axes, or a single axis, associated with a {{block(Path)}} component. Component: chiller compressor. subType: ACTUAL.",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "Evaporator/PathFeedrate",
+    "category": "SAMPLE",
+    "type": "PATH_FEEDRATE",
+    "unit": "MILLIMETER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect PATH_FEEDRATE: feedrate for the axes, or a single axis, associated with a {{block(Path)}} component. Component: evaporator."
+   },
+   {
+    "name": "ChillerCompressor/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: chiller compressor."
+   },
+   {
+    "name": "Part/PartUniqueId",
+    "category": "EVENT",
+    "type": "PART_UNIQUE_ID",
+    "datatype": "string",
+    "description": "MTConnect PART_UNIQUE_ID: identifier given to a distinguishable, individual part. Component: part."
+   },
+   {
+    "name": "Chiller/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: chiller."
+   },
+   {
+    "name": "ChillerCompressor/Temperature.average",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: chiller compressor. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "ChilledWaterLoop/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: chilled water loop."
+   }
+  ]
+ }
+}

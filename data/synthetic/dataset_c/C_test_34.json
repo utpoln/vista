@@ -1,0 +1,226 @@
+{
+ "pair_id": "C_test_34",
+ "dataset": "C",
+ "family": "extruder",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_34_source",
+  "role": "source",
+  "family": "extruder",
+  "description": "Synthetic extruder telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "ExtruderBarrelZone1Torque",
+    "datatype": "float",
+    "description": "extruder barrel zone 1: torque reading",
+    "sample_values": [
+     59.13627,
+     126.2184,
+     110.45264
+    ]
+   },
+   {
+    "name": "asset_no",
+    "datatype": "integer",
+    "description": "local asset number on this line",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "received_at",
+    "datatype": "timestamp",
+    "description": "time the historian received the value",
+    "sample_values": [
+     "2026-03-01T08:05:15",
+     "2026-03-01T08:09:37",
+     "2026-03-01T08:03:28"
+    ]
+   },
+   {
+    "name": "PT-285G",
+    "datatype": "float",
+    "description": "gage pressure, screw drive motor in PSI",
+    "sample_values": [
+     99.55659,
+     113.47084,
+     82.14213
+    ]
+   },
+   {
+    "name": "MeltPumpNAvg",
+    "datatype": "float",
+    "description": "melt pump rotational speed (1-minute averaged)",
+    "unit": "rps",
+    "sample_values": [
+     42.33232,
+     29.17655,
+     10.10686
+    ]
+   },
+   {
+    "name": "ST-283M",
+    "datatype": "float",
+    "description": "melt pump rotational speed (1-minute max)",
+    "unit": "rps",
+    "sample_values": [
+     43.66401,
+     30.68169,
+     11.21956
+    ]
+   },
+   {
+    "name": "Screw drive motor rotational speed",
+    "datatype": "float",
+    "description": "rotational speed sensed at screw drive motor",
+    "unit": "RPM",
+    "sample_values": [
+     804.53257,
+     861.81247,
+     2652.2689
+    ]
+   },
+   {
+    "name": "extbar_current [mA]",
+    "datatype": "float",
+    "description": "current sensed at extruder barrel zone 1",
+    "sample_values": [
+     6215.41037,
+     27525.75281,
+     10717.91398
+    ]
+   },
+   {
+    "name": "AssetUUID",
+    "datatype": "string",
+    "description": "globally unique identifier (GUID) of the asset",
+    "sample_values": [
+     "546dcc7a-aec0-4e34-a084-fe3fa06707df",
+     "14792026-b67d-4d89-ac19-c2316f1bd5da",
+     "e4fa0e02-01f6-480e-a1b0-61e2a65fe93c"
+    ]
+   },
+   {
+    "name": "DieHeadFlw",
+    "datatype": "float",
+    "description": "volume flow sensed at die head",
+    "unit": "m³/h",
+    "sample_values": [
+     13.63437,
+     30.66119,
+     11.12122
+    ]
+   },
+   {
+    "name": "scrdri_press",
+    "datatype": "float",
+    "description": "100-point pressure trace per cycle at screw drive motor (gauge)",
+    "structure": "array[100]",
+    "unit": "psi(g)",
+    "sample_values": [
+     [
+      99.39079,
+      101.61472,
+      101.32718,
+      99.62737,
+      99.37725,
+      102.1575
+     ],
+     [
+      114.82803,
+      112.30872,
+      114.77934,
+      113.93453,
+      115.68719,
+      115.14305
+     ]
+    ]
+   },
+   {
+    "name": "ts",
+    "datatype": "timestamp",
+    "description": "observation time reported by the PLC",
+    "sample_values": [
+     "2026-03-01T08:00:02",
+     "2026-03-01T08:01:04",
+     "2026-03-01T08:02:00"
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_34_target",
+  "role": "target",
+  "family": "extruder",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "Asset/DeviceUuid",
+    "category": "EVENT",
+    "type": "DEVICE_UUID",
+    "datatype": "string",
+    "description": "MTConnect DEVICE_UUID: identifier of another piece of equipment that is temporarily associated with a component of this piece of equipment to perform a particular function. Component: asset."
+   },
+   {
+    "name": "ExtruderBarrelZone1/PathFeedrate",
+    "category": "SAMPLE",
+    "type": "PATH_FEEDRATE",
+    "unit": "MILLIMETER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect PATH_FEEDRATE: feedrate for the axes, or a single axis, associated with a {{block(Path)}} component. Component: extruder barrel zone 1."
+   },
+   {
+    "name": "MeltPump/RotaryVelocity.maximum",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: melt pump. Statistic: MAXIMUM over the reporting interval.",
+    "statistic": "MAXIMUM"
+   },
+   {
+    "name": "ScrewDriveMotor/PressureAbsolute",
+    "category": "SAMPLE",
+    "type": "PRESSURE_ABSOLUTE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE_ABSOLUTE: force per unit area measured relative to a vacuum. Component: screw drive motor."
+   },
+   {
+    "name": "Extruder/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: extruder."
+   },
+   {
+    "name": "ScrewDriveMotor/Pressure.average",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: screw drive motor. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "DieHead/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: die head."
+   },
+   {
+    "name": "ExtruderBarrelZone1/Torque",
+    "category": "SAMPLE",
+    "type": "TORQUE",
+    "unit": "NEWTON_METER",
+    "datatype": "float",
+    "description": "MTConnect TORQUE: turning force exerted on an object or by an object. Component: extruder barrel zone 1."
+   }
+  ]
+ }
+}

@@ -1,0 +1,236 @@
+{
+ "pair_id": "C_test_11",
+ "dataset": "C",
+ "family": "injection_molding",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_11_source",
+  "role": "source",
+  "family": "injection_molding",
+  "description": "Synthetic injection molding telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "machine_no",
+    "datatype": "integer",
+    "description": "local machine number on this line",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "ST-841A",
+    "datatype": "float",
+    "description": "mean rotational speed at screw drive across the logging interval",
+    "unit": "1/min",
+    "sample_values": [
+     2790.51423,
+     2832.89754,
+     2323.69075
+    ]
+   },
+   {
+    "name": "PT-845",
+    "datatype": "float",
+    "description": "50-point pressure trace per cycle at barrel in kgf/cm2 (gauge)",
+    "structure": "array[50]",
+    "sample_values": [
+     [
+      6.47267,
+      6.52813,
+      6.52834,
+      6.62379,
+      6.6329,
+      6.60575
+     ],
+     [
+      4.66666,
+      4.74211,
+      4.81099,
+      4.75467,
+      4.8907,
+      4.7887
+     ]
+    ]
+   },
+   {
+    "name": "HydraulicUnitPres",
+    "datatype": "float",
+    "description": "gage pressure, hydraulic unit",
+    "unit": "PSI",
+    "sample_values": [
+     41.48195,
+     66.53115,
+     80.57654
+    ]
+   },
+   {
+    "name": "timestamp",
+    "datatype": "timestamp",
+    "description": "timestamp when the value was sampled by the sensor",
+    "sample_values": [
+     "2026-03-01T08:00:01",
+     "2026-03-01T08:01:01",
+     "2026-03-01T08:02:02"
+    ]
+   },
+   {
+    "name": "load_ts",
+    "datatype": "timestamp",
+    "description": "time the historian received the value",
+    "sample_values": [
+     "2026-03-01T08:00:52",
+     "2026-03-01T08:07:49",
+     "2026-03-01T08:07:19"
+    ]
+   },
+   {
+    "name": "IT-846",
+    "datatype": "float",
+    "description": "hydraulic unit: current reading",
+    "unit": "amps",
+    "sample_values": [
+     18.62878,
+     12.7733,
+     2.15771
+    ]
+   },
+   {
+    "name": "machine_guid",
+    "datatype": "string",
+    "description": "globally unique identifier (GUID) of the machine",
+    "sample_values": [
+     "9639dabb-57f0-40ba-a780-ba61f003242b",
+     "2b05850c-0f15-4662-a9cd-5227df252313",
+     "b19b2c68-2b64-4224-a6f4-5a07cd7ccc53"
+    ]
+   },
+   {
+    "name": "FT-847",
+    "datatype": "float",
+    "description": "mold: volume flow reading",
+    "unit": "lpm",
+    "sample_values": [
+     236.61654,
+     67.64238,
+     828.41889
+    ]
+   },
+   {
+    "name": "JQ-842",
+    "datatype": "float",
+    "description": "energy consumption, barrel",
+    "unit": "kJ",
+    "sample_values": [
+     85526.53753,
+     2584.98166,
+     80603.45006
+    ]
+   },
+   {
+    "name": "Screw drive rotational speed max",
+    "datatype": "float",
+    "description": "screw drive rotational speed (1-minute max)",
+    "unit": "1/min",
+    "sample_values": [
+     2971.60236,
+     2968.56599,
+     2541.51831
+    ]
+   },
+   {
+    "name": "FT-843",
+    "datatype": "float",
+    "description": "volume flow, barrel",
+    "sample_values": [
+     8.27174,
+     68.79198,
+     23.01291
+    ]
+   },
+   {
+    "name": "HydraulicUnitTrq",
+    "datatype": "float",
+    "description": "torque sensed at hydraulic unit",
+    "unit": "N.m",
+    "sample_values": [
+     144.80443,
+     65.00464,
+     47.0581
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_11_target",
+  "role": "target",
+  "family": "injection_molding",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "Mold/Frequency",
+    "category": "SAMPLE",
+    "type": "FREQUENCY",
+    "unit": "HERTZ",
+    "datatype": "float",
+    "description": "MTConnect FREQUENCY: number of occurrences of a repeating event per unit time. Component: mold."
+   },
+   {
+    "name": "ScrewDrive/RotaryVelocity",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: screw drive."
+   },
+   {
+    "name": "HydraulicUnit/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: hydraulic unit."
+   },
+   {
+    "name": "Barrel/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: barrel."
+   },
+   {
+    "name": "Barrel/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: barrel."
+   },
+   {
+    "name": "InjectionMolding/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: injection molding."
+   },
+   {
+    "name": "Machine/DeviceUuid",
+    "category": "EVENT",
+    "type": "DEVICE_UUID",
+    "datatype": "string",
+    "description": "MTConnect DEVICE_UUID: identifier of another piece of equipment that is temporarily associated with a component of this piece of equipment to perform a particular function. Component: machine."
+   },
+   {
+    "name": "Barrel/ElectricalEnergy",
+    "category": "SAMPLE",
+    "type": "ELECTRICAL_ENERGY",
+    "unit": "WATT_SECOND",
+    "datatype": "float",
+    "description": "MTConnect ELECTRICAL_ENERGY: {{block(Wattage)}} used or generated by a component over an interval of time. Component: barrel."
+   }
+  ]
+ }
+}

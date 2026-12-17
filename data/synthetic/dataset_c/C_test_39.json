@@ -1,0 +1,225 @@
+{
+ "pair_id": "C_test_39",
+ "dataset": "C",
+ "family": "extruder",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_39_source",
+  "role": "source",
+  "family": "extruder",
+  "description": "Synthetic extruder telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "WorkpieceNumber",
+    "datatype": "integer",
+    "description": "sequence counter of the workpiece, resets every shift",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "ts_ingest",
+    "datatype": "timestamp",
+    "description": "server-side processing timestamp (ETL load)",
+    "sample_values": [
+     "2026-03-01T08:03:33",
+     "2026-03-01T08:08:21",
+     "2026-03-01T08:11:33"
+    ]
+   },
+   {
+    "name": "sample_time",
+    "datatype": "timestamp",
+    "description": "observation time reported by the PLC",
+    "sample_values": [
+     "2026-03-01T08:00:04",
+     "2026-03-01T08:01:01",
+     "2026-03-01T08:02:03"
+    ]
+   },
+   {
+    "name": "PT-524",
+    "datatype": "float",
+    "description": "20-point pressure trace per cycle at screw drive motor in psi(g) (gauge)",
+    "structure": "array[20]",
+    "sample_values": [
+     [
+      45.30066,
+      45.14414,
+      46.89361,
+      46.95721,
+      46.98341,
+      48.03237
+     ],
+     [
+      43.34666,
+      44.08735,
+      45.05156,
+      44.48868,
+      45.44384,
+      46.31
+     ]
+    ]
+   },
+   {
+    "name": "TT-520",
+    "datatype": "float",
+    "description": "die head: temperature reading in Kelvin",
+    "sample_values": [
+     302.44035,
+     354.20047,
+     308.03543
+    ]
+   },
+   {
+    "name": "WI-525",
+    "datatype": "float",
+    "description": "load, extruder barrel zone 1",
+    "unit": "%",
+    "sample_values": [
+     46.72524,
+     85.59988,
+     56.21733
+    ]
+   },
+   {
+    "name": "ST-521A",
+    "datatype": "float",
+    "description": "melt pump rotational speed (1-minute averaged)",
+    "unit": "rps",
+    "sample_values": [
+     11.32096,
+     36.71869,
+     29.62419
+    ]
+   },
+   {
+    "name": "Die head frequency",
+    "datatype": "float",
+    "description": "frequency, die head in cps",
+    "sample_values": [
+     52.026,
+     47.03709,
+     49.23407
+    ]
+   },
+   {
+    "name": "WorkpieceSN",
+    "datatype": "string",
+    "description": "serial no. of the workpiece",
+    "sample_values": [
+     "SN-_39-11854",
+     "SN-_39-57621",
+     "SN-_39-23265"
+    ]
+   },
+   {
+    "name": "ST-522M",
+    "datatype": "float",
+    "description": "highest rotational speed at melt pump within the logging interval in rps",
+    "sample_values": [
+     12.24053,
+     39.13245,
+     31.88486
+    ]
+   },
+   {
+    "name": "Die head pressure [kgf/cm2]",
+    "datatype": "float",
+    "description": "die head pressure above ambient",
+    "sample_values": [
+     8.02368,
+     2.44752,
+     4.03143
+    ]
+   },
+   {
+    "name": "SI-523",
+    "datatype": "float",
+    "description": "feed rate, extruder barrel zone 1 in m/min",
+    "sample_values": [
+     2.22021,
+     0.09969,
+     0.38563
+    ]
+   },
+   {
+    "name": "DieHeadCurrent",
+    "datatype": "float",
+    "description": "current, die head",
+    "unit": "amps",
+    "sample_values": [
+     31.26996,
+     7.87405,
+     33.12954
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_39_target",
+  "role": "target",
+  "family": "extruder",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "ExtruderBarrelZone1/PathFeedrate",
+    "category": "SAMPLE",
+    "type": "PATH_FEEDRATE",
+    "unit": "MILLIMETER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect PATH_FEEDRATE: feedrate for the axes, or a single axis, associated with a {{block(Path)}} component. Component: extruder barrel zone 1."
+   },
+   {
+    "name": "ScrewDriveMotor/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: screw drive motor."
+   },
+   {
+    "name": "Extruder/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: extruder."
+   },
+   {
+    "name": "Workpiece/PartUniqueId",
+    "category": "EVENT",
+    "type": "PART_UNIQUE_ID",
+    "datatype": "string",
+    "description": "MTConnect PART_UNIQUE_ID: identifier given to a distinguishable, individual part. Component: workpiece."
+   },
+   {
+    "name": "DieHead/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: die head."
+   },
+   {
+    "name": "MeltPump/RotaryVelocity.average",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: melt pump. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "DieHead/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: die head."
+   }
+  ]
+ }
+}

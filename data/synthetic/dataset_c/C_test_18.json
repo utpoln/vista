@@ -1,0 +1,222 @@
+{
+ "pair_id": "C_test_18",
+ "dataset": "C",
+ "family": "chiller",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_18_source",
+  "role": "source",
+  "family": "chiller",
+  "description": "Synthetic chiller telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "CondenserP",
+    "datatype": "float",
+    "description": "condenser pressure above ambient",
+    "unit": "kgf/cm2",
+    "sample_values": [
+     6.34724,
+     7.26164,
+     2.46396
+    ]
+   },
+   {
+    "name": "Condenser feed rate act",
+    "datatype": "float",
+    "description": "condenser feed rate, actual in ipm",
+    "sample_values": [
+     49.3728,
+     86.06335,
+     37.83127
+    ]
+   },
+   {
+    "name": "received_at",
+    "datatype": "timestamp",
+    "description": "time the historian received the value",
+    "sample_values": [
+     "2026-03-01T08:09:55",
+     "2026-03-01T08:10:38",
+     "2026-03-01T08:11:44"
+    ]
+   },
+   {
+    "name": "Condenser rotational speed",
+    "datatype": "float",
+    "description": "rotational speed, condenser in RPM",
+    "sample_values": [
+     2909.36133,
+     1456.18196,
+     2111.36737
+    ]
+   },
+   {
+    "name": "FT-556A",
+    "datatype": "float",
+    "description": "volume flow at chilled water loop, averaged per 10 s window",
+    "unit": "m³/h",
+    "sample_values": [
+     65.39626,
+     38.28671,
+     59.38418
+    ]
+   },
+   {
+    "name": "ChillerCompressorRuntime",
+    "datatype": "float",
+    "description": "operating time, chiller compressor",
+    "unit": "hrs",
+    "sample_values": [
+     939.57662,
+     440.98936,
+     455.43632
+    ]
+   },
+   {
+    "name": "SI-555S",
+    "datatype": "float",
+    "description": "requested feed rate, condenser in ipm",
+    "sample_values": [
+     49.6063,
+     87.40157,
+     37.79528
+    ]
+   },
+   {
+    "name": "CondenserE [kJ]",
+    "datatype": "float",
+    "description": "energy consumption, condenser",
+    "sample_values": [
+     11443.82056,
+     75695.47614,
+     43215.05068
+    ]
+   },
+   {
+    "name": "Condenser pressure",
+    "datatype": "float",
+    "description": "condenser pressure, absolute",
+    "unit": "kPa abs",
+    "sample_values": [
+     723.77651,
+     813.44838,
+     342.95702
+    ]
+   },
+   {
+    "name": "chicom_volt",
+    "datatype": "float",
+    "description": "voltage sensed at chiller compressor",
+    "unit": "V",
+    "sample_values": [
+     417.65247,
+     399.60712,
+     409.74467
+    ]
+   },
+   {
+    "name": "EvaporatorTemp",
+    "datatype": "float",
+    "description": "temperature sensed at evaporator in Kelvin",
+    "sample_values": [
+     319.5284,
+     320.5339,
+     315.53752
+    ]
+   },
+   {
+    "name": "FT-557M",
+    "datatype": "float",
+    "description": "chilled water loop volume flow (1-minute max) in m³/h",
+    "sample_values": [
+     68.58495,
+     39.6225,
+     64.75386
+    ]
+   },
+   {
+    "name": "EvaporatorHz",
+    "datatype": "float",
+    "description": "frequency sensed at evaporator in Hz",
+    "sample_values": [
+     45.46713,
+     50.00651,
+     51.36095
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_18_target",
+  "role": "target",
+  "family": "chiller",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "Condenser/PathFeedrate.commanded",
+    "category": "SAMPLE",
+    "type": "PATH_FEEDRATE",
+    "unit": "MILLIMETER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect PATH_FEEDRATE: feedrate for the axes, or a single axis, associated with a {{block(Path)}} component. Component: condenser. subType: COMMANDED.",
+    "subtype": "COMMANDED"
+   },
+   {
+    "name": "Evaporator/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: evaporator."
+   },
+   {
+    "name": "Condenser/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: condenser."
+   },
+   {
+    "name": "Condenser/RotaryVelocity",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: condenser."
+   },
+   {
+    "name": "ChilledWaterLoop/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: chilled water loop."
+   },
+   {
+    "name": "ChilledWaterLoop/Torque",
+    "category": "SAMPLE",
+    "type": "TORQUE",
+    "unit": "NEWTON_METER",
+    "datatype": "float",
+    "description": "MTConnect TORQUE: turning force exerted on an object or by an object. Component: chilled water loop."
+   },
+   {
+    "name": "Chiller/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: chiller."
+   },
+   {
+    "name": "ChillerCompressor/AccumulatedTime",
+    "category": "SAMPLE",
+    "type": "ACCUMULATED_TIME",
+    "unit": "SECOND",
+    "datatype": "float",
+    "description": "MTConnect ACCUMULATED_TIME: accumulated time for an activity or event. Component: chiller compressor."
+   }
+  ]
+ }
+}

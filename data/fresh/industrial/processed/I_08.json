@@ -1,0 +1,458 @@
+{
+ "pair_id": "I_08",
+ "dataset": "I",
+ "family": "multiphase_flow_facility",
+ "split": "fresh",
+ "lexicon": "public-documentation",
+ "provenance": {
+  "dataset": "PRONTO heterogeneous benchmark dataset (Cranfield University / Imperial College)",
+  "url": "https://doi.org/10.5281/zenodo.1341583",
+  "file": "PRONTO benchmark case study.zip / C0 Normal and Slugging conditions/Test10/Process Data/0912Testday4.csv",
+  "licence": "CC-BY-4.0",
+  "documentation": "Multiphase flow facility case study technical report, Table 2"
+ },
+ "source": {
+  "schema_id": "I_08_source",
+  "role": "source",
+  "family": "multiphase_flow_facility",
+  "description": "PRONTO heterogeneous benchmark, Cranfield University three-phase flow facility, test day 4 (Test10, normal and slugging conditions), DeltaV process data at 1 Hz, file 0912Testday4.csv (header rows: tag, label). Documentation (technical report, Table 2, verbatim): Table 2 Process variables Sensor tag Measured process variable Unit FT305/302 Input air flow rate Sm3/h FT305 Input air temperature °C PT312 Air delivery pressure barg FT102/104 Input water flow rate kg/s FT102 Input water temperature °C FT102 Input water density kg/m3 PT417 Pressure in the mixing zone barg PT408 Pressure at the riser top barg PT403 Pressure in the top separator barg FT404 Top separator output air flow rate m3/h FT406 Top separator output water flow rate kg/s 6 PT501 Pressure in the 3-phase separator barg PIC501 Air outlet valve 3-phase separator % LI502 Water-oil 3- level phase separator % LI503 Water coalescer level % LVC502-SR Water coalescer outlet valve % LI101 Water tank Level m FIC302/PID1/OUT.CV Inlet air flow rate controller 1 valve opening % FIC302/PID1/SP.CV Inlet air flow rate controller 1 set point Sm3/h FIC302/PID1/PV.CV Inlet air flow rate controller 1 process value Sm3/h FIC301/PID1/OUT.CV Inlet air flow rate controller 2 valve opening % FIC301/PID1/SP.CV Inlet air flow rate controller 2 set point Sm3/h FIC301/PID1/PV.CV Inlet air flow rate controller 2 process value Sm3/h FIC102/PID1/OUT.CV Inlet water flow rate controller 1 valve opening % FIC102/PID1/SP.CV Inlet water flow rate controller 1 set point kg/s FIC102/PID1/PV.CV Inlet water flow rate controller 1 process value kg/s FIC101/PID1/OUT.CV Inlet water flow rate controller 2 valve opening % FIC101/PID1/SP.CV Inlet water flow rate controller 2 set point kg/s FIC101/PID1/PV.CV Inlet water flow rate controller 2 process value kg/s ",
+  "attributes": [
+   {
+    "name": "TIMESTAMP",
+    "datatype": "timestamp",
+    "sample_values": [
+     "09/12/2017 10:21",
+     "09/12/2017 10:21",
+     "09/12/2017 10:21"
+    ]
+   },
+   {
+    "name": "FT305/OUT.CV",
+    "description": "file label: 'Air In1'",
+    "sample_values": [
+     19.8195591,
+     19.88632011,
+     19.90063095
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FT302/OUT.CV",
+    "description": "file label: 'Air In2'",
+    "sample_values": [
+     0.895689011,
+     0.79640162,
+     0.69711411
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FT305/AI2/OUT.CV",
+    "description": "file label: 'Air T'",
+    "sample_values": [
+     17.50933075,
+     17.50913048,
+     17.50893021
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "PT312/OUT.CV",
+    "description": "file label: 'Air P'",
+    "sample_values": [
+     1.424482942,
+     1.425027013,
+     1.422194004
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FT102/OUT.CV",
+    "description": "file label: 'Water In1'",
+    "sample_values": [
+     4.2e-05,
+     -1.49e-05,
+     -7.18e-05
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FT104/OUT.CV",
+    "description": "file label: 'Water In2'",
+    "sample_values": [
+     0.097443856,
+     0.097443447,
+     0.097443037
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FT102/AI3/OUT.CV",
+    "description": "file label: 'Water T'",
+    "sample_values": [
+     18.4794693,
+     18.58456993,
+     18.58456993
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FT102/AI2/OUT.CV",
+    "description": "file label: 'Water Density'",
+    "sample_values": [
+     998.1854248,
+     998.1856079,
+     998.185791
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "PT417/OUT.CV",
+    "description": "file label: 'Mixture zone P'",
+    "sample_values": [
+     1.430528998,
+     1.426506042,
+     1.417816043
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "PT408/OUT.CV",
+    "description": "file label: 'riser outlet P'",
+    "sample_values": [
+     1.018514991,
+     1.01481998,
+     1.013867021
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "PT403/OUT.CV",
+    "description": "file label: 'P topsep'",
+    "sample_values": [
+     1.022822022,
+     1.022843957,
+     1.022866011
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FT404/OUT.CV",
+    "description": "file label: 'FR topsep gas'",
+    "sample_values": [
+     0.000113418,
+     8.52e-05,
+     5.7e-05
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FT406/OUT.CV",
+    "description": "file label: 'FR topsep liquid'",
+    "sample_values": [
+     0.066959247,
+     0.030183081,
+     0.03805609
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "PT501/OUT.CV",
+    "description": "file label: 'P_3phase'",
+    "sample_values": [
+     1.00208497,
+     1.002133012,
+     1.002182007
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "PIC501/PID1/OUT.CV",
+    "description": "file label: 'Air Valve'",
+    "sample_values": [
+     15.38265991,
+     15.3868103,
+     15.39095974
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "LI502/OUT.CV",
+    "description": "file label: 'Water level'",
+    "sample_values": [
+     53.43136978,
+     53.43891907,
+     53.44646835
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "LI503/OUT.CV",
+    "description": "file label: 'Water coalescer'",
+    "sample_values": [
+     98.65112305,
+     98.65171814,
+     98.65231323
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "LVC502-SR/PID1/OUT.CV",
+    "description": "file label: 'Water level valve'",
+    "sample_values": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "LI101/OUT.CV",
+    "description": "file label: 'water tank level'",
+    "sample_values": [
+     1.442908049,
+     1.442893982,
+     1.442880988
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FIC302/PID1/OUT.CV",
+    "description": "file label: 'Air In 1'",
+    "sample_values": [
+     11.80086994,
+     11.80035019,
+     11.79981995
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FIC302/PID1/SP.CV",
+    "description": "file label: 'Air In 1'",
+    "sample_values": [
+     20.0,
+     20.0,
+     20.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FIC302/PID1/PV.CV",
+    "sample_values": [
+     19.92326927,
+     19.91909981,
+     19.91493034
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FIC301/PID1/OUT.CV",
+    "sample_values": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FIC301/PID1/SP.CV",
+    "description": "file label: 'Air In 2'",
+    "sample_values": [
+     100.0009995,
+     100.0009995,
+     100.0009995
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FIC301/PID1/PV.CV",
+    "description": "file label: 'Air In 2'",
+    "sample_values": [
+     0.895689011,
+     0.79640162,
+     0.69711411
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FIC102/PID1/OUT.CV",
+    "description": "file label: 'Water In1'",
+    "sample_values": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FIC102/PID1/SP.CV",
+    "description": "file label: 'Water In1'",
+    "sample_values": [
+     0.000288582,
+     0.002450833,
+     0.002244904
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FIC102/PID1/PV.CV",
+    "sample_values": [
+     4.2e-05,
+     -1.49e-05,
+     -7.18e-05
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FIC101/PID1/OUT.CV",
+    "description": "file label: 'Water In 2'",
+    "sample_values": [
+     21.56144905,
+     21.5614109,
+     21.56137085
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FIC101/PID1/SP.CV",
+    "description": "file label: 'Water In 2'",
+    "sample_values": [
+     0.100000001,
+     0.100000001,
+     0.100000001
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FIC101/PID1/PV.CV",
+    "sample_values": [
+     0.097443856,
+     0.097443447,
+     0.097443037
+    ],
+    "datatype": "float"
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "I_08_target",
+  "role": "target",
+  "family": "multiphase_flow_facility",
+  "description": "MTConnect 2.7 device information model (selection of standard DataItem types by the dataset builder).",
+  "attributes": [
+   {
+    "name": "InletAir/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: air supply to the test section."
+   },
+   {
+    "name": "InletAir/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: air supply to the test section."
+   },
+   {
+    "name": "InletAir/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: air delivery line."
+   },
+   {
+    "name": "InletAir/PressureAbsolute",
+    "category": "SAMPLE",
+    "type": "PRESSURE_ABSOLUTE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE_ABSOLUTE: force per unit area measured relative to a vacuum. Component: air delivery line."
+   },
+   {
+    "name": "InletAirController/Flow.target",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: inlet air flow controller 1.",
+    "subtype": "TARGET"
+   },
+   {
+    "name": "InletWater/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: water supply to the test section."
+   },
+   {
+    "name": "InletWater/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: water supply to the test section."
+   },
+   {
+    "name": "InletWater/Density",
+    "category": "SAMPLE",
+    "type": "DENSITY",
+    "unit": "MILLIGRAM/CUBIC_MILLIMETER",
+    "datatype": "float",
+    "description": "MTConnect DENSITY: volumetric mass of a material per unit volume of that material. Component: water supply to the test section."
+   },
+   {
+    "name": "MixingZone/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: mixing zone of the test section."
+   },
+   {
+    "name": "Riser/Pressure.top",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: riser top."
+   },
+   {
+    "name": "ThreePhaseSeparator/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: three-phase separator."
+   },
+   {
+    "name": "SeparatorAirValve/Openness",
+    "category": "SAMPLE",
+    "type": "OPENNESS",
+    "unit": "PERCENT",
+    "datatype": "float",
+    "description": "MTConnect OPENNESS: percentage open where 100% is fully open and 0% is fully closed. Component: air outlet valve of the three-phase separator."
+   },
+   {
+    "name": "WaterTank/FillHeight",
+    "category": "SAMPLE",
+    "type": "FILL_HEIGHT",
+    "unit": "MILLIMETER",
+    "datatype": "float",
+    "description": "MTConnect FILL_HEIGHT: amount of a substance in a container. Component: water storage tank."
+   },
+   {
+    "name": "Coalescer/FillLevel",
+    "category": "SAMPLE",
+    "type": "FILL_LEVEL",
+    "unit": "PERCENT",
+    "datatype": "float",
+    "description": "MTConnect FILL_LEVEL: amount of a substance remaining compared to the planned maximum amount of that substance. Component: water coalescer."
+   }
+  ]
+ }
+}

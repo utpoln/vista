@@ -1,0 +1,112 @@
+{
+ "pair_id": "F_magellan_dblp_scholar",
+ "dataset": "F",
+ "family": "magellan_dblp_scholar",
+ "split": "fresh",
+ "source": {
+  "schema_id": "F_magellan_dblp_scholar_source",
+  "role": "source",
+  "family": "magellan_dblp_scholar",
+  "description": null,
+  "attributes": [
+   {
+    "name": "id",
+    "datatype": "string",
+    "sample_values": [
+     "0",
+     "1",
+     "2"
+    ]
+   },
+   {
+    "name": "title",
+    "datatype": "string",
+    "sample_values": [
+     "towards a cooperative transaction model - the cooperative ac",
+     "sql/xml is making good progress",
+     "using formal methods to reason about semantics-based decompo"
+    ]
+   },
+   {
+    "name": "authors",
+    "datatype": "string",
+    "sample_values": [
+     "m rusinkiewicz , w klas , t tesch , j wфsch , p muth",
+     "a eisenberg , j melton",
+     "p ammann , s jajodia , i ray"
+    ]
+   },
+   {
+    "name": "venue",
+    "datatype": "string",
+    "sample_values": [
+     "vldb",
+     "sigmod record",
+     "vldb"
+    ]
+   },
+   {
+    "name": "year",
+    "datatype": "string",
+    "sample_values": [
+     "1995",
+     "2002",
+     "1995"
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "F_magellan_dblp_scholar_target",
+  "role": "target",
+  "family": "magellan_dblp_scholar",
+  "description": null,
+  "attributes": [
+   {
+    "name": "id",
+    "datatype": "integer",
+    "sample_values": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "name": "title",
+    "datatype": "string",
+    "sample_values": [
+     "11578 sorrento valley road",
+     "initiation of crazes in polystyrene",
+     "immunogold labelling is a quantitative method as demonstrate"
+    ]
+   },
+   {
+    "name": "authors",
+    "datatype": "string",
+    "sample_values": [
+     "qd inc",
+     "as argon , jg hannoosh",
+     "gh hansen , ll wetterberg , h sjã ¶ strã ¶ m , o norã © n"
+    ]
+   },
+   {
+    "name": "venue",
+    "datatype": "string",
+    "sample_values": [
+     "san diego ,",
+     "phil . mag ,",
+     "the histochemical journal ,"
+    ]
+   },
+   {
+    "name": "year",
+    "datatype": "float",
+    "sample_values": [
+     1992.0,
+     1995.0,
+     2002.0
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,452 @@
+{
+ "pair_id": "B_cmapss",
+ "dataset": "B",
+ "family": "cmapss",
+ "split": "test",
+ "source": {
+  "schema_id": "B_cmapss_source",
+  "role": "source",
+  "family": "cmapss",
+  "description": "NASA C-MAPSS Turbofan Engine Degradation Simulation Data Set (FD001): multivariate time series, one row per operational cycle, 21 sensor outputs (Saxena et al., 2008, Table 2).",
+  "attributes": [
+   {
+    "name": "unit number",
+    "datatype": "integer",
+    "description": "unit number (engine in the fleet)",
+    "sample_values": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "extra": {
+     "column": "unit"
+    }
+   },
+   {
+    "name": "time",
+    "datatype": "integer",
+    "description": "time, in cycles",
+    "sample_values": [
+     1.0,
+     2.0,
+     3.0
+    ],
+    "extra": {
+     "column": "time"
+    }
+   },
+   {
+    "name": "operational setting 1",
+    "datatype": "float",
+    "description": "operational setting 1",
+    "sample_values": [
+     -0.0007,
+     0.0019,
+     -0.0043
+    ],
+    "extra": {
+     "column": "os1"
+    }
+   },
+   {
+    "name": "T2",
+    "datatype": "float",
+    "unit": "°R",
+    "description": "Total temperature at fan inlet",
+    "sample_values": [
+     518.67,
+     518.67,
+     518.67
+    ],
+    "extra": {
+     "column": "s1"
+    }
+   },
+   {
+    "name": "T24",
+    "datatype": "float",
+    "unit": "°R",
+    "description": "Total temperature at LPC outlet",
+    "sample_values": [
+     641.82,
+     642.15,
+     642.35
+    ],
+    "extra": {
+     "column": "s2"
+    }
+   },
+   {
+    "name": "T30",
+    "datatype": "float",
+    "unit": "°R",
+    "description": "Total temperature at HPC outlet",
+    "sample_values": [
+     1589.7,
+     1591.82,
+     1587.99
+    ],
+    "extra": {
+     "column": "s3"
+    }
+   },
+   {
+    "name": "T50",
+    "datatype": "float",
+    "unit": "°R",
+    "description": "Total temperature at LPT outlet",
+    "sample_values": [
+     1400.6,
+     1403.14,
+     1404.2
+    ],
+    "extra": {
+     "column": "s4"
+    }
+   },
+   {
+    "name": "P2",
+    "datatype": "float",
+    "unit": "psia",
+    "description": "Pressure at fan inlet",
+    "sample_values": [
+     14.62,
+     14.62,
+     14.62
+    ],
+    "extra": {
+     "column": "s5"
+    }
+   },
+   {
+    "name": "P15",
+    "datatype": "float",
+    "unit": "psia",
+    "description": "Total pressure in bypass-duct",
+    "sample_values": [
+     21.61,
+     21.61,
+     21.61
+    ],
+    "extra": {
+     "column": "s6"
+    }
+   },
+   {
+    "name": "P30",
+    "datatype": "float",
+    "unit": "psia",
+    "description": "Total pressure at HPC outlet",
+    "sample_values": [
+     554.36,
+     553.75,
+     554.26
+    ],
+    "extra": {
+     "column": "s7"
+    }
+   },
+   {
+    "name": "Nf",
+    "datatype": "float",
+    "unit": "rpm",
+    "description": "Physical fan speed",
+    "sample_values": [
+     2388.06,
+     2388.04,
+     2388.08
+    ],
+    "extra": {
+     "column": "s8"
+    }
+   },
+   {
+    "name": "Nc",
+    "datatype": "float",
+    "unit": "rpm",
+    "description": "Physical core speed",
+    "sample_values": [
+     9046.19,
+     9044.07,
+     9052.94
+    ],
+    "extra": {
+     "column": "s9"
+    }
+   },
+   {
+    "name": "epr",
+    "datatype": "float",
+    "unit": "--",
+    "description": "Engine pressure ratio (P50/P2)",
+    "sample_values": [
+     1.3,
+     1.3,
+     1.3
+    ],
+    "extra": {
+     "column": "s10"
+    }
+   },
+   {
+    "name": "Ps30",
+    "datatype": "float",
+    "unit": "psia",
+    "description": "Static pressure at HPC outlet",
+    "sample_values": [
+     47.47,
+     47.49,
+     47.27
+    ],
+    "extra": {
+     "column": "s11"
+    }
+   },
+   {
+    "name": "phi",
+    "datatype": "float",
+    "unit": "pps/psi",
+    "description": "Ratio of fuel flow to Ps30",
+    "sample_values": [
+     521.66,
+     522.28,
+     522.42
+    ],
+    "extra": {
+     "column": "s12"
+    }
+   },
+   {
+    "name": "NRf",
+    "datatype": "float",
+    "unit": "rpm",
+    "description": "Corrected fan speed",
+    "sample_values": [
+     2388.02,
+     2388.07,
+     2388.03
+    ],
+    "extra": {
+     "column": "s13"
+    }
+   },
+   {
+    "name": "NRc",
+    "datatype": "float",
+    "unit": "rpm",
+    "description": "Corrected core speed",
+    "sample_values": [
+     8138.62,
+     8131.49,
+     8133.23
+    ],
+    "extra": {
+     "column": "s14"
+    }
+   },
+   {
+    "name": "BPR",
+    "datatype": "float",
+    "unit": "--",
+    "description": "Bypass Ratio",
+    "sample_values": [
+     8.4195,
+     8.4318,
+     8.4178
+    ],
+    "extra": {
+     "column": "s15"
+    }
+   },
+   {
+    "name": "farB",
+    "datatype": "float",
+    "unit": "--",
+    "description": "Burner fuel-air ratio",
+    "sample_values": [
+     0.03,
+     0.03,
+     0.03
+    ],
+    "extra": {
+     "column": "s16"
+    }
+   },
+   {
+    "name": "htBleed",
+    "datatype": "float",
+    "unit": "--",
+    "description": "Bleed Enthalpy",
+    "sample_values": [
+     392.0,
+     392.0,
+     390.0
+    ],
+    "extra": {
+     "column": "s17"
+    }
+   },
+   {
+    "name": "Nf_dmd",
+    "datatype": "float",
+    "unit": "rpm",
+    "description": "Demanded fan speed",
+    "sample_values": [
+     2388.0,
+     2388.0,
+     2388.0
+    ],
+    "extra": {
+     "column": "s18"
+    }
+   },
+   {
+    "name": "PCNfR_dmd",
+    "datatype": "float",
+    "unit": "rpm",
+    "description": "Demanded corrected fan speed",
+    "sample_values": [
+     100.0,
+     100.0,
+     100.0
+    ],
+    "extra": {
+     "column": "s19"
+    }
+   },
+   {
+    "name": "W31",
+    "datatype": "float",
+    "unit": "lbm/s",
+    "description": "HPT coolant bleed",
+    "sample_values": [
+     39.06,
+     39.0,
+     38.95
+    ],
+    "extra": {
+     "column": "s20"
+    }
+   },
+   {
+    "name": "W32",
+    "datatype": "float",
+    "unit": "lbm/s",
+    "description": "LPT coolant bleed",
+    "sample_values": [
+     23.419,
+     23.4236,
+     23.3442
+    ],
+    "extra": {
+     "column": "s21"
+    }
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "B_cmapss_target",
+  "role": "target",
+  "family": "cmapss",
+  "description": "MTConnect 2.7 device information model (researcher-constructed selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "Fan/Temperature.inlet",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: Fan inlet (total temperature)."
+   },
+   {
+    "name": "HPC/Temperature.outlet",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: High-pressure compressor outlet (total temperature)."
+   },
+   {
+    "name": "LPT/Temperature.outlet",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: Low-pressure turbine outlet (total temperature)."
+   },
+   {
+    "name": "Fan/PressureAbsolute.inlet",
+    "category": "SAMPLE",
+    "type": "PRESSURE_ABSOLUTE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE_ABSOLUTE: force per unit area measured relative to a vacuum. Component: Fan inlet."
+   },
+   {
+    "name": "HPC/PressureAbsolute.outlet.total",
+    "category": "SAMPLE",
+    "type": "PRESSURE_ABSOLUTE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE_ABSOLUTE: force per unit area measured relative to a vacuum. Component: High-pressure compressor outlet (total pressure)."
+   },
+   {
+    "name": "BypassDuct/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: Bypass duct."
+   },
+   {
+    "name": "Fan/RotaryVelocity.actual",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: Fan. subType: ACTUAL.",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "Fan/RotaryVelocity.commanded",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: Fan. subType: COMMANDED.",
+    "subtype": "COMMANDED"
+   },
+   {
+    "name": "Core/RotaryVelocity.actual",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: Engine core. subType: ACTUAL.",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "HPT/Flow.coolant",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: HPT coolant bleed."
+   },
+   {
+    "name": "Engine/DeviceUuid",
+    "category": "EVENT",
+    "type": "DEVICE_UUID",
+    "datatype": "string",
+    "description": "MTConnect DEVICE_UUID: identifier of another piece of equipment that is temporarily associated with a component of this piece of equipment to perform a particular function. Component: Engine."
+   },
+   {
+    "name": "Engine/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: Engine."
+   }
+  ]
+ }
+}

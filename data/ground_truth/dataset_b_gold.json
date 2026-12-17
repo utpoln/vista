@@ -1,0 +1,1011 @@
+{
+ "B_ai4i": {
+  "Environment/Temperature": {
+   "sources": [
+    "Air temperature"
+   ],
+   "src_unit": "kelvin",
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "UCI docs: air temperature [K]; MTConnect TEMPERATURE in CELSIUS",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Process/Temperature": {
+   "sources": [
+    "Process temperature"
+   ],
+   "src_unit": "kelvin",
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "process temperature [K]",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Spindle/RotaryVelocity": {
+   "sources": [
+    "Rotational speed"
+   ],
+   "src_unit": "revolution/minute",
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "rotational speed [rpm]",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  },
+  "Spindle/Torque": {
+   "sources": [
+    "Torque"
+   ],
+   "src_unit": "N*m",
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "ambiguous_unit_symbol"
+   ],
+   "rationale": "torque [Nm] = newton-metre (not nanometre)",
+   "ops": null,
+   "target_unit": "NEWTON_METER"
+  },
+  "Tool/AccumulatedTime": {
+   "sources": [
+    "Tool wear"
+   ],
+   "src_unit": "minute",
+   "reduce": null,
+   "status": "inferred",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "tool wear expressed as minutes of use; MTConnect ACCUMULATED_TIME in SECOND",
+   "ops": null,
+   "target_unit": "SECOND"
+  },
+  "Part/PartUniqueId": {
+   "sources": [
+    "Product ID"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "inferred",
+   "tags": [
+    "identifier_semantics"
+   ],
+   "rationale": "variant-specific serial number identifies the individual product; UID is a row index",
+   "ops": null,
+   "target_unit": null
+  },
+  "Part/PartKindId": {
+   "sources": [
+    "Type"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "ambiguous",
+   "tags": [
+    "identifier_semantics"
+   ],
+   "rationale": "quality variant L/M/H is a class of products; whether this is a part kind is interpretive",
+   "ops": null,
+   "target_unit": null
+  },
+  "Device/Timestamp": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valid_non_match",
+    "temporal"
+   ],
+   "rationale": "no time column; UID is a row index",
+   "ops": null,
+   "target_unit": null
+  },
+  "Spindle/Wattage": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "power (2860 W) is mentioned in documentation only; no power column",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "Device/DeviceUuid": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valid_non_match",
+    "identifier_semantics"
+   ],
+   "rationale": "no equipment identifier; UID is a local row index",
+   "ops": null,
+   "target_unit": null
+  }
+ },
+ "B_hydraulic": {
+  "PumpMotor/Wattage.avg": {
+   "sources": [
+    "EPS1"
+   ],
+   "src_unit": "W",
+   "reduce": "mean",
+   "status": "documented",
+   "tags": [
+    "cardinality",
+    "aggregation"
+   ],
+   "rationale": "EPS1 motor power W, 6000 values per cycle",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "Hydraulic/Flow.avg": {
+   "sources": [
+    "FS1",
+    "FS2"
+   ],
+   "src_unit": "L/min",
+   "reduce": "mean",
+   "status": "inferred",
+   "tags": [
+    "cardinality",
+    "scale_conversion"
+   ],
+   "rationale": "FS1/FS2 volume flow l/min; sensor location not documented, either accepted",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  },
+  "Hydraulic/Temperature.avg": {
+   "sources": [
+    "TS1",
+    "TS2"
+   ],
+   "src_unit": "degC",
+   "reduce": "mean",
+   "status": "inferred",
+   "tags": [
+    "cardinality",
+    "aggregation"
+   ],
+   "rationale": "TS1-TS4 temperature °C; location not documented",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Cooler/Wattage.avg": {
+   "sources": [
+    "CP"
+   ],
+   "src_unit": "kW",
+   "reduce": "mean",
+   "status": "documented",
+   "tags": [
+    "cardinality",
+    "scale_conversion"
+   ],
+   "rationale": "CP cooling power kW",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "Hydraulic/Pressure.avg": {
+   "sources": [
+    "PS1",
+    "PS2"
+   ],
+   "src_unit": "bar",
+   "reduce": "mean",
+   "status": "ambiguous",
+   "tags": [
+    "pressure_reference",
+    "cardinality"
+   ],
+   "rationale": "pressure bar; gauge vs absolute not documented",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "Device/Timestamp": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valid_non_match",
+    "temporal"
+   ],
+   "rationale": "no time column; rows are cycles",
+   "ops": null,
+   "target_unit": null
+  }
+ },
+ "B_ccpp": {
+  "Environment/Temperature.avg": {
+   "sources": [
+    "AT"
+   ],
+   "src_unit": "degC",
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "ambiguous_unit_symbol",
+    "aggregation"
+   ],
+   "rationale": "hourly average ambient temperature °C",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Environment/Temperature": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "aggregation",
+    "valid_non_match"
+   ],
+   "rationale": "only hourly averages available; no instantaneous value",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Environment/PressureAbsolute.avg": {
+   "sources": [
+    "AP"
+   ],
+   "src_unit": "mbar",
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "pressure_reference",
+    "scale_conversion",
+    "unit_spelling"
+   ],
+   "rationale": "ambient (barometric) pressure is absolute; documented as 'milibar'",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "Environment/Pressure.avg": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "pressure_reference",
+    "valid_non_match"
+   ],
+   "rationale": "ambient pressure is absolute, not gauge",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "Environment/HumidityRelative.avg": {
+   "sources": [
+    "RH"
+   ],
+   "src_unit": "percent",
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "identity",
+    "aggregation"
+   ],
+   "rationale": "relative humidity %",
+   "ops": null,
+   "target_unit": "PERCENT"
+  },
+  "SteamTurbine/Pressure.avg": {
+   "sources": [
+    "V"
+   ],
+   "src_unit": "cmHg",
+   "reduce": null,
+   "status": "ambiguous",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "exhaust vacuum in cm Hg; vacuum magnitude vs gauge sign convention undocumented",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": -1333.22387415,
+     "offset": 0.0
+    }
+   ],
+   "target_unit": "PASCAL"
+  },
+  "Generator/Wattage.avg": {
+   "sources": [
+    "PE"
+   ],
+   "src_unit": "MW",
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "scale_conversion",
+    "aggregation"
+   ],
+   "rationale": "net hourly electrical output documented in MW (power)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "Generator/ElectricalEnergy": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "ambiguous",
+   "tags": [
+    "dimension",
+    "valid_non_match"
+   ],
+   "rationale": "documented unit MW is power; energy would require the integration interval",
+   "ops": null,
+   "target_unit": "WATT_SECOND"
+  }
+ },
+ "B_gasturbine": {
+  "Environment/Temperature.avg": {
+   "sources": [
+    "AT"
+   ],
+   "src_unit": "degC",
+   "reduce": null,
+   "status": "inferred",
+   "tags": [
+    "ambiguous_unit_symbol",
+    "aggregation"
+   ],
+   "rationale": "hourly aggregated (average or sum) ambient temperature °C",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Environment/PressureAbsolute.avg": {
+   "sources": [
+    "AP"
+   ],
+   "src_unit": "mbar",
+   "reduce": null,
+   "status": "inferred",
+   "tags": [
+    "pressure_reference",
+    "scale_conversion"
+   ],
+   "rationale": "ambient pressure is absolute; mbar->Pa",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "Environment/HumidityRelative.avg": {
+   "sources": [
+    "AH"
+   ],
+   "src_unit": "percent",
+   "reduce": null,
+   "status": "inferred",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "ambient humidity in % is relative humidity",
+   "ops": null,
+   "target_unit": "PERCENT"
+  },
+  "Turbine/Temperature.inlet.avg": {
+   "sources": [
+    "TIT"
+   ],
+   "src_unit": "degC",
+   "reduce": null,
+   "status": "inferred",
+   "tags": [
+    "ambiguous_unit_symbol"
+   ],
+   "rationale": "turbine inlet temperature °C",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Turbine/Temperature.exhaust.avg": {
+   "sources": [
+    "TAT"
+   ],
+   "src_unit": "degC",
+   "reduce": null,
+   "status": "inferred",
+   "tags": [
+    "ambiguous_unit_symbol"
+   ],
+   "rationale": "turbine after temperature °C",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Turbine/Pressure.exhaust.avg": {
+   "sources": [
+    "GTEP"
+   ],
+   "src_unit": "mbar",
+   "reduce": null,
+   "status": "ambiguous",
+   "tags": [
+    "pressure_reference",
+    "scale_conversion"
+   ],
+   "rationale": "exhaust pressure mbar; reference undocumented (17.7-40.7 mbar suggests gauge)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "Compressor/Pressure.discharge.avg": {
+   "sources": [
+    "CDP"
+   ],
+   "src_unit": "mbar",
+   "reduce": null,
+   "status": "ambiguous",
+   "tags": [
+    "pressure_reference",
+    "documentation_defect"
+   ],
+   "rationale": "documented mbar but values 9.85-15.16 indicate bar; reference undocumented",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "Turbine/ElectricalEnergy": {
+   "sources": [
+    "TEY"
+   ],
+   "src_unit": "MW*h",
+   "reduce": null,
+   "status": "inferred",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "turbine energy yield MWh per hour; MTConnect WATT_SECOND",
+   "ops": null,
+   "target_unit": "WATT_SECOND"
+  },
+  "Exhaust/Concentration": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "dimension",
+    "valid_non_match"
+   ],
+   "rationale": "CO in mg/m3 (mass concentration) cannot populate CONCENTRATION in PERCENT without gas density",
+   "ops": null,
+   "target_unit": "PERCENT"
+  },
+  "Device/Timestamp": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valid_non_match",
+    "temporal"
+   ],
+   "rationale": "only the year is given; not an observation timestamp",
+   "ops": null,
+   "target_unit": null
+  }
+ },
+ "B_naval": {
+  "GasTurbine/Torque": {
+   "sources": [
+    "GTT"
+   ],
+   "src_unit": "kN*m",
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "GT shaft torque kN m -> N m",
+   "ops": null,
+   "target_unit": "NEWTON_METER"
+  },
+  "GasTurbine/RotaryVelocity": {
+   "sources": [
+    "GTn"
+   ],
+   "src_unit": "revolution/minute",
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "GT rate of revolutions rpm",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  },
+  "GasGenerator/RotaryVelocity": {
+   "sources": [
+    "GGn"
+   ],
+   "src_unit": "revolution/minute",
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "gas generator rate of revolutions rpm",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  },
+  "StarboardPropeller/Torque": {
+   "sources": [
+    "Ts"
+   ],
+   "src_unit": "kN*m",
+   "reduce": null,
+   "status": "ambiguous",
+   "tags": [
+    "dimension",
+    "documentation_defect"
+   ],
+   "rationale": "propeller torque documented in kN (a force unit); intended unit presumably kN m",
+   "ops": null,
+   "target_unit": "NEWTON_METER"
+  },
+  "HPTurbine/Temperature.exit": {
+   "sources": [
+    "T48"
+   ],
+   "src_unit": "degC",
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "ambiguous_unit_symbol"
+   ],
+   "rationale": "HP turbine exit temperature C",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Compressor/Temperature.inlet": {
+   "sources": [
+    "T1"
+   ],
+   "src_unit": "degC",
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "ambiguous_unit_symbol"
+   ],
+   "rationale": "compressor inlet air temperature C",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Compressor/Temperature.outlet": {
+   "sources": [
+    "T2"
+   ],
+   "src_unit": "degC",
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "ambiguous_unit_symbol"
+   ],
+   "rationale": "compressor outlet air temperature C",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Compressor/PressureAbsolute.inlet": {
+   "sources": [
+    "P1"
+   ],
+   "src_unit": "bar",
+   "reduce": null,
+   "status": "inferred",
+   "tags": [
+    "pressure_reference",
+    "scale_conversion"
+   ],
+   "rationale": "inlet pressure 0.998 bar = atmospheric, hence absolute (inferred from values, undocumented)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "Fuel/Flow": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "dimension",
+    "valid_non_match"
+   ],
+   "rationale": "fuel flow is a mass flow (kg/s); MTConnect FLOW is volumetric (L/s); density unknown",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  }
+ },
+ "B_metropt3": {
+  "Device/Timestamp": {
+   "sources": [
+    "timestamp"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "inferred",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "date time of the 0.1 Hz readings",
+   "ops": null,
+   "target_unit": null
+  },
+  "Compressor/Pressure": {
+   "sources": [
+    "TP2"
+   ],
+   "src_unit": "bar",
+   "reduce": null,
+   "status": "inferred",
+   "tags": [
+    "pressure_reference",
+    "scale_conversion"
+   ],
+   "rationale": "negative readings (-0.012 bar) imply gauge pressure",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "PneumaticPanel/Pressure": {
+   "sources": [
+    "TP3"
+   ],
+   "src_unit": "bar",
+   "reduce": null,
+   "status": "ambiguous",
+   "tags": [
+    "pressure_reference",
+    "scale_conversion"
+   ],
+   "rationale": "reference undocumented; ~9 bar typical gauge operating pressure",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "Reservoir/Pressure": {
+   "sources": [
+    "Reservoirs"
+   ],
+   "src_unit": "bar",
+   "reduce": null,
+   "status": "ambiguous",
+   "tags": [
+    "pressure_reference",
+    "scale_conversion"
+   ],
+   "rationale": "reference undocumented",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "Reservoir/PressureAbsolute": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "inferred",
+   "tags": [
+    "pressure_reference",
+    "valid_non_match"
+   ],
+   "rationale": "compressor-side readings are gauge (negative values on TP2)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "CompressorMotor/AmperageAC": {
+   "sources": [
+    "Motor_current"
+   ],
+   "src_unit": "A",
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "current of one phase of the three-phase motor (A)",
+   "ops": null,
+   "target_unit": "AMPERE"
+  },
+  "CompressorMotor/VoltageAC": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "dimension",
+    "valid_non_match"
+   ],
+   "rationale": "no voltage measured",
+   "ops": null,
+   "target_unit": "VOLT"
+  },
+  "Compressor/Temperature.oil": {
+   "sources": [
+    "Oil_temperature"
+   ],
+   "src_unit": "degC",
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "unit_spelling"
+   ],
+   "rationale": "oil temperature documented with unit '0C' (degree Celsius)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Device/DeviceUuid": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "identifier_semantics",
+    "valid_non_match"
+   ],
+   "rationale": "'index' is a row index, not an equipment identifier",
+   "ops": null,
+   "target_unit": null
+  }
+ },
+ "B_steel": {
+  "Plant/Timestamp": {
+   "sources": [
+    "date"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "inferred",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "date-time of each 15-minute record",
+   "ops": null,
+   "target_unit": null
+  },
+  "Plant/ElectricalEnergy": {
+   "sources": [
+    "Usage_kWh"
+   ],
+   "src_unit": "kW*h",
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "energy consumption kWh -> W s",
+   "ops": null,
+   "target_unit": "WATT_SECOND"
+  },
+  "Plant/PowerFactor.lagging": {
+   "sources": [
+    "Lagging_Current_Power_Factor"
+   ],
+   "src_unit": "percent",
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "lagging current power factor %",
+   "ops": null,
+   "target_unit": "PERCENT"
+  },
+  "Plant/VoltAmpereReactive": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "dimension",
+    "valid_non_match"
+   ],
+   "rationale": "only reactive energy (kVarh) is given, not reactive power (var)",
+   "ops": null,
+   "target_unit": "VOLT_AMPERE_REACTIVE"
+  },
+  "Plant/Wattage": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "dimension",
+    "valid_non_match"
+   ],
+   "rationale": "only interval energy (kWh) is given, not power",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "Plant/ProcessTimer": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "inferred",
+   "tags": [
+    "temporal",
+    "valid_non_match"
+   ],
+   "rationale": "NSM is time of day, not accumulated process time",
+   "ops": null,
+   "target_unit": "SECOND"
+  }
+ },
+ "B_cmapss": {
+  "Fan/Temperature.inlet": {
+   "sources": [
+    "T2"
+   ],
+   "src_unit": "degR",
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "°R -> °C",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "HPC/Temperature.outlet": {
+   "sources": [
+    "T30"
+   ],
+   "src_unit": "degR",
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "°R -> °C",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "LPT/Temperature.outlet": {
+   "sources": [
+    "T50"
+   ],
+   "src_unit": "degR",
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "°R -> °C",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Fan/PressureAbsolute.inlet": {
+   "sources": [
+    "P2"
+   ],
+   "src_unit": "psi",
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "pressure_reference",
+    "scale_conversion"
+   ],
+   "rationale": "psia -> Pa (absolute)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "HPC/PressureAbsolute.outlet.total": {
+   "sources": [
+    "P30"
+   ],
+   "src_unit": "psi",
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "pressure_reference",
+    "scale_conversion",
+    "static_vs_total"
+   ],
+   "rationale": "total (not static Ps30) pressure, psia",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "BypassDuct/Pressure": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "pressure_reference",
+    "valid_non_match"
+   ],
+   "rationale": "all pressures documented as psia (absolute); no gauge pressure",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "Fan/RotaryVelocity.actual": {
+   "sources": [
+    "Nf"
+   ],
+   "src_unit": "revolution/minute",
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "setpoint",
+    "identity"
+   ],
+   "rationale": "physical fan speed (not corrected, not demanded)",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  },
+  "Fan/RotaryVelocity.commanded": {
+   "sources": [
+    "Nf_dmd"
+   ],
+   "src_unit": "revolution/minute",
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "setpoint",
+    "identity"
+   ],
+   "rationale": "demanded fan speed",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  },
+  "Core/RotaryVelocity.actual": {
+   "sources": [
+    "Nc"
+   ],
+   "src_unit": "revolution/minute",
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "setpoint",
+    "identity"
+   ],
+   "rationale": "physical core speed",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  },
+  "HPT/Flow.coolant": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "dimension",
+    "valid_non_match"
+   ],
+   "rationale": "coolant bleed in lbm/s is a mass flow; FLOW is volumetric",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  },
+  "Engine/DeviceUuid": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "identifier_semantics",
+    "valid_non_match"
+   ],
+   "rationale": "unit number is a fleet-local index, not a UUID",
+   "ops": null,
+   "target_unit": null
+  },
+  "Engine/Timestamp": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "temporal",
+    "valid_non_match"
+   ],
+   "rationale": "'time, in cycles' is a cycle index, not a timestamp",
+   "ops": null,
+   "target_unit": null
+  }
+ }
+}

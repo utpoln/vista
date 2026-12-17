@@ -1,0 +1,248 @@
+{
+ "pair_id": "C_dev_03",
+ "dataset": "C",
+ "family": "machine_tool",
+ "split": "dev",
+ "lexicon": "dev",
+ "source": {
+  "schema_id": "C_dev_03_source",
+  "role": "source",
+  "family": "machine_tool",
+  "description": "Synthetic machine tool telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "spi_flow",
+    "datatype": "float",
+    "description": "measured volume flow at the spindle",
+    "sample_values": [
+     70.86569,
+     3.96707,
+     70.05959
+    ]
+   },
+   {
+    "name": "XAxisPres",
+    "datatype": "float",
+    "description": "X axis pressure relative to atmosphere",
+    "unit": "psig",
+    "sample_values": [
+     43.79073,
+     95.50681,
+     78.50291
+    ]
+   },
+   {
+    "name": "coosys_pres [psig]",
+    "datatype": "float",
+    "description": "gauge pressure at the coolant system",
+    "sample_values": [
+     111.0245,
+     105.09871,
+     35.8684
+    ]
+   },
+   {
+    "name": "received_at",
+    "datatype": "timestamp",
+    "description": "time the record was inserted into the database",
+    "sample_values": [
+     "2026-03-01T08:00:32",
+     "2026-03-01T08:06:20",
+     "2026-03-01T08:03:55"
+    ]
+   },
+   {
+    "name": "Cutting tool feed rate",
+    "datatype": "float",
+    "description": "feed rate of the cutting tool",
+    "unit": "mm/s",
+    "sample_values": [
+     37.56427,
+     8.00727,
+     11.33956
+    ]
+   },
+   {
+    "name": "Cutting tool power avg",
+    "datatype": "float",
+    "description": "average power of the cutting tool over 1 min",
+    "unit": "hp",
+    "sample_values": [
+     6.25966,
+     33.63593,
+     44.18071
+    ]
+   },
+   {
+    "name": "CoolantSystemTmpAct",
+    "datatype": "float",
+    "description": "actual temperature of the coolant system",
+    "unit": "degF",
+    "sample_values": [
+     77.49887,
+     150.23493,
+     160.92825
+    ]
+   },
+   {
+    "name": "spi_hum",
+    "datatype": "float",
+    "description": "spindle relative humidity",
+    "unit": "%",
+    "sample_values": [
+     41.50631,
+     61.78838,
+     20.27268
+    ]
+   },
+   {
+    "name": "SpindleT [degC]",
+    "datatype": "float",
+    "description": "spindle temperature waveform: 20 samples per record",
+    "structure": "array[20]",
+    "sample_values": [
+     [
+      21.49871,
+      21.48889,
+      22.39083,
+      22.6463,
+      22.46345,
+      23.02312
+     ],
+     [
+      55.01208,
+      56.1397,
+      57.35589,
+      57.30176,
+      57.89523,
+      57.90293
+     ]
+    ]
+   },
+   {
+    "name": "CuttingToolPMax",
+    "datatype": "float",
+    "description": "maximum power of the cutting tool over 1 min in hp",
+    "sample_values": [
+     6.93679,
+     36.85429,
+     45.73084
+    ]
+   },
+   {
+    "name": "Coolant system pressure a",
+    "datatype": "float",
+    "description": "absolute pressure at the coolant system",
+    "unit": "psia",
+    "sample_values": [
+     125.72045,
+     119.79466,
+     50.56435
+    ]
+   },
+   {
+    "name": "CoolantSystemTempSp",
+    "datatype": "float",
+    "description": "coolant system temperature setpoint",
+    "unit": "degF",
+    "sample_values": [
+     77.0,
+     150.8,
+     161.6
+    ]
+   },
+   {
+    "name": "timestamp",
+    "datatype": "timestamp",
+    "description": "time the measurement was taken",
+    "sample_values": [
+     "2026-03-01T08:00:03",
+     "2026-03-01T08:01:00",
+     "2026-03-01T08:02:03"
+    ]
+   },
+   {
+    "name": "XAxisTemp",
+    "datatype": "float",
+    "description": "temperature of the X axis in K",
+    "sample_values": [
+     297.30561,
+     343.23282,
+     302.37423
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_dev_03_target",
+  "role": "target",
+  "family": "machine_tool",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "Spindle/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: spindle."
+   },
+   {
+    "name": "CoolantSystem/Temperature.actual",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: coolant system. subType: ACTUAL.",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "MachineTool/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: machine tool."
+   },
+   {
+    "name": "CoolantSystem/PressureAbsolute",
+    "category": "SAMPLE",
+    "type": "PRESSURE_ABSOLUTE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE_ABSOLUTE: force per unit area measured relative to a vacuum. Component: coolant system."
+   },
+   {
+    "name": "XAxis/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: X axis."
+   },
+   {
+    "name": "XAxis/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: X axis."
+   },
+   {
+    "name": "Spindle/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: spindle."
+   },
+   {
+    "name": "CuttingTool/Wattage",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: cutting tool."
+   }
+  ]
+ }
+}

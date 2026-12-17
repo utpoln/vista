@@ -1,0 +1,15 @@
+# MindRouter models evaluated (identifiers exactly as listed by GET /v1/models on 2026-12-15).
+# Parameter counts are those implied by the public model names; not independently verified.
+base_url: https://mindrouter.uidaho.edu/v1
+common_params: {temperature: 0, max_tokens: 6000}
+models:
+  - {id: openai/gpt-oss-120b,      family: OpenAI gpt-oss,  label: gpt-oss-120b,   params: {reasoning_effort: low}}
+  - {id: qwen/qwen3.5-122b,        family: Alibaba Qwen,    label: qwen3.5-122b,   params: {reasoning_effort: low}}
+  - {id: Nemotron-3-Super-120b,    family: NVIDIA Nemotron, label: nemotron3-120b, params: {}}
+  - {id: command-a:111b,           family: Cohere Command,  label: command-a-111b, params: {}}
+  - {id: llama3.3:70b,             family: Meta Llama,      label: llama3.3-70b,   params: {}}
+  - {id: google/gemma-4-31b,       family: Google Gemma,    label: gemma4-31b,     params: {}}
+  - {id: mistral-small:22b,        family: Mistral,         label: mistral-small-22b, params: {}}
+  - {id: llama3.1:8b,              family: Meta Llama,      label: llama3.1-8b,    params: {}}
+pilot_models: [openai/gpt-oss-120b, llama3.3:70b, mistral-small:22b]
+embedding_model: Qwen/Qwen3-Embedding-8B

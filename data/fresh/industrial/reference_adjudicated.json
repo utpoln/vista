@@ -1,0 +1,2574 @@
+{
+ "I_02": {
+  "Pump/Pressure": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R10;R6): README documents `X_Pres.SV` (bar); the file column is 'A_Pres.PV'; reference undocumented",
+   "ops": null,
+   "target_unit": "PASCAL",
+   "tier": 3
+  },
+  "Pump/PressureAbsolute": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R10;R6): as Pump/Pressure",
+   "ops": null,
+   "target_unit": "PASCAL",
+   "tier": 3
+  },
+  "Environment/PressureAbsolute": {
+   "sources": [
+    "Barometer"
+   ],
+   "src_unit": "mbar",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[CIRA] `Barometer` || [CIRA] Atmospheric pressure || [CIRA] mbar",
+   "target_unit": "PASCAL",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 100.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "cira_pump/README.md",
+   "assumptions": "atmospheric (barometric) pressure is absolute by definition",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "1 mbar = 10^-3 bar = 10^2 Pa"
+  },
+  "Environment/Temperature": {
+   "sources": [
+    "Temperature"
+   ],
+   "src_unit": "°C",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[CIRA] Ambient temperature",
+   "target_unit": "CELSIUS",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "cira_pump/README.md",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "Motor/Temperature": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R10;R2): documented `X_Temp.SV` (motor casing) differs from file column 'A_Temp.PV'; 'A_ACR_Mot.TV' (accelerometer contact temperature) is a second candidate",
+   "ops": null,
+   "target_unit": "CELSIUS",
+   "tier": 3
+  },
+  "Pump/Temperature": {
+   "sources": [
+    "A_ACR_Pmp.TV"
+   ],
+   "src_unit": "°C",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[CIRA] Contact temperature of the pump accelerometer || [CIRA] the prefix `X` represents the centrifugal pump unit label",
+   "target_unit": "CELSIUS",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "cira_pump/README.md",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "Motor/Velocity": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R3): documented as 'Displacement' with unit m/s (quantity and unit contradict)",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND",
+   "tier": 3
+  },
+  "Motor/Displacement": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R3): documented as 'Displacement' with unit m/s",
+   "ops": null,
+   "target_unit": "MILLIMETER",
+   "tier": 3
+  },
+  "Motor/Acceleration.max": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R5): 'Peak value' over an undocumented window is not a documented MAXIMUM",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND^2",
+   "tier": 3
+  },
+  "Pump/Velocity": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R3): documented as 'Displacement' with unit m/s",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND",
+   "tier": 3
+  },
+  "Pump/Acceleration.max": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R5): 'Peak value' window undocumented",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND^2",
+   "tier": 3
+  },
+  "Pump/Acceleration.rms": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[CIRA] Peak value measured by the pump accelerometer",
+   "target_unit": "MILLIMETER/SECOND^2",
+   "ops": null,
+   "tier": 2,
+   "evidence_citation": "cira_pump/README.md",
+   "assumptions": null,
+   "derivation": "accelerometer columns are documented as displacement, peak value and contact temperature; none is RMS; undocumented columns are restricted to pressure and temperature by name",
+   "unit_definition": ""
+  },
+  "Pump/Flow": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "",
+   "target_unit": "LITER/SECOND",
+   "ops": null,
+   "tier": 2,
+   "evidence_citation": "",
+   "assumptions": null,
+   "derivation": "no documented flow column; undocumented columns are restricted to pressure and temperature by name",
+   "unit_definition": ""
+  },
+  "Motor/AmperageAC": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "",
+   "target_unit": "AMPERE",
+   "ops": null,
+   "tier": 2,
+   "evidence_citation": "",
+   "assumptions": null,
+   "derivation": "no documented current column",
+   "unit_definition": ""
+  }
+ },
+ "I_03": {
+  "Turbine/Wattage": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R5;R3): AVERAGE not documented for the plain 10-minute column; signal mapping gives unit kWh, file header kW",
+   "ops": null,
+   "target_unit": "WATT",
+   "tier": 3
+  },
+  "Turbine/Wattage.target": {
+   "sources": [
+    "Turbine Power setpoint (kW)"
+   ],
+   "src_unit": "kW",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[KMAP] 1702,Turbine Power setpoint,Actual P setpoint,kW",
+   "target_unit": "WATT",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1000.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "kelmarsh/Kelmarsh_WT_dataSignalMapping.csv",
+   "assumptions": "setpoint = TARGET (R4)",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "k = 10^3"
+  },
+  "Turbine/Wattage.max": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "",
+   "target_unit": "WATT",
+   "ops": null,
+   "tier": 2,
+   "evidence_citation": "",
+   "assumptions": null,
+   "derivation": "no documented column carries a maximum of active power",
+   "unit_definition": ""
+  },
+  "Turbine/ElectricalEnergy": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R1): 'Entire active energy generation' does not state that the value is the energy of the reporting interval",
+   "ops": null,
+   "target_unit": "WATT_SECOND",
+   "tier": 3
+  },
+  "Turbine/PowerFactor": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R3): cos(phi) sign convention undocumented (values negative while active power is positive)",
+   "ops": null,
+   "target_unit": "PERCENT",
+   "tier": 3
+  },
+  "Turbine/VoltAmpereReactive": {
+   "sources": [
+    "Reactive power (kvar)"
+   ],
+   "src_unit": "kvar",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[KMAP] 7,Reactive power,Actual value of reactive power,kvar",
+   "target_unit": "VOLT_AMPERE_REACTIVE",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1000.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "kelmarsh/Kelmarsh_WT_dataSignalMapping.csv",
+   "assumptions": "sign as reported",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "k = 10^3 (var has the dimension of VA)"
+  },
+  "Grid/Frequency": {
+   "sources": [
+    "Grid frequency (Hz)"
+   ],
+   "src_unit": "Hz",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[KMAP] 85,Grid frequency,Frequency,Hz",
+   "target_unit": "HERTZ",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "kelmarsh/Kelmarsh_WT_dataSignalMapping.csv",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "Grid/VoltageAC": {
+   "sources": [
+    "Grid voltage (V)"
+   ],
+   "src_unit": "V",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[KMAP] 298,Grid voltage,Line voltage,V",
+   "target_unit": "VOLT",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "kelmarsh/Kelmarsh_WT_dataSignalMapping.csv",
+   "assumptions": "line (grid) voltage is AC (R7)",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "PhaseA/VoltageAC": {
+   "sources": [
+    "Voltage L1 / U (V)"
+   ],
+   "src_unit": "V",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[KMAP] 46,Voltage L1 / U,Phase A voltage,V",
+   "target_unit": "VOLT",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "kelmarsh/Kelmarsh_WT_dataSignalMapping.csv",
+   "assumptions": "phase quantity is AC (R7)",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "PhaseA/AmperageAC": {
+   "sources": [
+    "Current L1 / U (A)"
+   ],
+   "src_unit": "A",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[KMAP] 49,Current L1 / U,Phase A current,A",
+   "target_unit": "AMPERE",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "kelmarsh/Kelmarsh_WT_dataSignalMapping.csv",
+   "assumptions": "phase quantity is AC (R7)",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "Rotor/RotaryVelocity": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R5): target AVERAGE; averaging not documented",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE",
+   "tier": 3
+  },
+  "Generator/RotaryVelocity": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R5): target AVERAGE; averaging not documented",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE",
+   "tier": 3
+  },
+  "Rotor/RotaryVelocity.max": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "",
+   "target_unit": "REVOLUTION/MINUTE",
+   "ops": null,
+   "tier": 2,
+   "evidence_citation": "",
+   "assumptions": null,
+   "derivation": "no documented column carries a maximum of rotor speed",
+   "unit_definition": ""
+  },
+  "Gearbox/Pressure": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R6): pressure reference (gauge/absolute) not documented",
+   "ops": null,
+   "target_unit": "PASCAL",
+   "tier": 3
+  },
+  "Gearbox/PressureAbsolute": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R6): pressure reference (gauge/absolute) not documented",
+   "ops": null,
+   "target_unit": "PASCAL",
+   "tier": 3
+  },
+  "Gearbox/Temperature": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R1): sump location not documented ('Gear oil temperature'); inlet temperature is a second gear-oil column",
+   "ops": null,
+   "target_unit": "CELSIUS",
+   "tier": 3
+  },
+  "MainBearing/Temperature.front": {
+   "sources": [
+    "Front bearing temperature (°C)"
+   ],
+   "src_unit": "degC",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[KMAP] 9,Front bearing temperature,Axle bearing temperature 1,degC",
+   "target_unit": "CELSIUS",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "kelmarsh/Kelmarsh_WT_dataSignalMapping.csv",
+   "assumptions": "axle bearing 1 = front main bearing",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "MainBearing/Temperature.rear": {
+   "sources": [
+    "Rear bearing temperature (°C)"
+   ],
+   "src_unit": "degC",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[KMAP] 10,Rear bearing temperature,Axle bearing temperature 2,degC",
+   "target_unit": "CELSIUS",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "kelmarsh/Kelmarsh_WT_dataSignalMapping.csv",
+   "assumptions": "axle bearing 2 = rear main bearing",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "Nacelle/Temperature": {
+   "sources": [
+    "Nacelle temperature (°C)"
+   ],
+   "src_unit": "degC",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[KMAP] 25,Nacelle temperature,Inside temperature nacelle,degC",
+   "target_unit": "CELSIUS",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "kelmarsh/Kelmarsh_WT_dataSignalMapping.csv",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "Environment/Temperature": {
+   "sources": [
+    "Nacelle ambient temperature (°C)"
+   ],
+   "src_unit": "degC",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[KMAP] 24,Nacelle ambient temperature,Outdoor temp. nacelle,degC",
+   "target_unit": "CELSIUS",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "kelmarsh/Kelmarsh_WT_dataSignalMapping.csv",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "Blade/Angle": {
+   "sources": [
+    "Blade angle (pitch position) A (°)"
+   ],
+   "src_unit": "deg",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[KMAP] 80,Blade angle (pitch position) A,Pitch angle for blade 1,deg",
+   "target_unit": "DEGREE",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "kelmarsh/Kelmarsh_WT_dataSignalMapping.csv",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "Nacelle/Angle": {
+   "sources": [
+    "Nacelle position (°)"
+   ],
+   "src_unit": "deg",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[KMAP] 3,Nacelle position,Nacelle orientation,deg",
+   "target_unit": "DEGREE",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "kelmarsh/Kelmarsh_WT_dataSignalMapping.csv",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "Rotor/Torque": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "",
+   "target_unit": "NEWTON_METER",
+   "ops": null,
+   "tier": 2,
+   "evidence_citation": "",
+   "assumptions": null,
+   "derivation": "no documented torque column",
+   "unit_definition": ""
+  },
+  "Gearbox/Acceleration": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "",
+   "target_unit": "MILLIMETER/SECOND^2",
+   "ops": null,
+   "tier": 2,
+   "evidence_citation": "",
+   "assumptions": null,
+   "derivation": "no documented vibration column",
+   "unit_definition": ""
+  }
+ },
+ "I_04": {
+  "Meter/ElectricalEnergy": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R1): header only; interval vs accumulated energy not documented; three energy columns",
+   "ops": null,
+   "target_unit": "WATT_SECOND",
+   "tier": 3
+  },
+  "Meter/ElectricalEnergy.total": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R1): header only; no column documented as accumulated",
+   "ops": null,
+   "target_unit": "WATT_SECOND",
+   "tier": 3
+  },
+  "Meter/Wattage": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R5): AVERAGE power derivable only from interval energy, which is undocumented",
+   "ops": null,
+   "target_unit": "WATT",
+   "tier": 3
+  },
+  "Meter/PowerFactor": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "",
+   "target_unit": "PERCENT",
+   "ops": null,
+   "tier": 2,
+   "evidence_citation": "",
+   "assumptions": null,
+   "derivation": "no power-factor column in the header",
+   "unit_definition": ""
+  },
+  "Meter/AccumulatedTime": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "",
+   "target_unit": "SECOND",
+   "ops": null,
+   "tier": 2,
+   "evidence_citation": "",
+   "assumptions": null,
+   "derivation": "availability columns are ratios, not accumulated time",
+   "unit_definition": ""
+  },
+  "Meter/VoltageAC": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "",
+   "target_unit": "VOLT",
+   "ops": null,
+   "tier": 2,
+   "evidence_citation": "",
+   "assumptions": null,
+   "derivation": "no voltage column in the header",
+   "unit_definition": ""
+  },
+  "Meter/AmperageAC": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "",
+   "target_unit": "AMPERE",
+   "ops": null,
+   "tier": 2,
+   "evidence_citation": "",
+   "assumptions": null,
+   "derivation": "no current column in the header",
+   "unit_definition": ""
+  },
+  "Meter/Frequency": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "",
+   "target_unit": "HERTZ",
+   "ops": null,
+   "tier": 2,
+   "evidence_citation": "",
+   "assumptions": null,
+   "derivation": "no frequency column in the header",
+   "unit_definition": ""
+  },
+  "Meter/VoltAmpereReactive": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "",
+   "target_unit": "VOLT_AMPERE_REACTIVE",
+   "ops": null,
+   "tier": 2,
+   "evidence_citation": "",
+   "assumptions": null,
+   "derivation": "no reactive-power column in the header",
+   "unit_definition": ""
+  }
+ },
+ "I_05": {
+  "Room/Temperature": {
+   "sources": [
+    "RM_TEMP"
+   ],
+   "src_unit": "°F",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[LBNL] RM_TEMP Room temperature °F",
+   "target_unit": "CELSIUS",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 0.5555555555555556,
+     "offset": -17.77777777777778
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "lbnl/FCU_inventory.txt",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "t/°C = (t/°F - 32) * 5/9 (NIST SP 811 B.9)"
+  },
+  "Room/Temperature.target": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R2): two documented setpoints (RMCLGSPT cooling, RMHTGSPT heating)",
+   "ops": null,
+   "target_unit": "CELSIUS",
+   "tier": 3
+  },
+  "SupplyAir/Temperature": {
+   "sources": [
+    "FCU_DAT"
+   ],
+   "src_unit": "°F",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[LBNL] FCU_DAT FCU discharge air temperature °F",
+   "target_unit": "CELSIUS",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 0.5555555555555556,
+     "offset": -17.77777777777778
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "lbnl/FCU_inventory.txt",
+   "assumptions": "discharge air = supply air",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "t/°C = (t/°F - 32) * 5/9 (NIST SP 811 B.9)"
+  },
+  "ReturnAir/Temperature": {
+   "sources": [
+    "FCU_RAT"
+   ],
+   "src_unit": "°F",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[LBNL] FCU_RAT FCU return air temperature °F",
+   "target_unit": "CELSIUS",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 0.5555555555555556,
+     "offset": -17.77777777777778
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "lbnl/FCU_inventory.txt",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "t/°C = (t/°F - 32) * 5/9 (NIST SP 811 B.9)"
+  },
+  "OutdoorAir/Temperature": {
+   "sources": [
+    "FCU_OAT"
+   ],
+   "src_unit": "°F",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[LBNL] FCU_OAT FCU outdoor air temperature °F",
+   "target_unit": "CELSIUS",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 0.5555555555555556,
+     "offset": -17.77777777777778
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "lbnl/FCU_inventory.txt",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "t/°C = (t/°F - 32) * 5/9 (NIST SP 811 B.9)"
+  },
+  "CoolingCoil/Temperature.inlet": {
+   "sources": [
+    "FCU_CLG_EWT"
+   ],
+   "src_unit": "°F",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[LBNL] FCU_CLG_EWT FCU cooling coil entering water temperature °F",
+   "target_unit": "CELSIUS",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 0.5555555555555556,
+     "offset": -17.77777777777778
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "lbnl/FCU_inventory.txt",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "t/°C = (t/°F - 32) * 5/9 (NIST SP 811 B.9)"
+  },
+  "CoolingCoil/Flow": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R3): 'GPM': US or imperial gallon not documented",
+   "ops": null,
+   "target_unit": "LITER/SECOND",
+   "tier": 3
+  },
+  "CoolingValve/Openness": {
+   "sources": [
+    "FCU_CVLV"
+   ],
+   "src_unit": "Open(0-1)",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[LBNL] FCU_CVLV FCU cooling coil valve position Open(0-1)",
+   "target_unit": "PERCENT",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 100.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "lbnl/FCU_inventory.txt",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "1 = 100 %"
+  },
+  "CoolingValve/Openness.commanded": {
+   "sources": [
+    "FCU_CVLV_DM"
+   ],
+   "src_unit": "Open(0-1)",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[LBNL] FCU cooling coil valve control signal || [LBNL] FCU_CVLV_DM || [LBNL] (command)",
+   "target_unit": "PERCENT",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 100.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "lbnl/FCU_inventory.txt",
+   "assumptions": "control signal (command) = COMMANDED (R4)",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "1 = 100 %"
+  },
+  "Damper/Openness": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "ops": null,
+   "target_unit": "PERCENT",
+   "tier": 3,
+   "rationale": "rev2 (approved by the researcher 2026-12-15 after the spot-check re-review): Tier 3 - S1/S2 (researcher condition 1 not met)"
+  },
+  "SupplyFan/RotaryVelocity": {
+   "sources": [
+    "FCU_SPD"
+   ],
+   "src_unit": "rev/s",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[LBNL] FCU_SPD FCU fan speed rev/s",
+   "target_unit": "REVOLUTION/MINUTE",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 60.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "lbnl/FCU_inventory.txt",
+   "assumptions": "the FCU's single fan is the supply fan",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "1 min = 60 s"
+  },
+  "SupplyFan/Wattage": {
+   "sources": [
+    "FCU_WAT"
+   ],
+   "src_unit": "Watt",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[LBNL] FCU_WAT FCU fan power consumption Watt",
+   "target_unit": "WATT",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "lbnl/FCU_inventory.txt",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "SupplyAir/Flow": {
+   "sources": [
+    "FCU_DA_CFM"
+   ],
+   "src_unit": "CFM",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[LBNL] FCU_DA_CFM FCU discharge air flow rate CFM",
+   "target_unit": "LITER/SECOND",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 0.4719474432000001,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "lbnl/FCU_inventory.txt",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "1 ft = 0.3048 m exactly; 1 L = 10^-3 m^3; 1 min = 60 s"
+  },
+  "SupplyAir/HumidityRelative": {
+   "sources": [
+    "FCU_DA_HUMD"
+   ],
+   "src_unit": "%RH",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[LBNL] FCU_DA_HUMD FCU discharge air humidity %RH",
+   "target_unit": "PERCENT",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "lbnl/FCU_inventory.txt",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "OutdoorAir/HumidityRelative": {
+   "sources": [
+    "FCU_OA_HUMD"
+   ],
+   "src_unit": "%RH",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[LBNL] FCU_OA_HUMD FCU outdoor air humidity %RH",
+   "target_unit": "PERCENT",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "lbnl/FCU_inventory.txt",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "SupplyAir/Pressure": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "",
+   "target_unit": "PASCAL",
+   "ops": null,
+   "tier": 2,
+   "evidence_citation": "",
+   "assumptions": null,
+   "derivation": "no documented pressure column",
+   "unit_definition": ""
+  },
+  "SupplyFan/AmperageAC": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "",
+   "target_unit": "AMPERE",
+   "ops": null,
+   "tier": 2,
+   "evidence_citation": "",
+   "assumptions": null,
+   "derivation": "no documented current column",
+   "unit_definition": ""
+  }
+ },
+ "I_06": {
+  "Meter/Wattage": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R5): target AVERAGE; header does not document averaging",
+   "ops": null,
+   "target_unit": "WATT",
+   "tier": 3
+  },
+  "Meter/Wattage.target": {
+   "sources": [
+    "GMS Power setpoint (kW)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[HDR] GMS Power setpoint (kW)",
+   "target_unit": "WATT",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1000.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "provider CSV header",
+   "assumptions": "setpoint = TARGET (R4)",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "k = 10^3"
+  },
+  "Meter/Wattage.max": {
+   "sources": [
+    "GMS Power, Max (kW)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[HDR] GMS Power, Max (kW)",
+   "target_unit": "WATT",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1000.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "provider CSV header",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "k = 10^3"
+  },
+  "Meter/Wattage.sd": {
+   "sources": [
+    "GMS Power, StdDev (kW)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[HDR] GMS Power, StdDev (kW)",
+   "target_unit": "WATT",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1000.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "provider CSV header",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "k = 10^3"
+  },
+  "Meter/ElectricalEnergy": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R1): header only; not documented as interval energy",
+   "ops": null,
+   "target_unit": "WATT_SECOND",
+   "tier": 3
+  },
+  "Meter/ElectricalEnergy.total": {
+   "sources": [
+    "GMS Energy Export counter (kWh)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[HDR] GMS Energy Export counter (kWh)",
+   "target_unit": "WATT_SECOND",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 3600000.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "provider CSV header",
+   "assumptions": "'counter' = energy accumulated since the meter's reference date",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "1 h = 3600 s; 1 kWh = 10^3 W * 3600 s"
+  },
+  "Meter/PowerFactor": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R3): tan(phi) is a different quantity; cos(phi) recoverable only up to sign",
+   "ops": null,
+   "target_unit": "PERCENT",
+   "tier": 3
+  },
+  "Meter/VoltAmpereReactive": {
+   "sources": [
+    "GMS Reactive power (kvar)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[HDR] GMS Reactive power (kvar)",
+   "target_unit": "VOLT_AMPERE_REACTIVE",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1000.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "provider CSV header",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "k = 10^3 (var has the dimension of VA)"
+  },
+  "Meter/VoltAmpere": {
+   "sources": [
+    "GMS Apparent Power (kVA)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[HDR] GMS Apparent Power (kVA)",
+   "target_unit": "VOLT_AMPERE",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1000.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "provider CSV header",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "k = 10^3"
+  },
+  "PhaseA/VoltageAC": {
+   "sources": [
+    "GMS Voltage L1 (V)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[HDR] GMS Voltage L1 (V)",
+   "target_unit": "VOLT",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "provider CSV header",
+   "assumptions": "phase L1 = phase A; phase quantity is AC",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "PhaseB/VoltageAC": {
+   "sources": [
+    "GMS Voltage L2 (V)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[HDR] GMS Voltage L2 (V)",
+   "target_unit": "VOLT",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "provider CSV header",
+   "assumptions": "phase L2 = phase B; phase quantity is AC",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "Meter/VoltageAC": {
+   "sources": [
+    "GMS Voltage (V)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[HDR] GMS Voltage (V)",
+   "target_unit": "VOLT",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "provider CSV header",
+   "assumptions": "grid production-meter voltage is AC (R7)",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "Meter/VoltageAC.max": {
+   "sources": [
+    "GMS Voltage, Max (V)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[HDR] GMS Voltage, Max (V)",
+   "target_unit": "VOLT",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "provider CSV header",
+   "assumptions": "grid voltage is AC",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "PhaseA/AmperageAC": {
+   "sources": [
+    "GMS Current L1 (A)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[HDR] GMS Current L1 (A)",
+   "target_unit": "AMPERE",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "provider CSV header",
+   "assumptions": "phase quantity is AC",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "PhaseC/AmperageAC": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "",
+   "target_unit": "AMPERE",
+   "ops": null,
+   "tier": 2,
+   "evidence_citation": "",
+   "assumptions": null,
+   "derivation": "no L3 current column in the header",
+   "unit_definition": ""
+  },
+  "Meter/AmperageAC.max": {
+   "sources": [
+    "GMS Current, Max (A)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[HDR] GMS Current, Max (A)",
+   "target_unit": "AMPERE",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "provider CSV header",
+   "assumptions": "grid current is AC",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "Meter/Frequency": {
+   "sources": [
+    "GMS Grid frequency (Hz)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[HDR] GMS Grid frequency (Hz)",
+   "target_unit": "HERTZ",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "provider CSV header",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "Meter/Frequency.max": {
+   "sources": [
+    "GMS Grid frequency, max (Hz)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[HDR] GMS Grid frequency, max (Hz)",
+   "target_unit": "HERTZ",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "provider CSV header",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "Meter/AccumulatedTime": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "",
+   "target_unit": "SECOND",
+   "ops": null,
+   "tier": 2,
+   "evidence_citation": "",
+   "assumptions": null,
+   "derivation": "no time-accumulation column in the header",
+   "unit_definition": ""
+  },
+  "Meter/AmperageDC": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "",
+   "target_unit": "AMPERE",
+   "ops": null,
+   "tier": 2,
+   "evidence_citation": "",
+   "assumptions": null,
+   "derivation": "all current columns are grid (AC) quantities; no DC current",
+   "unit_definition": ""
+  }
+ },
+ "I_07": {
+  "Downhole/Pressure": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R6): pressure reference (gauge/absolute) not documented ([Pa])",
+   "ops": null,
+   "target_unit": "PASCAL",
+   "tier": 3
+  },
+  "Downhole/Temperature": {
+   "sources": [
+    "T-PDG"
+   ],
+   "src_unit": "oC",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[W3] T-PDG = Downhole temperature at the PDG (permanent downhole gauge) [oC]",
+   "target_unit": "CELSIUS",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "3w/3w_dataset.ini",
+   "assumptions": "'oC' = degree Celsius",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "XmasTree/Pressure": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R6): pressure reference (gauge/absolute) not documented",
+   "ops": null,
+   "target_unit": "PASCAL",
+   "tier": 3
+  },
+  "XmasTree/PressureAbsolute": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R6): pressure reference (gauge/absolute) not documented",
+   "ops": null,
+   "target_unit": "PASCAL",
+   "tier": 3
+  },
+  "XmasTree/Temperature": {
+   "sources": [
+    "T-TPT"
+   ],
+   "src_unit": "oC",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[W3] T-TPT = Subsea Xmas-tree temperature at the TPT (temperature and pressure transducer) [oC]",
+   "target_unit": "CELSIUS",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "3w/3w_dataset.ini",
+   "assumptions": "'oC' = degree Celsius",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "Annulus/Pressure": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R6): pressure reference (gauge/absolute) not documented",
+   "ops": null,
+   "target_unit": "PASCAL",
+   "tier": 3
+  },
+  "ProductionChoke/Pressure.upstream": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R6): pressure reference (gauge/absolute) not documented",
+   "ops": null,
+   "target_unit": "PASCAL",
+   "tier": 3
+  },
+  "ProductionChoke/Temperature.downstream": {
+   "sources": [
+    "T-JUS-CKP"
+   ],
+   "src_unit": "oC",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[W3] T-JUS-CKP = Downstream temperature of the PCK (production choke) [oC]",
+   "target_unit": "CELSIUS",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "3w/3w_dataset.ini",
+   "assumptions": "'oC' = degree Celsius",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "ProductionChoke/Temperature.upstream": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "",
+   "target_unit": "CELSIUS",
+   "ops": null,
+   "tier": 2,
+   "evidence_citation": "",
+   "assumptions": null,
+   "derivation": "no upstream choke temperature column in the source schema",
+   "unit_definition": ""
+  },
+  "ProductionChoke/Openness": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "",
+   "target_unit": "PERCENT",
+   "ops": null,
+   "tier": 2,
+   "evidence_citation": "",
+   "assumptions": null,
+   "derivation": "no choke-opening column; ESTADO-* are valve states (0, 0.5, 1)",
+   "unit_definition": ""
+  },
+  "GasLiftChoke/Pressure.downstream": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R6): pressure reference (gauge/absolute) not documented",
+   "ops": null,
+   "target_unit": "PASCAL",
+   "tier": 3
+  },
+  "GasLiftChoke/Openness": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "",
+   "target_unit": "PERCENT",
+   "ops": null,
+   "tier": 2,
+   "evidence_citation": "",
+   "assumptions": null,
+   "derivation": "no choke-opening column",
+   "unit_definition": ""
+  },
+  "GasLift/Flow": {
+   "sources": [
+    "QGL"
+   ],
+   "src_unit": "m3/s",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[W3] QGL = Gas lift flow rate [m3/s]",
+   "target_unit": "LITER/SECOND",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1000.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "3w/3w_dataset.ini",
+   "assumptions": "volume at the same (undocumented) conditions on both sides",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "1 L = 10^-3 m^3"
+  },
+  "ServicePump/Flow": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "",
+   "target_unit": "LITER/SECOND",
+   "ops": null,
+   "tier": 2,
+   "evidence_citation": "",
+   "assumptions": null,
+   "derivation": "no service-pump flow column",
+   "unit_definition": ""
+  }
+ },
+ "I_08": {
+  "InletAir/Flow": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R2;R3): Table 2 lists 'FT305/302' (two meters) in Sm3/h (standard volume)",
+   "ops": null,
+   "target_unit": "LITER/SECOND",
+   "tier": 3
+  },
+  "InletAir/Temperature": {
+   "sources": [
+    "FT305/AI2/OUT.CV"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[PR] FT305 Input air temperature °C",
+   "target_unit": "CELSIUS",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "pronto/report.txt",
+   "assumptions": "the AI2 channel of FT305 is the temperature channel (file label 'Air T'; tag-prefix match)",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "InletAir/Pressure": {
+   "sources": [
+    "PT312/OUT.CV"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[PR] PT312 Air delivery pressure barg",
+   "target_unit": "PASCAL",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 100000.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "pronto/report.txt",
+   "assumptions": "tag-prefix match PT312",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "1 bar = 10^5 Pa (SI Brochure Table 8)"
+  },
+  "InletAir/PressureAbsolute": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R6): documented gauge (barg); absolute target needs an unmeasured ambient pressure or a convention",
+   "ops": null,
+   "target_unit": "PASCAL",
+   "tier": 3
+  },
+  "InletAirController/Flow.target": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R3): set point documented in Sm3/h (standard volume)",
+   "ops": null,
+   "target_unit": "LITER/SECOND",
+   "tier": 3
+  },
+  "InletWater/Flow": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R2;R3): 'FT102/104' (two meters) documented in kg/s (mass flow)",
+   "ops": null,
+   "target_unit": "LITER/SECOND",
+   "tier": 3
+  },
+  "InletWater/Temperature": {
+   "sources": [
+    "FT102/AI3/OUT.CV"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[PR] FT102 Input water temperature °C",
+   "target_unit": "CELSIUS",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "pronto/report.txt",
+   "assumptions": "AI3 channel of FT102 is temperature (file label 'Water T')",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "InletWater/Density": {
+   "sources": [
+    "FT102/AI2/OUT.CV"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[PR] FT102 Input water density kg/m3",
+   "target_unit": "MILLIGRAM/CUBIC_MILLIMETER",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 0.001,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "pronto/report.txt",
+   "assumptions": "AI2 channel of FT102 is density (file label 'Water Density')",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "10^6 mg / 10^9 mm^3"
+  },
+  "MixingZone/Pressure": {
+   "sources": [
+    "PT417/OUT.CV"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[PR] PT417 Pressure in the mixing zone barg",
+   "target_unit": "PASCAL",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 100000.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "pronto/report.txt",
+   "assumptions": "tag-prefix match",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "1 bar = 10^5 Pa (SI Brochure Table 8)"
+  },
+  "Riser/Pressure.top": {
+   "sources": [
+    "PT408/OUT.CV"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[PR] PT408 Pressure at the riser top barg",
+   "target_unit": "PASCAL",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 100000.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "pronto/report.txt",
+   "assumptions": "tag-prefix match",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "1 bar = 10^5 Pa (SI Brochure Table 8)"
+  },
+  "ThreePhaseSeparator/Pressure": {
+   "sources": [
+    "PT501/OUT.CV"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[PR] PT501 Pressure in the 3-phase separator barg",
+   "target_unit": "PASCAL",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 100000.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "pronto/report.txt",
+   "assumptions": "tag-prefix match",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "1 bar = 10^5 Pa (SI Brochure Table 8)"
+  },
+  "SeparatorAirValve/Openness": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R4): PID output (directive) vs openness without subtype; role ambiguous",
+   "ops": null,
+   "target_unit": "PERCENT",
+   "tier": 3
+  },
+  "WaterTank/FillHeight": {
+   "sources": [
+    "LI101/OUT.CV"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[PR] LI101 Water tank Level m",
+   "target_unit": "MILLIMETER",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1000.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "pronto/report.txt",
+   "assumptions": "tag-prefix match",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "m = 10^3 mm"
+  },
+  "Coalescer/FillLevel": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R8): level in % is not documented as % of the planned maximum amount",
+   "ops": null,
+   "target_unit": "PERCENT",
+   "tier": 3
+  }
+ },
+ "I_10": {
+  "Environment/Temperature": {
+   "sources": [
+    "outdoor_temperature"
+   ],
+   "src_unit": "°C",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[PD] outdoor_temperature;Outdoor temperature;°C",
+   "target_unit": "CELSIUS",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "predist/feature_descriptions.csv",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "HeatingCircuit1/Temperature.supply": {
+   "sources": [
+    "s_hc1_supply_temperature"
+   ],
+   "src_unit": "°C",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[PD] s_hc1_supply_temperature;Heat circuit 1 flow temperature (secondary);°C || [PDR] Primary or secondary side, indicated by 'p' or 's'",
+   "target_unit": "CELSIUS",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "predist/README.md; predist/feature_descriptions.csv",
+   "assumptions": "flow temperature = supply temperature",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "HeatingCircuit1/Temperature.supply.target": {
+   "sources": [
+    "s_hc1_supply_temperature_setpoint"
+   ],
+   "src_unit": "°C",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[PD] s_hc1_supply_temperature_setpoint;Heat circuit 1 reference flow temperature (secondary);°C",
+   "target_unit": "CELSIUS",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "predist/feature_descriptions.csv",
+   "assumptions": "reference value = TARGET (R4)",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "HeatingCircuit1/Temperature.return": {
+   "sources": [
+    "p_hc1_return_temperature"
+   ],
+   "src_unit": "°C",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[PD] p_hc1_return_temperature;Heat circuit 1 return temperature (primary side);°C",
+   "target_unit": "CELSIUS",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "predist/feature_descriptions.csv",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "HotWaterStorage/Temperature.upper": {
+   "sources": [
+    "s_dhw_upper_storage_temperature"
+   ],
+   "src_unit": "°C",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[PD] s_dhw_upper_storage_temperature;DHW upper temperature;°C",
+   "target_unit": "CELSIUS",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "predist/feature_descriptions.csv",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "HotWaterStorage/Temperature.lower": {
+   "sources": [
+    "s_dhw_lower_storage_temperature"
+   ],
+   "src_unit": "°C",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[PD] s_dhw_lower_storage_temperature;DHW lower temperature;°C",
+   "target_unit": "CELSIUS",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "predist/feature_descriptions.csv",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "DistrictNetwork/Temperature.supply": {
+   "sources": [
+    "p_net_supply_temperature"
+   ],
+   "src_unit": "°C",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[PD] p_net_supply_temperature;Primary flow temperature;°C",
+   "target_unit": "CELSIUS",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "predist/feature_descriptions.csv",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "DistrictNetwork/Temperature.return": {
+   "sources": [
+    "p_net_return_temperature"
+   ],
+   "src_unit": "°C",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[PD] p_net_return_temperature;Primary return temperature;°C",
+   "target_unit": "CELSIUS",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "predist/feature_descriptions.csv",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "HeatMeter/Flow": {
+   "sources": [
+    "p_net_meter_flow"
+   ],
+   "src_unit": "l/h",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[PD] p_net_meter_flow;Flow;l/h || [PDR] Primary or secondary side, indicated by 'p' or 's'",
+   "target_unit": "LITER/SECOND",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 0.0002777777777777778,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "predist/README.md; predist/feature_descriptions.csv",
+   "assumptions": "'p_net_meter' = the primary-side heat meter",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "1 h = 3600 s"
+  },
+  "HeatMeter/Wattage": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R8): thermal power vs MTConnect WATTAGE (electrical circuit or piece of equipment)",
+   "ops": null,
+   "target_unit": "WATT",
+   "tier": 3
+  },
+  "HeatMeter/VolumeFluid": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "ops": null,
+   "target_unit": "MILLILITER",
+   "tier": 3,
+   "rationale": "rev2 (approved by the researcher 2026-12-15 after the spot-check re-review): Tier 3 - R5 (aggregation)"
+  },
+  "HeatMeter/ElectricalEnergy": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R8): thermal energy vs MTConnect ELECTRICAL_ENERGY",
+   "ops": null,
+   "target_unit": "WATT_SECOND",
+   "tier": 3
+  },
+  "HotWaterCirculation/Temperature": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "",
+   "target_unit": "CELSIUS",
+   "ops": null,
+   "tier": 2,
+   "evidence_citation": "",
+   "assumptions": null,
+   "derivation": "no documented circulation-line temperature column",
+   "unit_definition": ""
+  }
+ },
+ "I_11": {
+  "Xaxis/Position": {
+   "sources": [
+    "XAxisPositionActual"
+   ],
+   "src_unit": "mm or degree depending on axis",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[CF] [Axis]PositionActual (mm or degree depending on axis): current axis position measured by the encoder or optical scale. || [CF] XYZ linear axes || [CF] Rotary table (C axis) || [CF] tilting head (A axis)",
+   "target_unit": "MILLIMETER",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "cfaa_machine_tool/zenodo_record.json",
+   "assumptions": "X is linear, hence mm",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "Yaxis/Position": {
+   "sources": [
+    "YAxisPositionActual"
+   ],
+   "src_unit": "mm or degree depending on axis",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[CF] [Axis]PositionActual (mm or degree depending on axis): current axis position measured by the encoder or optical scale. || [CF] XYZ linear axes || [CF] Rotary table (C axis) || [CF] tilting head (A axis)",
+   "target_unit": "MILLIMETER",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "cfaa_machine_tool/zenodo_record.json",
+   "assumptions": "Y is linear, hence mm",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "Zaxis/Position.commanded": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[CF] [Axis]PositionActual (mm or degree depending on axis): current axis position measured by the encoder or optical scale.",
+   "target_unit": "MILLIMETER",
+   "ops": null,
+   "tier": 2,
+   "evidence_citation": "cfaa_machine_tool/zenodo_record.json",
+   "assumptions": null,
+   "derivation": "only PositionActual is documented; no commanded position",
+   "unit_definition": ""
+  },
+  "Aaxis/Angle": {
+   "sources": [
+    "AAxisPositionActual"
+   ],
+   "src_unit": "mm or degree depending on axis",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[CF] [Axis]PositionActual (mm or degree depending on axis): current axis position measured by the encoder or optical scale. || [CF] XYZ linear axes || [CF] Rotary table (C axis) || [CF] tilting head (A axis)",
+   "target_unit": "DEGREE",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "cfaa_machine_tool/zenodo_record.json",
+   "assumptions": "A is rotary (tilting head), hence degree",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "Caxis/Angle": {
+   "sources": [
+    "CAxisPositionActual"
+   ],
+   "src_unit": "mm or degree depending on axis",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[CF] [Axis]PositionActual (mm or degree depending on axis): current axis position measured by the encoder or optical scale. || [CF] XYZ linear axes || [CF] Rotary table (C axis) || [CF] tilting head (A axis)",
+   "target_unit": "DEGREE",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "cfaa_machine_tool/zenodo_record.json",
+   "assumptions": "C is rotary (table), hence degree",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "Xaxis/AxisFeedrate": {
+   "sources": [
+    "XAxisSpeed"
+   ],
+   "src_unit": "rpm or mm/min depending on axis",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[CF] [Axis]Speed (rpm or mm/min depending on axis): actual axis or spindle speed. || [CF] XYZ linear axes || [CF] Rotary table (C axis) || [CF] tilting head (A axis)",
+   "target_unit": "MILLIMETER/SECOND",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 0.016666666666666666,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "cfaa_machine_tool/zenodo_record.json",
+   "assumptions": "X is linear, hence mm/min; sign as reported",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "1 min = 60 s"
+  },
+  "Caxis/RotaryVelocity": {
+   "sources": [
+    "CAxisSpeed"
+   ],
+   "src_unit": "rpm or mm/min depending on axis",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[CF] [Axis]Speed (rpm or mm/min depending on axis): actual axis or spindle speed. || [CF] XYZ linear axes || [CF] Rotary table (C axis) || [CF] tilting head (A axis)",
+   "target_unit": "REVOLUTION/MINUTE",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "cfaa_machine_tool/zenodo_record.json",
+   "assumptions": "C is rotary, hence rpm",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "Spindle/RotaryVelocity": {
+   "sources": [
+    "SPActualSpeed"
+   ],
+   "src_unit": "rpm",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[CF] SPActualSpeed (rpm): current spindle rotational speed.",
+   "target_unit": "REVOLUTION/MINUTE",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "cfaa_machine_tool/zenodo_record.json",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "Path/PathFeedrate": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R4): 'PathFeedrateActual' documented as 'effective feedrate commanded'",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND",
+   "tier": 3
+  },
+  "Spindle/Load": {
+   "sources": [
+    "SPAxisLoad"
+   ],
+   "src_unit": "%",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[CF] [Axis]Load (%): current torque/load as percentage of rated value. || [CF] as well as the main spindle",
+   "target_unit": "PERCENT",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "cfaa_machine_tool/zenodo_record.json",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "Xaxis/Load": {
+   "sources": [
+    "XAxisLoad"
+   ],
+   "src_unit": "%",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[CF] [Axis]Load (%): current torque/load as percentage of rated value.",
+   "target_unit": "PERCENT",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "cfaa_machine_tool/zenodo_record.json",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "Spindle/Wattage": {
+   "sources": [
+    "SPAxisPower"
+   ],
+   "src_unit": "kW",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[CF] [Axis]Power (kW): power consumption estimate for each drive.",
+   "target_unit": "WATT",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1000.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "cfaa_machine_tool/zenodo_record.json",
+   "assumptions": "drive power estimate",
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "k = 10^3"
+  },
+  "Xaxis/AmperageAC": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "indeterminate",
+   "tags": [],
+   "rationale": "Tier 3 (R7): AC/DC not documented ('current drawn by the axis motor')",
+   "ops": null,
+   "target_unit": "AMPERE",
+   "tier": 3
+  },
+  "Spindle/Temperature": {
+   "sources": [
+    "SPAxisTemperature"
+   ],
+   "src_unit": "°C",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[CF] [Axis]Temperature (°C): temperature reading from the internal motor sensor.",
+   "target_unit": "CELSIUS",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "cfaa_machine_tool/zenodo_record.json",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "Xaxis/Temperature": {
+   "sources": [
+    "XAxisTemperature"
+   ],
+   "src_unit": "°C",
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[CF] [Axis]Temperature (°C): temperature reading from the internal motor sensor.",
+   "target_unit": "CELSIUS",
+   "ops": [
+    {
+     "op": "linear",
+     "scale": 1.0,
+     "offset": 0.0
+    }
+   ],
+   "tier": 2,
+   "evidence_citation": "cfaa_machine_tool/zenodo_record.json",
+   "assumptions": null,
+   "derivation": "R1-R5 satisfied; transformation from E3",
+   "unit_definition": "same unit as the target; identity"
+  },
+  "Spindle/Torque": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "[CF] [Axis]Load (%): current torque/load as percentage of rated value.",
+   "target_unit": "NEWTON_METER",
+   "ops": null,
+   "tier": 2,
+   "evidence_citation": "cfaa_machine_tool/zenodo_record.json",
+   "assumptions": null,
+   "derivation": "torque only as % of an undocumented rated value; no conventional value exists",
+   "unit_definition": ""
+  },
+  "Zaxis/Temperature.max": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [],
+   "rationale": "",
+   "target_unit": "CELSIUS",
+   "ops": null,
+   "tier": 2,
+   "evidence_citation": "",
+   "assumptions": null,
+   "derivation": "no documented maximum statistic",
+   "unit_definition": ""
+  }
+ }
+}

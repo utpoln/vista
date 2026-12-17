@@ -1,0 +1,112 @@
+{
+ "pair_id": "A_magellan_dblp_acm",
+ "dataset": "A",
+ "family": "magellan_dblp_acm",
+ "split": "test",
+ "source": {
+  "schema_id": "A_magellan_dblp_acm_source",
+  "role": "source",
+  "family": "magellan_dblp_acm",
+  "description": null,
+  "attributes": [
+   {
+    "name": "id",
+    "datatype": "string",
+    "sample_values": [
+     "0",
+     "1",
+     "2"
+    ]
+   },
+   {
+    "name": "title",
+    "datatype": "string",
+    "sample_values": [
+     "semantic integration of environmental models for application",
+     "estimation of query-result distribution and its application ",
+     "incremental maintenance for non-distributive aggregate funct"
+    ]
+   },
+   {
+    "name": "authors",
+    "datatype": "string",
+    "sample_values": [
+     "d. scott mackay",
+     "viswanath poosala , yannis e. ioannidis",
+     "themistoklis palpanas , richard sidle , hamid pirahesh , rob"
+    ]
+   },
+   {
+    "name": "venue",
+    "datatype": "string",
+    "sample_values": [
+     "sigmod record",
+     "vldb",
+     "vldb"
+    ]
+   },
+   {
+    "name": "year",
+    "datatype": "string",
+    "sample_values": [
+     "1999",
+     "1996",
+     "2002"
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "A_magellan_dblp_acm_target",
+  "role": "target",
+  "family": "magellan_dblp_acm",
+  "description": null,
+  "attributes": [
+   {
+    "name": "id",
+    "datatype": "integer",
+    "sample_values": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "name": "title",
+    "datatype": "string",
+    "sample_values": [
+     "the wasa2 object-oriented workflow management system",
+     "a user-centered interface for querying distributed multimedi",
+     "world wide database-integrating the web , corba and database"
+    ]
+   },
+   {
+    "name": "authors",
+    "datatype": "string",
+    "sample_values": [
+     "gottfried vossen , mathias weske",
+     "isabel f. cruz , kimberly m. james",
+     "athman bouguettaya , boualem benatallah , lily hendra , jame"
+    ]
+   },
+   {
+    "name": "venue",
+    "datatype": "string",
+    "sample_values": [
+     "international conference on management of data",
+     "international conference on management of data",
+     "international conference on management of data"
+    ]
+   },
+   {
+    "name": "year",
+    "datatype": "integer",
+    "sample_values": [
+     1999,
+     1999,
+     1999
+    ]
+   }
+  ]
+ }
+}

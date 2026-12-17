@@ -1,0 +1,234 @@
+{
+ "pair_id": "C_test_28",
+ "dataset": "C",
+ "family": "chiller",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_28_source",
+  "role": "source",
+  "family": "chiller",
+  "description": "Synthetic chiller telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "chiwat_trq_avg",
+    "datatype": "float",
+    "description": "chilled water loop torque (1-minute averaged)",
+    "unit": "N-m",
+    "sample_values": [
+     19.72372,
+     89.53842,
+     30.32001
+    ]
+   },
+   {
+    "name": "t_meas",
+    "datatype": "timestamp",
+    "description": "timestamp when the value was sampled by the sensor",
+    "sample_values": [
+     "2026-03-01T08:00:01",
+     "2026-03-01T08:01:01",
+     "2026-03-01T08:02:04"
+    ]
+   },
+   {
+    "name": "ChilledWaterLoopI [amps]",
+    "datatype": "float",
+    "description": "chilled water loop: current reading",
+    "sample_values": [
+     25.94646,
+     38.79028,
+     17.28518
+    ]
+   },
+   {
+    "name": "Chilled water loop temperature",
+    "datatype": "float",
+    "description": "chilled water loop: temperature reading",
+    "unit": "degrees Fahrenheit",
+    "sample_values": [
+     178.86813,
+     138.46732,
+     152.86246
+    ]
+   },
+   {
+    "name": "JQ-236",
+    "datatype": "float",
+    "description": "energy consumption, evaporator in MWh",
+    "sample_values": [
+     0.0083,
+     0.01767,
+     0.01212
+    ]
+   },
+   {
+    "name": "ChilledWaterLoopRpm",
+    "datatype": "float",
+    "description": "rotational speed, chilled water loop",
+    "unit": "1/min",
+    "sample_values": [
+     2505.5741,
+     2230.1109,
+     975.70073
+    ]
+   },
+   {
+    "name": "Chilled water loop torque max [N-m]",
+    "datatype": "float",
+    "description": "highest torque at chilled water loop within the logging interval",
+    "sample_values": [
+     21.49426,
+     93.46923,
+     33.23757
+    ]
+   },
+   {
+    "name": "Chiller compressor operating time",
+    "datatype": "float",
+    "description": "operating time sensed at chiller compressor",
+    "unit": "minutes",
+    "sample_values": [
+     36037.53765,
+     3402.85554,
+     47200.54607
+    ]
+   },
+   {
+    "name": "insert_time",
+    "datatype": "timestamp",
+    "description": "time the historian received the value",
+    "sample_values": [
+     "2026-03-01T08:07:46",
+     "2026-03-01T08:10:59",
+     "2026-03-01T08:06:03"
+    ]
+   },
+   {
+    "name": "EvaporatorP",
+    "datatype": "float",
+    "description": "evaporator pressure above ambient",
+    "unit": "kPa(g)",
+    "sample_values": [
+     791.90465,
+     456.55354,
+     754.34779
+    ]
+   },
+   {
+    "name": "EvaporatorFeedAct",
+    "datatype": "float",
+    "description": "evaporator feed rate, actual",
+    "unit": "ipm",
+    "sample_values": [
+     48.89389,
+     4.86948,
+     82.20288
+    ]
+   },
+   {
+    "name": "chicom_tmp",
+    "datatype": "float",
+    "description": "temperature, chiller compressor",
+    "sample_values": [
+     50.66559,
+     38.49878,
+     42.07065
+    ]
+   },
+   {
+    "name": "ChillerCompressorF",
+    "datatype": "float",
+    "description": "chiller compressor: feed rate reading in ipm",
+    "sample_values": [
+     37.02805,
+     60.83369,
+     58.23769
+    ]
+   },
+   {
+    "name": "Evaporator feed rate sp",
+    "datatype": "float",
+    "description": "requested feed rate, evaporator",
+    "unit": "ipm",
+    "sample_values": [
+     49.6063,
+     4.72441,
+     82.67717
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_28_target",
+  "role": "target",
+  "family": "chiller",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "ChilledWaterLoop/Torque",
+    "category": "SAMPLE",
+    "type": "TORQUE",
+    "unit": "NEWTON_METER",
+    "datatype": "float",
+    "description": "MTConnect TORQUE: turning force exerted on an object or by an object. Component: chilled water loop."
+   },
+   {
+    "name": "ChilledWaterLoop/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: chilled water loop."
+   },
+   {
+    "name": "Evaporator/PathFeedrate.actual",
+    "category": "SAMPLE",
+    "type": "PATH_FEEDRATE",
+    "unit": "MILLIMETER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect PATH_FEEDRATE: feedrate for the axes, or a single axis, associated with a {{block(Path)}} component. Component: evaporator. subType: ACTUAL.",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "ChillerCompressor/Torque",
+    "category": "SAMPLE",
+    "type": "TORQUE",
+    "unit": "NEWTON_METER",
+    "datatype": "float",
+    "description": "MTConnect TORQUE: turning force exerted on an object or by an object. Component: chiller compressor."
+   },
+   {
+    "name": "ChillerCompressor/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: chiller compressor."
+   },
+   {
+    "name": "ChilledWaterLoop/AmperageAc",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: chilled water loop."
+   },
+   {
+    "name": "ChillerCompressor/PathFeedrate",
+    "category": "SAMPLE",
+    "type": "PATH_FEEDRATE",
+    "unit": "MILLIMETER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect PATH_FEEDRATE: feedrate for the axes, or a single axis, associated with a {{block(Path)}} component. Component: chiller compressor."
+   },
+   {
+    "name": "Chiller/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: chiller."
+   }
+  ]
+ }
+}

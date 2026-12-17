@@ -1,0 +1,21 @@
+\setlength{\tabcolsep}{3pt}\begin{tabular}{lrrrrrrrrr}
+\toprule
+ & \multicolumn{3}{c}{A: Valentine} & \multicolumn{3}{c}{B: industrial} & \multicolumn{3}{c}{C: synthetic} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+Method & Silent & Acc. & Cov. & Silent & Acc. & Cov. & Silent & Acc. & Cov. \\
+\midrule
+B1 exact name & 0.000 & 0.103 & 1.000 & 0.000 & 0.315 & 1.000 & 0.038 & 0.256 & 1.000 \\
+B2 lexical & 0.024 & 0.833 & 1.000 & 0.463 & 0.444 & 1.000 & 0.478 & 0.369 & 1.000 \\
+B2 embedding & 0.151 & 0.849 & 1.000 & 0.667 & 0.296 & 1.000 & 0.804 & 0.196 & 1.000 \\
+B2 Cupid (Valentine) & 0.071 & 0.651 & 1.000 & 0.037 & 0.278 & 1.000 & 0.038 & 0.276 & 1.000 \\
+\midrule
+B3 direct LLM & 0.041 & 0.821 & 1.000 & 0.282 & 0.678 & 1.000 & 0.306 & 0.642 & 1.000 \\
+B4 LLM self-verification & 0.067 & 0.850 & 1.000 & 0.312 & 0.660 & 1.000 & 0.315 & 0.635 & 1.000 \\
+B5 two-valued validator & 0.040 & 0.794 & 1.000 & 0.185 & 0.759 & 1.000 & 0.291 & 0.629 & 1.000 \\
+B6 VISTA w/o repair & 0.009 & 0.503 & 0.755 & 0.009 & 0.616 & 0.787 & 0.027 & 0.643 & 0.875 \\
+B7 VISTA & 0.009 & 0.503 & 0.755 & 0.009 & 0.660 & 0.757 & 0.044 & 0.708 & 0.868 \\
+\midrule
+VISTA over B2 embedding & 0.087 & 0.532 & 0.738 & 0.019 & 0.593 & 0.704 & 0.042 & 0.728 & 0.840 \\
+VISTA over B4 & 0.011 & 0.523 & 0.753 & 0.007 & 0.660 & 0.736 & 0.046 & 0.705 & 0.871 \\
+\bottomrule
+\end{tabular}

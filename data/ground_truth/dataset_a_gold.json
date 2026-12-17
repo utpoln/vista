@@ -1,0 +1,1778 @@
+{
+ "A_chembl": {
+  "ss_d": {
+   "sources": [
+    "assay_id"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "dc_d": {
+   "sources": [
+    "doc_id"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "dscrptn": {
+   "sources": [
+    "description"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "ss_tp": {
+   "sources": [
+    "assay_type"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "ss_tst_tp": {
+   "sources": [
+    "assay_test_type"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "ss_ctgr": {
+   "sources": [
+    "assay_category"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "ss_rgnsm": {
+   "sources": [
+    "assay_organism"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "ss_tx_d": {
+   "sources": [
+    "assay_tax_id"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "ss_strn": {
+   "sources": [
+    "assay_strain"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "ss_tss": {
+   "sources": [
+    "assay_tissue"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "ss_cll_tp": {
+   "sources": [
+    "assay_cell_type"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "ss_sbclllr_frctn": {
+   "sources": [
+    "assay_subcellular_fraction"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "td": {
+   "sources": [
+    "tid"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "rltnshp_tp": {
+   "sources": [
+    "relationship_type"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "cnfdnc_scr": {
+   "sources": [
+    "confidence_score"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "crtd_b": {
+   "sources": [
+    "curated_by"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "src_d": {
+   "sources": [
+    "src_id"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "src_ss_d": {
+   "sources": [
+    "src_assay_id"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "chmbl_d": {
+   "sources": [
+    "chembl_id"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "cll_d": {
+   "sources": [
+    "cell_id"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "b_frmt": {
+   "sources": [
+    "bao_format"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "tss_d": {
+   "sources": [
+    "tissue_id"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "vrnt_d": {
+   "sources": [
+    "variant_id"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  }
+ },
+ "A_opendata": {
+  "fsclr": {
+   "sources": [
+    "Fiscal year"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "prjctnmbr": {
+   "sources": [
+    "Project number"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "stts": {
+   "sources": [
+    "Status"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "mxmmcdcntrbtn(prjct-lvl)": {
+   "sources": [
+    "Maximum CIDA contribution (project-level)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "brnchd": {
+   "sources": [
+    "Branch ID"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "brnchnm": {
+   "sources": [
+    "Branch name"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "dvsnd": {
+   "sources": [
+    "Division ID"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "dvsnnm": {
+   "sources": [
+    "Division name"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "sctnd": {
+   "sources": [
+    "Section ID"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "sctnnm": {
+   "sources": [
+    "Section name"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "rgnlprgrm(mrkr)": {
+   "sources": [
+    "Regional program (marker)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "fndcntrd": {
+   "sources": [
+    "Fund centre ID"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "fndcntrnm": {
+   "sources": [
+    "Fund centre name"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "ntdmnt(prjct-lvlbdgt)": {
+   "sources": [
+    "Untied amount(Project-level budget)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "fstcprcnt": {
+   "sources": [
+    "FSTC percent"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "rtcprcnt": {
+   "sources": [
+    "IRTC percent"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "cfl(mrkr)": {
+   "sources": [
+    "CFLI (marker)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "cdbsnssdlvrmdl(ld)": {
+   "sources": [
+    "CIDA business delivery model (old)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "prgrmmngprcss(nw)": {
+   "sources": [
+    "Programming process (new)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "bltrld(ntrntnlmrkr)": {
+   "sources": [
+    "Bilateral aid (international marker)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "pbtp": {
+   "sources": [
+    "PBA type"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "nvrmntlsstnblt(mrkr)": {
+   "sources": [
+    "Enviromental sustainability (marker)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "clmtchngdpttn(mrkr)": {
+   "sources": [
+    "Climate change adaptation (marker)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "clmtchngmtgtn(mrkr)": {
+   "sources": [
+    "Climate change mitigation (marker)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "dsrtfctn(mrkr)": {
+   "sources": [
+    "Desertification (marker)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "prtcptrdvlpmntndgdgvrnnc": {
+   "sources": [
+    "Participatory development and good governance"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "trddvlpmnt(mrkr)": {
+   "sources": [
+    "Trade development (marker)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "bdvrst(mrkr)": {
+   "sources": [
+    "Biodiversity (marker)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "rbnsss(mrkr)": {
+   "sources": [
+    "Urban issues (marker)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "chldrnsss(mrkr)": {
+   "sources": [
+    "Children issues (marker)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "thsss(mrkr)": {
+   "sources": [
+    "Youth issues (marker)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "ndgnssss(mrkr)": {
+   "sources": [
+    "Indigenous issues (marker)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "dsbltsss(mrkr)": {
+   "sources": [
+    "Disability issues (marker)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "ctstlfrdvlpmnt(mrkr)": {
+   "sources": [
+    "ICT as a tool for development (marker)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "knwldgfrdvlpmnt(mrkr)": {
+   "sources": [
+    "Knowledge for development (marker)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "gndrqlt(mrkr)": {
+   "sources": [
+    "Gender equality (marker)"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "rgnstnd": {
+   "sources": [
+    "Organisation ID"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "rgnstnnm": {
+   "sources": [
+    "Organisation name"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "rgnstntp": {
+   "sources": [
+    "Organisation type"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "rgnstnclss": {
+   "sources": [
+    "Organisation class"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "rgnstnsb-clss": {
+   "sources": [
+    "Organisation sub-class"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "cntnntd": {
+   "sources": [
+    "Continent ID"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "cntnntnm": {
+   "sources": [
+    "Continent name"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "prjctbrwsrcntrd": {
+   "sources": [
+    "Project Browser country ID"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "cntrrgnd": {
+   "sources": [
+    "CountryRegion ID"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "cntrrgnnm": {
+   "sources": [
+    "CountryRegion name"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "cntrrgnprcnt": {
+   "sources": [
+    "CountryRegion percent"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "sctrd": {
+   "sources": [
+    "Sector ID"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "sctrnm": {
+   "sources": [
+    "Sector name"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "sctrprcnt": {
+   "sources": [
+    "Sector percent"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "mntspnt": {
+   "sources": [
+    "Amount spent"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  }
+ },
+ "A_tpcdi": {
+  "gncd": {
+   "sources": [
+    "AgencyID"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "lstnm": {
+   "sources": [
+    "LastName"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "frstnm": {
+   "sources": [
+    "FirstName"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "mddlntl": {
+   "sources": [
+    "MiddleInitial"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "gndr": {
+   "sources": [
+    "Gender"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "ddrssln1": {
+   "sources": [
+    "AddressLine1"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "ddrssln2": {
+   "sources": [
+    "AddressLine2"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "pstlcd": {
+   "sources": [
+    "PostalCode"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "ct": {
+   "sources": [
+    "City"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "stt": {
+   "sources": [
+    "State"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "cntr": {
+   "sources": [
+    "Country"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "phn": {
+   "sources": [
+    "Phone"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "ncm": {
+   "sources": [
+    "Income"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "nmbrcrs": {
+   "sources": [
+    "NumberCars"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "nmbrchldrn": {
+   "sources": [
+    "NumberChildren"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "mrtlstts": {
+   "sources": [
+    "MaritalStatus"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "g": {
+   "sources": [
+    "Age"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "crdtrtng": {
+   "sources": [
+    "CreditRating"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "wnrrntflg": {
+   "sources": [
+    "OwnOrRentFlag"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "mplr": {
+   "sources": [
+    "Employer"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "nmbrcrdtcrds": {
+   "sources": [
+    "NumberCreditCards"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "ntwrth": {
+   "sources": [
+    "NetWorth"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  }
+ },
+ "A_wikidata": {
+  "musicianID": {
+   "sources": [
+    "musician"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "musicianName": {
+   "sources": [
+    "musicianLabel"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "genderType": {
+   "sources": [
+    "genderLabel"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "birthDate": {
+   "sources": [
+    "birthDate"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "city": {
+   "sources": [
+    "cityLabel"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "familyName": {
+   "sources": [
+    "familyNameLabel"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "forename": {
+   "sources": [
+    "givenName"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "fatherName": {
+   "sources": [
+    "fatherLabel"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "motherName": {
+   "sources": [
+    "motherLabel"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "spouse": {
+   "sources": [
+    "partner"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "NChildren": {
+   "sources": [
+    "numberOfChildren"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "kind": {
+   "sources": [
+    "genreLabel"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "webpage": {
+   "sources": [
+    "websiteLabel"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "residence": {
+   "sources": [
+    "residenceLabel"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "ethnicity": {
+   "sources": [
+    "ethnicityLabel"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "religionLabel": {
+   "sources": [
+    "religionLabel"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "kickoff": {
+   "sources": [
+    "activityStart"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "twitterUsername": {
+   "sources": [
+    "twitterNameLabel"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "geniusNameLabel": {
+   "sources": [
+    "geniusNameLabel"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "recordCompany": {
+   "sources": [
+    "recordLabelLabel"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  }
+ },
+ "A_magellan_dblp_acm": {
+  "id": {
+   "sources": [
+    "id"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "title": {
+   "sources": [
+    "title"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "authors": {
+   "sources": [
+    "authors"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "venue": {
+   "sources": [
+    "venue"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "year": {
+   "sources": [
+    "year"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  }
+ },
+ "A_magellan_beer": {
+  "id": {
+   "sources": [
+    "id"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "Beer_Name": {
+   "sources": [
+    "Beer_Name"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "Brew_Factory_Name": {
+   "sources": [
+    "Brew_Factory_Name"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "Style": {
+   "sources": [
+    "Style"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "ABV": {
+   "sources": [
+    "ABV"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  }
+ }
+}

@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.DS_Store
+# secrets: the inference client reads $MINDROUTER_API_KEY or ~/.mindrouter_key; never commit keys
+.env
+*.key
+*_key
+# LLM response caches and decision-level outputs (not redistributed)
+experiments/raw_outputs/
+experiments/processed_outputs/
+experiments/logs/
+experiments/cache/
+# third-party raw downloads (re-fetched by scripts/data_prep/*)
+data/raw/uci/
+data/raw/cmapss/
+data/raw/valentine/
+data/raw/mtconnect/MTConnectSysMLModel.xml
+data/fresh/industrial/raw/
+out/

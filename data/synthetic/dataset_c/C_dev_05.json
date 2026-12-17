@@ -1,0 +1,223 @@
+{
+ "pair_id": "C_dev_05",
+ "dataset": "C",
+ "family": "pump_station",
+ "split": "dev",
+ "lexicon": "dev",
+ "source": {
+  "schema_id": "C_dev_05_source",
+  "role": "source",
+  "family": "pump_station",
+  "description": "Synthetic pump station telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "Discharge line current",
+    "datatype": "float",
+    "description": "discharge line current",
+    "unit": "mA",
+    "sample_values": [
+     4801.57556,
+     3465.09884,
+     19620.88269
+    ]
+   },
+   {
+    "name": "ts",
+    "datatype": "timestamp",
+    "description": "sample acquisition time",
+    "sample_values": [
+     "2026-03-01T08:00:04",
+     "2026-03-01T08:01:04",
+     "2026-03-01T08:02:04"
+    ]
+   },
+   {
+    "name": "PumpMotorFlow",
+    "datatype": "float",
+    "description": "measured volume flow at the pump motor",
+    "sample_values": [
+     13.59309,
+     44.97283,
+     36.48693
+    ]
+   },
+   {
+    "name": "Pump temperature",
+    "datatype": "float",
+    "description": "temperature of the pump",
+    "unit": "degF",
+    "sample_values": [
+     170.16751,
+     122.45503,
+     123.66577
+    ]
+   },
+   {
+    "name": "PumpTSp [K]",
+    "datatype": "float",
+    "description": "pump temperature setpoint",
+    "sample_values": [
+     350.15,
+     323.15,
+     324.15
+    ]
+   },
+   {
+    "name": "Pump motor power",
+    "datatype": "float",
+    "description": "pump motor power",
+    "unit": "W",
+    "sample_values": [
+     37762.50193,
+     33434.65569,
+     20358.92074
+    ]
+   },
+   {
+    "name": "insert_time",
+    "datatype": "timestamp",
+    "description": "time the record was inserted into the database",
+    "sample_values": [
+     "2026-03-01T08:04:49",
+     "2026-03-01T08:06:42",
+     "2026-03-01T08:03:53"
+    ]
+   },
+   {
+    "name": "PumpMotorX",
+    "datatype": "float",
+    "description": "position of the pump motor",
+    "unit": "mm",
+    "sample_values": [
+     60.9966,
+     82.54546,
+     173.77158
+    ]
+   },
+   {
+    "name": "PumpPress",
+    "datatype": "float",
+    "description": "pump pressure relative to atmosphere in barg",
+    "sample_values": [
+     6.47066,
+     7.27538,
+     3.48413
+    ]
+   },
+   {
+    "name": "DischargeLinePress",
+    "datatype": "float",
+    "description": "discharge line pressure relative to atmosphere",
+    "unit": "barg",
+    "sample_values": [
+     5.39481,
+     4.54961,
+     3.52022
+    ]
+   },
+   {
+    "name": "SuctionLinePos",
+    "datatype": "float",
+    "description": "position of the suction line",
+    "unit": "in",
+    "sample_values": [
+     14.02761,
+     2.48929,
+     16.97057
+    ]
+   },
+   {
+    "name": "Pump temperature act",
+    "datatype": "float",
+    "description": "actual temperature of the pump",
+    "unit": "K",
+    "sample_values": [
+     349.46059,
+     323.28173,
+     323.89742
+    ]
+   },
+   {
+    "name": "asset_seq",
+    "datatype": "integer",
+    "description": "row index",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_dev_05_target",
+  "role": "target",
+  "family": "pump_station",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "DischargeLine/PressureAbsolute",
+    "category": "SAMPLE",
+    "type": "PRESSURE_ABSOLUTE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE_ABSOLUTE: force per unit area measured relative to a vacuum. Component: discharge line."
+   },
+   {
+    "name": "Asset/DeviceUuid",
+    "category": "EVENT",
+    "type": "DEVICE_UUID",
+    "datatype": "string",
+    "description": "MTConnect DEVICE_UUID: identifier of another piece of equipment that is temporarily associated with a component of this piece of equipment to perform a particular function. Component: asset."
+   },
+   {
+    "name": "Pump/Temperature.commanded",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: pump. subType: COMMANDED.",
+    "subtype": "COMMANDED"
+   },
+   {
+    "name": "DischargeLine/HumidityRelative",
+    "category": "SAMPLE",
+    "type": "HUMIDITY_RELATIVE",
+    "unit": "PERCENT",
+    "datatype": "float",
+    "description": "MTConnect HUMIDITY_RELATIVE: amount of water vapor present expressed as a percent to reach saturation at the same temperature. Component: discharge line."
+   },
+   {
+    "name": "Pump/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: pump."
+   },
+   {
+    "name": "PumpMotor/Wattage",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: pump motor."
+   },
+   {
+    "name": "PumpMotor/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: pump motor."
+   },
+   {
+    "name": "PumpStation/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: pump station."
+   }
+  ]
+ }
+}

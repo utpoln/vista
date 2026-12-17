@@ -1,0 +1,202 @@
+[
+ {
+  "Date and time": "2016-03-01 00:00:00",
+  "Grid Meter Energy Export (kWh)": 1648.8,
+  "Meter Virtual Production (kWh)": 1648.7999999999997,
+  "Grid Meter Net Energy (kWh)": 1648.7999999999997,
+  "Grid Meter Data Availability": 1.0,
+  "Energy meter based availability": 1.0
+ },
+ {
+  "Date and time": "2016-05-12 21:30:00",
+  "Grid Meter Energy Export (kWh)": 1292.3,
+  "Meter Virtual Production (kWh)": 1292.3,
+  "Grid Meter Net Energy (kWh)": 1292.3,
+  "Grid Meter Data Availability": 1.0,
+  "Energy meter based availability": 1.0
+ },
+ {
+  "Date and time": "2016-07-04 09:30:00",
+  "Grid Meter Energy Export (kWh)": 199.75,
+  "Meter Virtual Production (kWh)": 199.75,
+  "Grid Meter Net Energy (kWh)": 199.75,
+  "Grid Meter Data Availability": 1.0,
+  "Energy meter based availability": 1.0
+ },
+ {
+  "Date and time": "2016-08-23 15:10:00",
+  "Grid Meter Energy Export (kWh)": 588.2333,
+  "Meter Virtual Production (kWh)": 588.2333,
+  "Grid Meter Net Energy (kWh)": 588.2333,
+  "Grid Meter Data Availability": 1.0,
+  "Energy meter based availability": 1.0
+ },
+ {
+  "Date and time": "2016-10-13 18:30:00",
+  "Grid Meter Energy Export (kWh)": 310.4,
+  "Meter Virtual Production (kWh)": 310.4,
+  "Grid Meter Net Energy (kWh)": 310.4,
+  "Grid Meter Data Availability": 1.0,
+  "Energy meter based availability": 1.0
+ },
+ {
+  "Date and time": "2016-12-04 18:10:00",
+  "Grid Meter Energy Export (kWh)": 624.949966666667,
+  "Meter Virtual Production (kWh)": 624.9499666666666,
+  "Grid Meter Net Energy (kWh)": 624.9499666666666,
+  "Grid Meter Data Availability": 1.0,
+  "Energy meter based availability": 1.0
+ },
+ {
+  "Date and time": "2017-01-24 11:40:00",
+  "Grid Meter Energy Export (kWh)": 134.4,
+  "Meter Virtual Production (kWh)": 134.39999999999998,
+  "Grid Meter Net Energy (kWh)": 134.39999999999998,
+  "Grid Meter Data Availability": 1.0,
+  "Energy meter based availability": 1.0
+ },
+ {
+  "Date and time": "2017-03-14 19:50:00",
+  "Grid Meter Energy Export (kWh)": 313.133333333333,
+  "Meter Virtual Production (kWh)": 313.1333333333333,
+  "Grid Meter Net Energy (kWh)": 313.1333333333333,
+  "Grid Meter Data Availability": 1.0,
+  "Energy meter based availability": 1.0
+ },
+ {
+  "Date and time": "2017-07-04 22:00:00",
+  "Grid Meter Energy Export (kWh)": 264.1,
+  "Meter Virtual Production (kWh)": 264.09999999999997,
+  "Grid Meter Net Energy (kWh)": 264.09999999999997,
+  "Grid Meter Data Availability": 1.0,
+  "Energy meter based availability": 1.0
+ },
+ {
+  "Date and time": "2017-08-24 14:00:00",
+  "Grid Meter Energy Export (kWh)": 376.966666666667,
+  "Meter Virtual Production (kWh)": 376.9666666666667,
+  "Grid Meter Net Energy (kWh)": 376.9666666666667,
+  "Grid Meter Data Availability": 1.0,
+  "Energy meter based availability": 1.0
+ },
+ {
+  "Date and time": "2017-10-13 21:20:00",
+  "Grid Meter Energy Export (kWh)": 1634.0,
+  "Meter Virtual Production (kWh)": 1634.0,
+  "Grid Meter Net Energy (kWh)": 1634.0,
+  "Grid Meter Data Availability": 1.0,
+  "Energy meter based availability": 1.0
+ },
+ {
+  "Date and time": "2017-12-02 04:30:00",
+  "Grid Meter Energy Export (kWh)": 299.3,
+  "Meter Virtual Production (kWh)": 299.29999999999995,
+  "Grid Meter Net Energy (kWh)": 299.29999999999995,
+  "Grid Meter Data Availability": 1.0,
+  "Energy meter based availability": 1.0
+ },
+ {
+  "Date and time": "2018-01-19 08:30:00",
+  "Grid Meter Energy Export (kWh)": 963.533333333333,
+  "Meter Virtual Production (kWh)": 963.5333333333333,
+  "Grid Meter Net Energy (kWh)": 963.5333333333333,
+  "Grid Meter Data Availability": 1.0,
+  "Energy meter based availability": 1.0
+ },
+ {
+  "Date and time": "2018-03-09 08:10:00",
+  "Grid Meter Energy Export (kWh)": 5.43333333333333,
+  "Meter Virtual Production (kWh)": 5.433333333333334,
+  "Grid Meter Net Energy (kWh)": 5.433333333333334,
+  "Grid Meter Data Availability": 1.0,
+  "Energy meter based availability": 1.0
+ },
+ {
+  "Date and time": "2018-04-28 08:50:00",
+  "Grid Meter Energy Export (kWh)": 246.733333333333,
+  "Meter Virtual Production (kWh)": 246.73333333333335,
+  "Grid Meter Net Energy (kWh)": 246.73333333333335,
+  "Grid Meter Data Availability": 1.0,
+  "Energy meter based availability": 1.0
+ },
+ {
+  "Date and time": "2018-06-21 20:50:00",
+  "Grid Meter Energy Export (kWh)": 515.6,
+  "Meter Virtual Production (kWh)": 515.5999999999999,
+  "Grid Meter Net Energy (kWh)": 515.5999999999999,
+  "Grid Meter Data Availability": 1.0,
+  "Energy meter based availability": 1.0
+ },
+ {
+  "Date and time": "2018-08-13 19:50:00",
+  "Grid Meter Energy Export (kWh)": 119.2,
+  "Meter Virtual Production (kWh)": 119.2,
+  "Grid Meter Net Energy (kWh)": 119.2,
+  "Grid Meter Data Availability": 1.0,
+  "Energy meter based availability": 1.0
+ },
+ {
+  "Date and time": "2018-10-02 06:00:00",
+  "Grid Meter Energy Export (kWh)": 1656.93333333333,
+  "Meter Virtual Production (kWh)": 1656.9333333333334,
+  "Grid Meter Net Energy (kWh)": 1656.9333333333334,
+  "Grid Meter Data Availability": 1.0,
+  "Energy meter based availability": 1.0
+ },
+ {
+  "Date and time": "2018-12-01 00:50:00",
+  "Grid Meter Energy Export (kWh)": 664.566666666667,
+  "Meter Virtual Production (kWh)": 664.5666666666666,
+  "Grid Meter Net Energy (kWh)": 664.5666666666666,
+  "Grid Meter Data Availability": 1.0,
+  "Energy meter based availability": 1.0
+ },
+ {
+  "Date and time": "2019-01-19 14:20:00",
+  "Grid Meter Energy Export (kWh)": 138.733333333333,
+  "Meter Virtual Production (kWh)": 138.73333333333332,
+  "Grid Meter Net Energy (kWh)": 138.73333333333332,
+  "Grid Meter Data Availability": 1.0,
+  "Energy meter based availability": 1.0
+ },
+ {
+  "Date and time": "2019-03-09 21:30:00",
+  "Grid Meter Energy Export (kWh)": 156.166666666667,
+  "Meter Virtual Production (kWh)": 156.16666666666666,
+  "Grid Meter Net Energy (kWh)": 156.16666666666666,
+  "Grid Meter Data Availability": 1.0,
+  "Energy meter based availability": 1.0
+ },
+ {
+  "Date and time": "2019-04-28 07:40:00",
+  "Grid Meter Energy Export (kWh)": 588.8,
+  "Meter Virtual Production (kWh)": 588.8,
+  "Grid Meter Net Energy (kWh)": 588.8,
+  "Grid Meter Data Availability": 1.0,
+  "Energy meter based availability": 1.0
+ },
+ {
+  "Date and time": "2019-06-20 13:40:00",
+  "Grid Meter Energy Export (kWh)": 743.766666666667,
+  "Meter Virtual Production (kWh)": 743.7666666666667,
+  "Grid Meter Net Energy (kWh)": 743.7666666666667,
+  "Grid Meter Data Availability": 1.0,
+  "Energy meter based availability": 1.0
+ },
+ {
+  "Date and time": "2019-08-11 03:10:00",
+  "Grid Meter Energy Export (kWh)": 1541.93333333333,
+  "Meter Virtual Production (kWh)": 1541.9333333333334,
+  "Grid Meter Net Energy (kWh)": 1541.9333333333334,
+  "Grid Meter Data Availability": 1.0,
+  "Energy meter based availability": 1.0
+ },
+ {
+  "Date and time": "2019-09-30 22:50:00",
+  "Grid Meter Energy Export (kWh)": 978.8,
+  "Meter Virtual Production (kWh)": 978.8,
+  "Grid Meter Net Energy (kWh)": 978.8,
+  "Grid Meter Data Availability": 1.0,
+  "Energy meter based availability": 1.0
+ }
+]

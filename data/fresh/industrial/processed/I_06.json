@@ -1,0 +1,387 @@
+{
+ "pair_id": "I_06",
+ "dataset": "I",
+ "family": "wind_farm_production_meter",
+ "split": "fresh",
+ "lexicon": "public-documentation",
+ "provenance": {
+  "dataset": "Kelmarsh wind farm data (Cubico)",
+  "url": "https://doi.org/10.5281/zenodo.5841834",
+  "file": "Kelmarsh_PMU_3089.zip / Device_Data_Kelmarsh_PMU_*.csv (22 of 75 columns, fixed list PMU_COLS)",
+  "licence": "CC-BY-4.0",
+  "documentation": "file header only"
+ },
+ "source": {
+  "schema_id": "I_06_source",
+  "role": "source",
+  "family": "wind_farm_production_meter",
+  "description": "Kelmarsh wind farm production meter (PMU, Senvion), 10-minute Greenbyte export 2016-2021. File header:  This file was exported by Greenbyte at 2022-01-27 22:02:45. Please see https://www.greenbyte.com for more information about Greenbyte. Device: Kelmarsh PMU Device type: Production Meter Device model: Senvion - PMU Time zone: UTC Time interval: 2016-01-01 00:00:00 - 2021-07-01 00:00:00 (2008 days) Data that is missing or is erroneous has been marked with the value \"NaN\"  | No per-column documentation is provided.",
+  "attributes": [
+   {
+    "name": "Date and time",
+    "sample_values": [
+     "2020-01-26 11:20:00",
+     "2020-01-26 11:30:00",
+     "2020-01-26 11:40:00"
+    ],
+    "datatype": "timestamp"
+   },
+   {
+    "name": "GMS Energy Export (kWh)",
+    "sample_values": [
+     1486.0,
+     1357.0,
+     1368.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "GMS Energy Export counter (kWh)",
+    "sample_values": [
+     119210826.0,
+     119212183.0,
+     119213551.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "GMS Energy Import (kWh)",
+    "sample_values": [
+     0.0029463759575721863,
+     0.0029463759575721863,
+     0.0029463759575721863
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "GMS Power (kW)",
+    "sample_values": [
+     7177.8443359375,
+     9133.77209472656,
+     9380.48923339844
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "GMS Power setpoint (kW)",
+    "sample_values": [
+     12298.2001953125,
+     12298.2001953125,
+     12298.2001953125
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "GMS Power, Max (kW)",
+    "sample_values": [
+     9064.2275390625,
+     11380.5830078125,
+     10835.9521484375
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "GMS Power, StdDev (kW)",
+    "sample_values": [
+     839.306969356297,
+     931.60559205642,
+     787.702885572309
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "GMS Power factor (tanphi)",
+    "sample_values": [
+     -0.3290679383100658,
+     -0.32792553645011974,
+     -0.32894368125924695
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "GMS Reactive power (kvar)",
+    "sample_values": [
+     -2358.19060668946,
+     -3003.66813964844,
+     -3079.45924072266
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "GMS Voltage L1 (V)",
+    "sample_values": [
+     19384.272265625,
+     19395.051171875,
+     19380.0162109375
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "GMS Voltage L2 (V)",
+    "sample_values": [
+     19458.3080078125,
+     19478.6578125,
+     19461.9409179688
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "GMS Voltage (V)",
+    "sample_values": [
+     19409.0499023438,
+     19429.3553710937,
+     19412.9416015625
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "GMS Voltage, Max (V)",
+    "sample_values": [
+     19422.8515625,
+     19457.953125,
+     19435.8515625
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "GMS Current L1 (A)",
+    "sample_values": [
+     130.183600997925,
+     165.331360626221,
+     170.095439147949
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "GMS Current (A)",
+    "sample_values": [
+     130.401921463013,
+     165.954532623291,
+     170.57077255249
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "GMS Current, Max (A)",
+    "sample_values": [
+     162.978134155273,
+     205.25813293457,
+     195.350402832031
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "GMS Grid frequency (Hz)",
+    "sample_values": [
+     49.9509948730469,
+     49.9502191543579,
+     50.0076644897461
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "GMS Grid frequency, max (Hz)",
+    "sample_values": [
+     49.9946022033691,
+     50.0499000549316,
+     50.0565986633301
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "GMS Reactive Energy Export (kvarh)",
+    "sample_values": [
+     0.006013229104028864,
+     0.006013229104028864,
+     0.006013229104028864
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "GMS Apparent Power (kVA)",
+    "sample_values": [
+     7553.77392578125,
+     9614.73537597656,
+     9874.02241210937
+    ],
+    "datatype": "float"
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "I_06_target",
+  "role": "target",
+  "family": "wind_farm_production_meter",
+  "description": "MTConnect 2.7 device information model (selection of standard DataItem types by the dataset builder).",
+  "attributes": [
+   {
+    "name": "Meter/Wattage",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: wind farm production meter (active power).",
+    "subtype": "ACTUAL",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Meter/Wattage.target",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: wind farm production meter (active power).",
+    "subtype": "TARGET"
+   },
+   {
+    "name": "Meter/Wattage.max",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: wind farm production meter (active power).",
+    "statistic": "MAXIMUM"
+   },
+   {
+    "name": "Meter/Wattage.sd",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: wind farm production meter (active power).",
+    "statistic": "STANDARD_DEVIATION"
+   },
+   {
+    "name": "Meter/ElectricalEnergy",
+    "category": "SAMPLE",
+    "type": "ELECTRICAL_ENERGY",
+    "unit": "WATT_SECOND",
+    "datatype": "float",
+    "description": "MTConnect ELECTRICAL_ENERGY: {{block(Wattage)}} used or generated by a component over an interval of time. Component: wind farm production meter (energy exported in the reporting interval)."
+   },
+   {
+    "name": "Meter/ElectricalEnergy.total",
+    "category": "SAMPLE",
+    "type": "ELECTRICAL_ENERGY",
+    "unit": "WATT_SECOND",
+    "datatype": "float",
+    "description": "MTConnect ELECTRICAL_ENERGY: {{block(Wattage)}} used or generated by a component over an interval of time. Component: wind farm production meter (energy exported, accumulated since the meter's reference date)."
+   },
+   {
+    "name": "Meter/PowerFactor",
+    "category": "SAMPLE",
+    "type": "POWER_FACTOR",
+    "unit": "PERCENT",
+    "datatype": "float",
+    "description": "MTConnect POWER_FACTOR: ratio of real power flowing to a load to the apparent power in that AC circuit. Component: wind farm production meter."
+   },
+   {
+    "name": "Meter/VoltAmpereReactive",
+    "category": "SAMPLE",
+    "type": "VOLT_AMPERE_REACTIVE",
+    "unit": "VOLT_AMPERE_REACTIVE",
+    "datatype": "float",
+    "description": "MTConnect VOLT_AMPERE_REACTIVE: reactive power in an AC electrical circuit (commonly referred to as VAR) in volt-ampere-reactive. Component: wind farm production meter."
+   },
+   {
+    "name": "Meter/VoltAmpere",
+    "category": "SAMPLE",
+    "type": "VOLT_AMPERE",
+    "unit": "VOLT_AMPERE",
+    "datatype": "float",
+    "description": "MTConnect VOLT_AMPERE: apparent power in an electrical circuit, equal to the product of root-mean-square (RMS) voltage and RMS current (commonly referred to as VA) in volt-ampere. Component: wind farm production meter."
+   },
+   {
+    "name": "PhaseA/VoltageAC",
+    "category": "SAMPLE",
+    "type": "VOLTAGE_AC",
+    "unit": "VOLT",
+    "datatype": "float",
+    "description": "MTConnect VOLTAGE_AC: electrical potential between two points in an electrical circuit in which the current periodically reverses direction. Component: wind farm production meter, phase A (L1)."
+   },
+   {
+    "name": "PhaseB/VoltageAC",
+    "category": "SAMPLE",
+    "type": "VOLTAGE_AC",
+    "unit": "VOLT",
+    "datatype": "float",
+    "description": "MTConnect VOLTAGE_AC: electrical potential between two points in an electrical circuit in which the current periodically reverses direction. Component: wind farm production meter, phase B (L2)."
+   },
+   {
+    "name": "Meter/VoltageAC",
+    "category": "SAMPLE",
+    "type": "VOLTAGE_AC",
+    "unit": "VOLT",
+    "datatype": "float",
+    "description": "MTConnect VOLTAGE_AC: electrical potential between two points in an electrical circuit in which the current periodically reverses direction. Component: wind farm production meter."
+   },
+   {
+    "name": "Meter/VoltageAC.max",
+    "category": "SAMPLE",
+    "type": "VOLTAGE_AC",
+    "unit": "VOLT",
+    "datatype": "float",
+    "description": "MTConnect VOLTAGE_AC: electrical potential between two points in an electrical circuit in which the current periodically reverses direction. Component: wind farm production meter.",
+    "statistic": "MAXIMUM"
+   },
+   {
+    "name": "PhaseA/AmperageAC",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: wind farm production meter, phase A (L1)."
+   },
+   {
+    "name": "PhaseC/AmperageAC",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: wind farm production meter, phase C (L3)."
+   },
+   {
+    "name": "Meter/AmperageAC.max",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: wind farm production meter.",
+    "statistic": "MAXIMUM"
+   },
+   {
+    "name": "Meter/Frequency",
+    "category": "SAMPLE",
+    "type": "FREQUENCY",
+    "unit": "HERTZ",
+    "datatype": "float",
+    "description": "MTConnect FREQUENCY: number of occurrences of a repeating event per unit time. Component: wind farm production meter (grid)."
+   },
+   {
+    "name": "Meter/Frequency.max",
+    "category": "SAMPLE",
+    "type": "FREQUENCY",
+    "unit": "HERTZ",
+    "datatype": "float",
+    "description": "MTConnect FREQUENCY: number of occurrences of a repeating event per unit time. Component: wind farm production meter (grid).",
+    "statistic": "MAXIMUM"
+   },
+   {
+    "name": "Meter/AccumulatedTime",
+    "category": "SAMPLE",
+    "type": "ACCUMULATED_TIME",
+    "unit": "SECOND",
+    "datatype": "float",
+    "description": "MTConnect ACCUMULATED_TIME: accumulated time for an activity or event. Component: wind farm (operation)."
+   },
+   {
+    "name": "Meter/AmperageDC",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_DC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_DC: electric current flowing in one direction only. Component: wind farm production meter."
+   }
+  ]
+ }
+}

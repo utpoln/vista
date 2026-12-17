@@ -1,0 +1,222 @@
+{
+ "pair_id": "C_test_20",
+ "dataset": "C",
+ "family": "furnace",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_20_source",
+  "role": "source",
+  "family": "furnace",
+  "description": "Synthetic furnace telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "CombustionAirFanP",
+    "datatype": "float",
+    "description": "combustion air fan absolute pressure reading",
+    "unit": "bar(a)",
+    "sample_values": [
+     8.38638,
+     4.10893,
+     6.63657
+    ]
+   },
+   {
+    "name": "IT-596",
+    "datatype": "float",
+    "description": "current, burner",
+    "unit": "mA",
+    "sample_values": [
+     27245.03354,
+     4860.64397,
+     27997.12993
+    ]
+   },
+   {
+    "name": "Burner voltage",
+    "datatype": "float",
+    "description": "voltage sensed at burner",
+    "unit": "volts",
+    "sample_values": [
+     393.29994,
+     417.30319,
+     380.76778
+    ]
+   },
+   {
+    "name": "SI-597",
+    "datatype": "float",
+    "description": "combustion chamber: feed rate reading",
+    "unit": "mm/s",
+    "sample_values": [
+     26.32355,
+     3.95706,
+     6.24443
+    ]
+   },
+   {
+    "name": "exhsta_fr_act",
+    "datatype": "float",
+    "description": "exhaust stack feed rate, actual",
+    "unit": "ipm",
+    "sample_values": [
+     106.42015,
+     28.59467,
+     69.08875
+    ]
+   },
+   {
+    "name": "machine_seq",
+    "datatype": "integer",
+    "description": "sequence counter of the machine, resets every shift",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "comair_press",
+    "datatype": "float",
+    "description": "combustion air fan pressure above ambient",
+    "unit": "psi(g)",
+    "sample_values": [
+     106.93824,
+     44.89904,
+     81.55931
+    ]
+   },
+   {
+    "name": "ts",
+    "datatype": "timestamp",
+    "description": "observation time reported by the PLC",
+    "sample_values": [
+     "2026-03-01T08:00:03",
+     "2026-03-01T08:01:02",
+     "2026-03-01T08:02:01"
+    ]
+   },
+   {
+    "name": "bur_flw [m³/h]",
+    "datatype": "float",
+    "description": "burner: volume flow reading",
+    "sample_values": [
+     70.19339,
+     55.58215,
+     5.39141
+    ]
+   },
+   {
+    "name": "exhsta_pwr [HP]",
+    "datatype": "float",
+    "description": "exhaust stack: power reading",
+    "sample_values": [
+     24.13246,
+     14.5378,
+     19.38799
+    ]
+   },
+   {
+    "name": "ExhaustStackFSp",
+    "datatype": "float",
+    "description": "exhaust stack feed rate demand in ipm",
+    "sample_values": [
+     106.29921,
+     28.34646,
+     68.50394
+    ]
+   },
+   {
+    "name": "ts_ingest",
+    "datatype": "timestamp",
+    "description": "time the historian received the value",
+    "sample_values": [
+     "2026-03-01T08:09:35",
+     "2026-03-01T08:06:20",
+     "2026-03-01T08:11:18"
+    ]
+   },
+   {
+    "name": "machine_uid",
+    "datatype": "string",
+    "description": "globally unique identifier (GUID) of the machine",
+    "sample_values": [
+     "2324d90d-8f93-4e96-ac89-25b1eaec2659",
+     "be78e763-8ce1-4aad-abc4-30092917601e",
+     "efb1ba03-16a9-4ee4-a156-e256cf92ec26"
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_20_target",
+  "role": "target",
+  "family": "furnace",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "ExhaustStack/PathFeedrate.actual",
+    "category": "SAMPLE",
+    "type": "PATH_FEEDRATE",
+    "unit": "MILLIMETER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect PATH_FEEDRATE: feedrate for the axes, or a single axis, associated with a {{block(Path)}} component. Component: exhaust stack. subType: ACTUAL.",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "Burner/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: burner."
+   },
+   {
+    "name": "CombustionChamber/PathFeedrate",
+    "category": "SAMPLE",
+    "type": "PATH_FEEDRATE",
+    "unit": "MILLIMETER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect PATH_FEEDRATE: feedrate for the axes, or a single axis, associated with a {{block(Path)}} component. Component: combustion chamber."
+   },
+   {
+    "name": "CombustionAirFan/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: combustion air fan."
+   },
+   {
+    "name": "Furnace/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: furnace."
+   },
+   {
+    "name": "Machine/DeviceUuid",
+    "category": "EVENT",
+    "type": "DEVICE_UUID",
+    "datatype": "string",
+    "description": "MTConnect DEVICE_UUID: identifier of another piece of equipment that is temporarily associated with a component of this piece of equipment to perform a particular function. Component: machine."
+   },
+   {
+    "name": "ExhaustStack/ElectricalEnergy",
+    "category": "SAMPLE",
+    "type": "ELECTRICAL_ENERGY",
+    "unit": "WATT_SECOND",
+    "datatype": "float",
+    "description": "MTConnect ELECTRICAL_ENERGY: {{block(Wattage)}} used or generated by a component over an interval of time. Component: exhaust stack."
+   },
+   {
+    "name": "Burner/VoltageAc",
+    "category": "SAMPLE",
+    "type": "VOLTAGE_AC",
+    "unit": "VOLT",
+    "datatype": "float",
+    "description": "MTConnect VOLTAGE_AC: electrical potential between two points in an electrical circuit in which the current periodically reverses direction. Component: burner."
+   }
+  ]
+ }
+}

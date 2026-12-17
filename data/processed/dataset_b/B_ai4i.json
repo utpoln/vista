@@ -1,0 +1,248 @@
+{
+ "pair_id": "B_ai4i",
+ "dataset": "B",
+ "family": "ai4i",
+ "split": "dev",
+ "source": {
+  "schema_id": "B_ai4i_source",
+  "role": "source",
+  "family": "ai4i",
+  "description": "AI4I 2020 Predictive Maintenance Dataset (UCI id 601): synthetic dataset that reflects real predictive maintenance data of a milling machine; 10 000 data points.",
+  "attributes": [
+   {
+    "name": "UID",
+    "datatype": "integer",
+    "description": "unique identifier ranging from 1 to 10000",
+    "sample_values": [
+     1,
+     2,
+     3
+    ],
+    "extra": {
+     "column": "UID"
+    }
+   },
+   {
+    "name": "Product ID",
+    "datatype": "string",
+    "description": "consisting of a letter L, M, or H for low (50% of all products), medium (30%) and high (20%) as product quality variants and a variant-specific serial number",
+    "sample_values": [
+     "M14860",
+     "L47181",
+     "L47182"
+    ],
+    "extra": {
+     "column": "Product ID"
+    }
+   },
+   {
+    "name": "Type",
+    "datatype": "string",
+    "description": "product quality variant (L, M or H)",
+    "sample_values": [
+     "M",
+     "L",
+     "L"
+    ],
+    "extra": {
+     "column": "Type"
+    }
+   },
+   {
+    "name": "Air temperature",
+    "datatype": "float",
+    "unit": "K",
+    "description": "generated using a random walk process later normalized to a standard deviation of 2 K around 300 K",
+    "sample_values": [
+     298.1,
+     298.2,
+     298.1
+    ],
+    "extra": {
+     "column": "Air temperature"
+    }
+   },
+   {
+    "name": "Process temperature",
+    "datatype": "float",
+    "unit": "K",
+    "description": "generated using a random walk process normalized to a standard deviation of 1 K, added to the air temperature plus 10 K",
+    "sample_values": [
+     308.6,
+     308.7,
+     308.5
+    ],
+    "extra": {
+     "column": "Process temperature"
+    }
+   },
+   {
+    "name": "Rotational speed",
+    "datatype": "integer",
+    "unit": "rpm",
+    "description": "calculated from a power of 2860 W, overlaid with a normally distributed noise",
+    "sample_values": [
+     1551,
+     1408,
+     1498
+    ],
+    "extra": {
+     "column": "Rotational speed"
+    }
+   },
+   {
+    "name": "Torque",
+    "datatype": "float",
+    "unit": "Nm",
+    "description": "torque values are normally distributed around 40 Nm with a sigma of 10 Nm and no negative values",
+    "sample_values": [
+     42.8,
+     46.3,
+     49.4
+    ],
+    "extra": {
+     "column": "Torque"
+    }
+   },
+   {
+    "name": "Tool wear",
+    "datatype": "integer",
+    "unit": "min",
+    "description": "The quality variants H/M/L add 5/3/2 minutes of tool wear to the used tool in the process",
+    "sample_values": [
+     0,
+     3,
+     5
+    ],
+    "extra": {
+     "column": "Tool wear"
+    }
+   },
+   {
+    "name": "Machine failure",
+    "datatype": "integer",
+    "description": "label that indicates whether the machine has failed in this particular datapoint for any of the failure modes",
+    "sample_values": [
+     0,
+     0,
+     0
+    ],
+    "extra": {
+     "column": "Machine failure"
+    }
+   },
+   {
+    "name": "TWF",
+    "datatype": "integer",
+    "description": "tool wear failure",
+    "sample_values": [
+     0,
+     0,
+     0
+    ],
+    "extra": {
+     "column": "TWF"
+    }
+   },
+   {
+    "name": "HDF",
+    "datatype": "integer",
+    "description": "heat dissipation failure",
+    "sample_values": [
+     0,
+     0,
+     0
+    ],
+    "extra": {
+     "column": "HDF"
+    }
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "B_ai4i_target",
+  "role": "target",
+  "family": "ai4i",
+  "description": "MTConnect 2.7 device information model (researcher-constructed selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "Environment/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: Environment (ambient air around the machine)."
+   },
+   {
+    "name": "Process/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: Process zone of the machining operation."
+   },
+   {
+    "name": "Spindle/RotaryVelocity",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: Spindle. subType: ACTUAL.",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "Spindle/Torque",
+    "category": "SAMPLE",
+    "type": "TORQUE",
+    "unit": "NEWTON_METER",
+    "datatype": "float",
+    "description": "MTConnect TORQUE: turning force exerted on an object or by an object. Component: Spindle."
+   },
+   {
+    "name": "Tool/AccumulatedTime",
+    "category": "SAMPLE",
+    "type": "ACCUMULATED_TIME",
+    "unit": "SECOND",
+    "datatype": "float",
+    "description": "MTConnect ACCUMULATED_TIME: accumulated time for an activity or event. Component: Cutting tool (accumulated cutting time of the tool in use)."
+   },
+   {
+    "name": "Part/PartUniqueId",
+    "category": "EVENT",
+    "type": "PART_UNIQUE_ID",
+    "datatype": "string",
+    "description": "MTConnect PART_UNIQUE_ID: identifier given to a distinguishable, individual part. Component: Part being produced. subType: SERIAL_NUMBER.",
+    "subtype": "SERIAL_NUMBER"
+   },
+   {
+    "name": "Part/PartKindId",
+    "category": "EVENT",
+    "type": "PART_KIND_ID",
+    "datatype": "string",
+    "description": "MTConnect PART_KIND_ID: identifier given to link the individual occurrence to a class of parts, typically distinguished by a particular part design. Component: Part being produced."
+   },
+   {
+    "name": "Device/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: Machine."
+   },
+   {
+    "name": "Spindle/Wattage",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: Spindle drive."
+   },
+   {
+    "name": "Device/DeviceUuid",
+    "category": "EVENT",
+    "type": "DEVICE_UUID",
+    "datatype": "string",
+    "description": "MTConnect DEVICE_UUID: identifier of another piece of equipment that is temporarily associated with a component of this piece of equipment to perform a particular function. Component: Machine."
+   }
+  ]
+ }
+}

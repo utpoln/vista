@@ -1,0 +1,226 @@
+{
+ "pair_id": "C_test_32",
+ "dataset": "C",
+ "family": "packaging_line",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_32_source",
+  "role": "source",
+  "family": "packaging_line",
+  "description": "Synthetic packaging line telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "KQ-574",
+    "datatype": "float",
+    "description": "operating time, film unwinder",
+    "unit": "hrs",
+    "sample_values": [
+     358.86463,
+     965.05522,
+     644.13168
+    ]
+   },
+   {
+    "name": "filunw_fr_act",
+    "datatype": "float",
+    "description": "physical feed rate of film unwinder",
+    "unit": "ipm",
+    "sample_values": [
+     89.70437,
+     113.33738,
+     19.92371
+    ]
+   },
+   {
+    "name": "ZT-572",
+    "datatype": "float",
+    "description": "position sensed at heat sealer",
+    "unit": "inch",
+    "sample_values": [
+     13.68635,
+     4.77419,
+     9.45598
+    ]
+   },
+   {
+    "name": "con_pos",
+    "datatype": "float",
+    "description": "conveyor: position reading in µm",
+    "sample_values": [
+     428655.07373,
+     355132.06037,
+     471316.42944
+    ]
+   },
+   {
+    "name": "FT-569",
+    "datatype": "float",
+    "description": "volume flow sensed at main drive",
+    "sample_values": [
+     466.1331,
+     112.93072,
+     477.90053
+    ]
+   },
+   {
+    "name": "JT-570",
+    "datatype": "float",
+    "description": "power, film unwinder in KW",
+    "sample_values": [
+     20.40615,
+     41.36992,
+     13.02483
+    ]
+   },
+   {
+    "name": "filunw_fr_sp",
+    "datatype": "float",
+    "description": "film unwinder feed rate demand",
+    "unit": "ipm",
+    "sample_values": [
+     89.76378,
+     111.02362,
+     18.89764
+    ]
+   },
+   {
+    "name": "asset_seq",
+    "datatype": "integer",
+    "description": "local asset number on this line",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "JT-571",
+    "datatype": "float",
+    "description": "100-point power trace per cycle at conveyor",
+    "structure": "array[100]",
+    "unit": "HP",
+    "sample_values": [
+     [
+      62.28073,
+      62.69146,
+      62.41292,
+      62.65,
+      62.50239,
+      63.05041
+     ],
+     [
+      61.64714,
+      62.94628,
+      63.25301,
+      61.71071,
+      64.36057,
+      63.27004
+     ]
+    ]
+   },
+   {
+    "name": "con_tmp [degrees Fahrenheit]",
+    "datatype": "float",
+    "description": "temperature, conveyor",
+    "sample_values": [
+     78.31906,
+     123.32964,
+     163.2873
+    ]
+   },
+   {
+    "name": "asset_uid",
+    "datatype": "string",
+    "description": "globally unique identifier (GUID) of the asset",
+    "sample_values": [
+     "1601ed58-276c-4520-a0ae-e8fae4ddd684",
+     "a34d0bbe-71ad-4f88-aba9-505b23f65ff3",
+     "33226220-2d6d-4b38-a053-a928c27f2089"
+    ]
+   },
+   {
+    "name": "MT-573",
+    "datatype": "float",
+    "description": "heat sealer: relative humidity reading in %RH",
+    "sample_values": [
+     47.84323,
+     79.80635,
+     57.24811
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_32_target",
+  "role": "target",
+  "family": "packaging_line",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "Conveyor/Wattage",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: conveyor."
+   },
+   {
+    "name": "HeatSealer/Wattage",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: heat sealer."
+   },
+   {
+    "name": "HeatSealer/PathFeedrate",
+    "category": "SAMPLE",
+    "type": "PATH_FEEDRATE",
+    "unit": "MILLIMETER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect PATH_FEEDRATE: feedrate for the axes, or a single axis, associated with a {{block(Path)}} component. Component: heat sealer."
+   },
+   {
+    "name": "FilmUnwinder/Wattage",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: film unwinder."
+   },
+   {
+    "name": "MainDrive/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: main drive."
+   },
+   {
+    "name": "Conveyor/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: conveyor."
+   },
+   {
+    "name": "FilmUnwinder/PathFeedrate.actual",
+    "category": "SAMPLE",
+    "type": "PATH_FEEDRATE",
+    "unit": "MILLIMETER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect PATH_FEEDRATE: feedrate for the axes, or a single axis, associated with a {{block(Path)}} component. Component: film unwinder. subType: ACTUAL.",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "Asset/DeviceUuid",
+    "category": "EVENT",
+    "type": "DEVICE_UUID",
+    "datatype": "string",
+    "description": "MTConnect DEVICE_UUID: identifier of another piece of equipment that is temporarily associated with a component of this piece of equipment to perform a particular function. Component: asset."
+   }
+  ]
+ }
+}

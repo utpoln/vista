@@ -1,0 +1,216 @@
+{
+ "pair_id": "C_test_07",
+ "dataset": "C",
+ "family": "packaging_line",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_07_source",
+  "role": "source",
+  "family": "packaging_line",
+  "description": "Synthetic packaging line telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "con_pres",
+    "datatype": "float",
+    "description": "conveyor pressure above ambient",
+    "unit": "psi(g)",
+    "sample_values": [
+     106.52097,
+     43.89554,
+     62.87158
+    ]
+   },
+   {
+    "name": "filunw_feed_sp",
+    "datatype": "float",
+    "description": "requested feed rate, film unwinder",
+    "unit": "m/min",
+    "sample_values": [
+     0.36,
+     1.92,
+     2.22
+    ]
+   },
+   {
+    "name": "IT-868",
+    "datatype": "float",
+    "description": "current, film unwinder",
+    "unit": "mA",
+    "sample_values": [
+     3894.37888,
+     37266.18253,
+     28090.86322
+    ]
+   },
+   {
+    "name": "con_enrg",
+    "datatype": "float",
+    "description": "conveyor: energy consumption reading in MWh",
+    "sample_values": [
+     0.02143,
+     0.02232,
+     0.01099
+    ]
+   },
+   {
+    "name": "JT-869",
+    "datatype": "float",
+    "description": "power, conveyor in MW",
+    "sample_values": [
+     0.04628,
+     0.01621,
+     0.04318
+    ]
+   },
+   {
+    "name": "MainDriveTemp",
+    "datatype": "float",
+    "description": "temperature, main drive in F",
+    "sample_values": [
+     101.32312,
+     111.49681,
+     98.50661
+    ]
+   },
+   {
+    "name": "ts_ingest",
+    "datatype": "timestamp",
+    "description": "time the historian received the value",
+    "sample_values": [
+     "2026-03-01T08:07:21",
+     "2026-03-01T08:09:06",
+     "2026-03-01T08:05:09"
+    ]
+   },
+   {
+    "name": "IT-866",
+    "datatype": "float",
+    "description": "100-point current trace per cycle at heat sealer in A",
+    "structure": "array[100]",
+    "sample_values": [
+     [
+      31.37322,
+      31.29481,
+      31.22035,
+      31.72215,
+      31.51302,
+      31.56241
+     ],
+     [
+      9.53182,
+      9.4955,
+      9.45513,
+      9.62085,
+      9.60629,
+      9.94055
+     ]
+    ]
+   },
+   {
+    "name": "timestamp",
+    "datatype": "timestamp",
+    "description": "timestamp when the value was sampled by the sensor",
+    "sample_values": [
+     "2026-03-01T08:00:04",
+     "2026-03-01T08:01:04",
+     "2026-03-01T08:02:02"
+    ]
+   },
+   {
+    "name": "SI-867A",
+    "datatype": "float",
+    "description": "film unwinder feed rate, actual",
+    "unit": "m/min",
+    "sample_values": [
+     0.35947,
+     1.8875,
+     2.22499
+    ]
+   },
+   {
+    "name": "MainDriveQ",
+    "datatype": "float",
+    "description": "main drive: volume flow reading",
+    "sample_values": [
+     838.56294,
+     127.03624,
+     999.68204
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_07_target",
+  "role": "target",
+  "family": "packaging_line",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "HeatSealer/AmperageAc.average",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: heat sealer. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Conveyor/PressureAbsolute",
+    "category": "SAMPLE",
+    "type": "PRESSURE_ABSOLUTE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE_ABSOLUTE: force per unit area measured relative to a vacuum. Component: conveyor."
+   },
+   {
+    "name": "MainDrive/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: main drive."
+   },
+   {
+    "name": "FilmUnwinder/PathFeedrate.actual",
+    "category": "SAMPLE",
+    "type": "PATH_FEEDRATE",
+    "unit": "MILLIMETER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect PATH_FEEDRATE: feedrate for the axes, or a single axis, associated with a {{block(Path)}} component. Component: film unwinder. subType: ACTUAL.",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "MainDrive/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: main drive."
+   },
+   {
+    "name": "PackagingLine/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: packaging line."
+   },
+   {
+    "name": "FilmUnwinder/AmperageAc",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: film unwinder."
+   },
+   {
+    "name": "FilmUnwinder/AccumulatedTime",
+    "category": "SAMPLE",
+    "type": "ACCUMULATED_TIME",
+    "unit": "SECOND",
+    "datatype": "float",
+    "description": "MTConnect ACCUMULATED_TIME: accumulated time for an activity or event. Component: film unwinder."
+   }
+  ]
+ }
+}

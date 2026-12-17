@@ -1,0 +1,9 @@
+pair_id,family,split,n_source,n_target,n_instances
+B_ai4i,ai4i,dev,11,10,25
+B_hydraulic,hydraulic,dev,11,6,17
+B_ccpp,ccpp,test,5,8,25
+B_gasturbine,gasturbine,test,12,10,25
+B_naval,naval,test,18,9,25
+B_metropt3,metropt3,test,14,9,25
+B_steel,steel,test,11,6,25
+B_cmapss,cmapss,test,24,12,25

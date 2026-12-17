@@ -1,0 +1,198 @@
+{
+ "pair_id": "C_test_09",
+ "dataset": "C",
+ "family": "extruder",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_09_source",
+  "role": "source",
+  "family": "extruder",
+  "description": "Synthetic extruder telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "KQ-314",
+    "datatype": "float",
+    "description": "operating time sensed at extruder barrel zone 1 in hrs",
+    "sample_values": [
+     609.3307,
+     453.26522,
+     675.92056
+    ]
+   },
+   {
+    "name": "WorkpieceSN",
+    "datatype": "string",
+    "description": "serial no. of the workpiece",
+    "sample_values": [
+     "SN-_09-73630",
+     "SN-_09-98581",
+     "SN-_09-56832"
+    ]
+   },
+   {
+    "name": "TT-313",
+    "datatype": "float",
+    "description": "temperature, melt pump in Kelvin",
+    "sample_values": [
+     328.61897,
+     324.14544,
+     339.99418
+    ]
+   },
+   {
+    "name": "diehea_t",
+    "datatype": "float",
+    "description": "temperature sensed at die head",
+    "unit": "F",
+    "sample_values": [
+     125.1403,
+     187.40855,
+     168.46912
+    ]
+   },
+   {
+    "name": "FT-318",
+    "datatype": "float",
+    "description": "extruder barrel zone 1: volume flow reading in lpm",
+    "sample_values": [
+     1035.45307,
+     516.45756,
+     371.71506
+    ]
+   },
+   {
+    "name": "PT-317",
+    "datatype": "float",
+    "description": "melt pump pressure above ambient in kgf/cm2",
+    "sample_values": [
+     3.56575,
+     2.25375,
+     2.36994
+    ]
+   },
+   {
+    "name": "workpiece_seq",
+    "datatype": "integer",
+    "description": "sequence counter of the workpiece, resets every shift",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "ZT-315",
+    "datatype": "float",
+    "description": "position, die head",
+    "sample_values": [
+     46.89321,
+     14.20614,
+     3.3457
+    ]
+   },
+   {
+    "name": "PT-312",
+    "datatype": "float",
+    "description": "melt pump pressure above ambient",
+    "unit": "kPa(g)",
+    "sample_values": [
+     349.68109,
+     221.0173,
+     232.41186
+    ]
+   },
+   {
+    "name": "received_at",
+    "datatype": "timestamp",
+    "description": "time the historian received the value",
+    "sample_values": [
+     "2026-03-01T08:07:13",
+     "2026-03-01T08:07:45",
+     "2026-03-01T08:11:52"
+    ]
+   },
+   {
+    "name": "WI-316",
+    "datatype": "float",
+    "description": "die head: load reading",
+    "unit": "%",
+    "sample_values": [
+     67.55611,
+     74.32601,
+     87.67119
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_09_target",
+  "role": "target",
+  "family": "extruder",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "MeltPump/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: melt pump."
+   },
+   {
+    "name": "Workpiece/PartUniqueId",
+    "category": "EVENT",
+    "type": "PART_UNIQUE_ID",
+    "datatype": "string",
+    "description": "MTConnect PART_UNIQUE_ID: identifier given to a distinguishable, individual part. Component: workpiece."
+   },
+   {
+    "name": "DieHead/Position",
+    "category": "SAMPLE",
+    "type": "POSITION",
+    "unit": "MILLIMETER",
+    "datatype": "float",
+    "description": "MTConnect POSITION: point along an axis in a {{term(cartesian coordinate system)}}. Component: die head."
+   },
+   {
+    "name": "Extruder/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: extruder."
+   },
+   {
+    "name": "ExtruderBarrelZone1/AccumulatedTime",
+    "category": "SAMPLE",
+    "type": "ACCUMULATED_TIME",
+    "unit": "SECOND",
+    "datatype": "float",
+    "description": "MTConnect ACCUMULATED_TIME: accumulated time for an activity or event. Component: extruder barrel zone 1."
+   },
+   {
+    "name": "DieHead/Load",
+    "category": "SAMPLE",
+    "type": "LOAD",
+    "unit": "PERCENT",
+    "datatype": "float",
+    "description": "MTConnect LOAD: actual versus the standard rating of a piece of equipment. Component: die head."
+   },
+   {
+    "name": "MeltPump/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: melt pump."
+   },
+   {
+    "name": "DieHead/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: die head."
+   }
+  ]
+ }
+}

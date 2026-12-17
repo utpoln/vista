@@ -1,0 +1,404 @@
+{
+ "pair_id": "A_chembl",
+ "dataset": "A",
+ "family": "chembl",
+ "split": "test",
+ "source": {
+  "schema_id": "A_chembl_source",
+  "role": "source",
+  "family": "chembl",
+  "description": null,
+  "attributes": [
+   {
+    "name": "assay_id",
+    "datatype": "float",
+    "sample_values": [
+     1.0,
+     2.0,
+     3.0
+    ]
+   },
+   {
+    "name": "doc_id",
+    "datatype": "float",
+    "sample_values": [
+     11087.0,
+     684.0,
+     15453.0
+    ]
+   },
+   {
+    "name": "description",
+    "datatype": "string",
+    "sample_values": [
+     "The compound was tested for the in vitro inhibition of plate",
+     "Compound was evaluated for its ability to mobilize calcium i",
+     "Binding affinity against A2 adenosine receptor in bovine str"
+    ]
+   },
+   {
+    "name": "assay_type",
+    "datatype": "string",
+    "sample_values": [
+     "B",
+     "F",
+     "B"
+    ]
+   },
+   {
+    "name": "assay_test_type",
+    "datatype": "string",
+    "sample_values": [
+     "In vivo",
+     "In vivo",
+     "In vivo"
+    ]
+   },
+   {
+    "name": "assay_category",
+    "datatype": "float",
+    "sample_values": []
+   },
+   {
+    "name": "assay_organism",
+    "datatype": "string",
+    "sample_values": [
+     "Bos taurus",
+     "Homo sapiens",
+     "Homo sapiens"
+    ]
+   },
+   {
+    "name": "assay_tax_id",
+    "datatype": "float",
+    "sample_values": [
+     9913.0,
+     9606.0,
+     9606.0
+    ]
+   },
+   {
+    "name": "assay_strain",
+    "datatype": "float",
+    "sample_values": []
+   },
+   {
+    "name": "assay_tissue",
+    "datatype": "string",
+    "sample_values": [
+     "Liver",
+     "Liver",
+     "Liver"
+    ]
+   },
+   {
+    "name": "assay_cell_type",
+    "datatype": "string",
+    "sample_values": [
+     "143B",
+     "143B",
+     "143B"
+    ]
+   },
+   {
+    "name": "assay_subcellular_fraction",
+    "datatype": "string",
+    "sample_values": [
+     "Membranes",
+     "Microsomes",
+     "Microsomes"
+    ]
+   },
+   {
+    "name": "tid",
+    "datatype": "float",
+    "sample_values": [
+     12052.0,
+     22226.0,
+     22226.0
+    ]
+   },
+   {
+    "name": "relationship_type",
+    "datatype": "string",
+    "sample_values": [
+     "H",
+     "U",
+     "U"
+    ]
+   },
+   {
+    "name": "confidence_score",
+    "datatype": "float",
+    "sample_values": [
+     8.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "name": "curated_by",
+    "datatype": "string",
+    "sample_values": [
+     "Autocuration",
+     "Autocuration",
+     "Autocuration"
+    ]
+   },
+   {
+    "name": "src_id",
+    "datatype": "float",
+    "sample_values": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "name": "src_assay_id",
+    "datatype": "float",
+    "sample_values": []
+   },
+   {
+    "name": "chembl_id",
+    "datatype": "string",
+    "sample_values": [
+     "CHEMBL615117",
+     "CHEMBL615118",
+     "CHEMBL615119"
+    ]
+   },
+   {
+    "name": "cell_id",
+    "datatype": "float",
+    "sample_values": [
+     163.0,
+     163.0,
+     163.0
+    ]
+   },
+   {
+    "name": "bao_format",
+    "datatype": "string",
+    "sample_values": [
+     "BAO_0000019",
+     "BAO_0000219",
+     "BAO_0000019"
+    ]
+   },
+   {
+    "name": "tissue_id",
+    "datatype": "float",
+    "sample_values": [
+     2107.0,
+     2107.0,
+     2107.0
+    ]
+   },
+   {
+    "name": "variant_id",
+    "datatype": "float",
+    "sample_values": []
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "A_chembl_target",
+  "role": "target",
+  "family": "chembl",
+  "description": null,
+  "attributes": [
+   {
+    "name": "ss_d",
+    "datatype": "integer",
+    "sample_values": [
+     7524,
+     7525,
+     7526
+    ]
+   },
+   {
+    "name": "dc_d",
+    "datatype": "integer",
+    "sample_values": [
+     9866,
+     9866,
+     9866
+    ]
+   },
+   {
+    "name": "dscrptn",
+    "datatype": "string",
+    "sample_values": [
+     "Biodistribution in normal rat kidney in the presence of 0.00",
+     "Biodistribution in normal rat kidney in the presence of 0.01",
+     "Biodistribution in normal rat kidney in the presence of NAC "
+    ]
+   },
+   {
+    "name": "ss_tp",
+    "datatype": "string",
+    "sample_values": [
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   {
+    "name": "ss_tst_tp",
+    "datatype": "string",
+    "sample_values": [
+     "In vivo",
+     "In vivo",
+     "In vivo"
+    ]
+   },
+   {
+    "name": "ss_ctgr",
+    "datatype": "float",
+    "sample_values": []
+   },
+   {
+    "name": "ss_rgnsm",
+    "datatype": "string",
+    "sample_values": [
+     "Rattus norvegicus",
+     "Rattus norvegicus",
+     "Rattus norvegicus"
+    ]
+   },
+   {
+    "name": "ss_tx_d",
+    "datatype": "float",
+    "sample_values": [
+     10116.0,
+     10116.0,
+     10116.0
+    ]
+   },
+   {
+    "name": "ss_strn",
+    "datatype": "string",
+    "sample_values": [
+     "Sprague-Dawley"
+    ]
+   },
+   {
+    "name": "ss_tss",
+    "datatype": "string",
+    "sample_values": [
+     "Kidney",
+     "Kidney",
+     "Kidney"
+    ]
+   },
+   {
+    "name": "ss_cll_tp",
+    "datatype": "string",
+    "sample_values": [
+     "Hepatocyte",
+     "Hepatocyte"
+    ]
+   },
+   {
+    "name": "ss_sbclllr_frctn",
+    "datatype": "string",
+    "sample_values": [
+     "Microsomes",
+     "Microsomes",
+     "Microsomes"
+    ]
+   },
+   {
+    "name": "td",
+    "datatype": "integer",
+    "sample_values": [
+     50597,
+     50597,
+     50597
+    ]
+   },
+   {
+    "name": "rltnshp_tp",
+    "datatype": "string",
+    "sample_values": [
+     "N",
+     "N",
+     "N"
+    ]
+   },
+   {
+    "name": "cnfdnc_scr",
+    "datatype": "integer",
+    "sample_values": [
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "name": "crtd_b",
+    "datatype": "string",
+    "sample_values": [
+     "Intermediate",
+     "Intermediate",
+     "Intermediate"
+    ]
+   },
+   {
+    "name": "src_d",
+    "datatype": "integer",
+    "sample_values": [
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "name": "src_ss_d",
+    "datatype": "float",
+    "sample_values": []
+   },
+   {
+    "name": "chmbl_d",
+    "datatype": "string",
+    "sample_values": [
+     "CHEMBL618647",
+     "CHEMBL618648",
+     "CHEMBL618649"
+    ]
+   },
+   {
+    "name": "cll_d",
+    "datatype": "float",
+    "sample_values": [
+     401.0,
+     401.0
+    ]
+   },
+   {
+    "name": "b_frmt",
+    "datatype": "string",
+    "sample_values": [
+     "BAO_0000218",
+     "BAO_0000218",
+     "BAO_0000218"
+    ]
+   },
+   {
+    "name": "tss_d",
+    "datatype": "float",
+    "sample_values": [
+     2113.0,
+     2113.0,
+     2113.0
+    ]
+   },
+   {
+    "name": "vrnt_d",
+    "datatype": "float",
+    "sample_values": []
+   }
+  ]
+ }
+}

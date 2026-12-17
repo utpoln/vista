@@ -1,0 +1,237 @@
+{
+ "pair_id": "C_test_19",
+ "dataset": "C",
+ "family": "extruder",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_19_source",
+  "role": "source",
+  "family": "extruder",
+  "description": "Synthetic extruder telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "t_meas",
+    "datatype": "timestamp",
+    "description": "observation time reported by the PLC",
+    "sample_values": [
+     "2026-03-01T08:00:03",
+     "2026-03-01T08:01:01",
+     "2026-03-01T08:02:03"
+    ]
+   },
+   {
+    "name": "diehea_wt",
+    "datatype": "float",
+    "description": "mass sensed at die head in g",
+    "sample_values": [
+     22391.99203,
+     84465.32733,
+     72038.43195
+    ]
+   },
+   {
+    "name": "PartSN",
+    "datatype": "string",
+    "description": "serial no. of the part",
+    "sample_values": [
+     "SN-_19-83582",
+     "SN-_19-39387",
+     "SN-_19-51682"
+    ]
+   },
+   {
+    "name": "MeltPumpTmp",
+    "datatype": "float",
+    "description": "melt pump: temperature reading",
+    "unit": "deg F",
+    "sample_values": [
+     139.02768,
+     178.03312,
+     83.74169
+    ]
+   },
+   {
+    "name": "DieHeadTmp",
+    "datatype": "float",
+    "description": "20-point temperature trace per cycle at die head",
+    "structure": "array[20]",
+    "unit": "Kelvin",
+    "sample_values": [
+     [
+      343.33804,
+      344.51393,
+      345.6351,
+      344.69329,
+      345.55735,
+      346.42533
+     ],
+     [
+      307.37625,
+      307.35641,
+      308.0729,
+      308.35225,
+      308.63407,
+      308.95739
+     ]
+    ]
+   },
+   {
+    "name": "scrdri_flw_avg",
+    "datatype": "float",
+    "description": "volume flow at screw drive motor, averaged per 10 s window",
+    "unit": "gpm",
+    "sample_values": [
+     271.04388,
+     122.21156,
+     25.02417
+    ]
+   },
+   {
+    "name": "Die head energy consumption",
+    "datatype": "float",
+    "description": "die head: energy consumption reading",
+    "unit": "kW·h",
+    "sample_values": [
+     15.64608,
+     17.57732,
+     10.99572
+    ]
+   },
+   {
+    "name": "part_no",
+    "datatype": "integer",
+    "description": "local part number on this line",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "Screw drive motor volume flow max",
+    "datatype": "float",
+    "description": "highest volume flow at screw drive motor within the logging interval",
+    "unit": "gpm",
+    "sample_values": [
+     300.04359,
+     131.01558,
+     27.77552
+    ]
+   },
+   {
+    "name": "WT-794",
+    "datatype": "float",
+    "description": "torque sensed at die head",
+    "sample_values": [
+     131.28545,
+     97.36857,
+     181.99159
+    ]
+   },
+   {
+    "name": "Die head pressure",
+    "datatype": "float",
+    "description": "die head pressure above ambient",
+    "unit": "kgf/cm2",
+    "sample_values": [
+     6.19959,
+     2.74919,
+     7.30136
+    ]
+   },
+   {
+    "name": "load_ts",
+    "datatype": "timestamp",
+    "description": "server-side processing timestamp (ETL load)",
+    "sample_values": [
+     "2026-03-01T08:05:56",
+     "2026-03-01T08:03:40",
+     "2026-03-01T08:08:09"
+    ]
+   },
+   {
+    "name": "MT-795",
+    "datatype": "float",
+    "description": "relative humidity sensed at die head",
+    "unit": "% r.h.",
+    "sample_values": [
+     51.49058,
+     60.26632,
+     62.95875
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_19_target",
+  "role": "target",
+  "family": "extruder",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "DieHead/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: die head."
+   },
+   {
+    "name": "MeltPump/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: melt pump."
+   },
+   {
+    "name": "ScrewDriveMotor/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: screw drive motor."
+   },
+   {
+    "name": "DieHead/Temperature.average",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: die head. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "ScrewDriveMotor/Position",
+    "category": "SAMPLE",
+    "type": "POSITION",
+    "unit": "MILLIMETER",
+    "datatype": "float",
+    "description": "MTConnect POSITION: point along an axis in a {{term(cartesian coordinate system)}}. Component: screw drive motor."
+   },
+   {
+    "name": "DieHead/Torque",
+    "category": "SAMPLE",
+    "type": "TORQUE",
+    "unit": "NEWTON_METER",
+    "datatype": "float",
+    "description": "MTConnect TORQUE: turning force exerted on an object or by an object. Component: die head."
+   },
+   {
+    "name": "Part/PartUniqueId",
+    "category": "EVENT",
+    "type": "PART_UNIQUE_ID",
+    "datatype": "string",
+    "description": "MTConnect PART_UNIQUE_ID: identifier given to a distinguishable, individual part. Component: part."
+   },
+   {
+    "name": "Extruder/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: extruder."
+   }
+  ]
+ }
+}

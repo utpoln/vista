@@ -1,0 +1,348 @@
+{
+ "pair_id": "B_naval",
+ "dataset": "B",
+ "family": "naval",
+ "split": "test",
+ "source": {
+  "schema_id": "B_naval_source",
+  "role": "source",
+  "family": "naval",
+  "description": "Condition Based Maintenance of Naval Propulsion Plants (UCI id 316): numerical simulator of a frigate gas-turbine propulsion plant; 16-feature vector containing the GT measures at steady state.",
+  "attributes": [
+   {
+    "name": "lp",
+    "datatype": "float",
+    "unit": "[ ]",
+    "description": "Lever position (lp) - gas turbine measure at steady state",
+    "sample_values": [
+     1.138,
+     2.088,
+     3.144
+    ],
+    "extra": {
+     "column": "lp"
+    }
+   },
+   {
+    "name": "v",
+    "datatype": "float",
+    "unit": "knots",
+    "description": "Ship speed (v) - gas turbine measure at steady state",
+    "sample_values": [
+     3.0,
+     6.0,
+     9.0
+    ],
+    "extra": {
+     "column": "v"
+    }
+   },
+   {
+    "name": "GTT",
+    "datatype": "float",
+    "unit": "kN m",
+    "description": "Gas Turbine shaft torque (GTT) - gas turbine measure at steady state",
+    "sample_values": [
+     289.964,
+     6960.18,
+     8379.229
+    ],
+    "extra": {
+     "column": "GTT"
+    }
+   },
+   {
+    "name": "GTn",
+    "datatype": "float",
+    "unit": "rpm",
+    "description": "Gas Turbine rate of revolutions (GTn) - gas turbine measure at steady state",
+    "sample_values": [
+     1349.489,
+     1376.166,
+     1386.757
+    ],
+    "extra": {
+     "column": "GTn"
+    }
+   },
+   {
+    "name": "GGn",
+    "datatype": "float",
+    "unit": "rpm",
+    "description": "Gas Generator rate of revolutions (GGn) - gas turbine measure at steady state",
+    "sample_values": [
+     6677.38,
+     6828.469,
+     7111.811
+    ],
+    "extra": {
+     "column": "GGn"
+    }
+   },
+   {
+    "name": "Ts",
+    "datatype": "float",
+    "unit": "kN",
+    "description": "Starboard Propeller Torque (Ts) - gas turbine measure at steady state",
+    "sample_values": [
+     7.584,
+     28.204,
+     60.358
+    ],
+    "extra": {
+     "column": "Ts"
+    }
+   },
+   {
+    "name": "Tp",
+    "datatype": "float",
+    "unit": "kN",
+    "description": "Port Propeller Torque (Tp) - gas turbine measure at steady state",
+    "sample_values": [
+     7.584,
+     28.204,
+     60.358
+    ],
+    "extra": {
+     "column": "Tp"
+    }
+   },
+   {
+    "name": "T48",
+    "datatype": "float",
+    "unit": "C",
+    "description": "HP Turbine exit temperature (T48) - gas turbine measure at steady state",
+    "sample_values": [
+     464.006,
+     635.401,
+     606.002
+    ],
+    "extra": {
+     "column": "T48"
+    }
+   },
+   {
+    "name": "T1",
+    "datatype": "float",
+    "unit": "C",
+    "description": "GT Compressor inlet air temperature (T1) - gas turbine measure at steady state",
+    "sample_values": [
+     288.0,
+     288.0,
+     288.0
+    ],
+    "extra": {
+     "column": "T1"
+    }
+   },
+   {
+    "name": "T2",
+    "datatype": "float",
+    "unit": "C",
+    "description": "GT Compressor outlet air temperature (T2) - gas turbine measure at steady state",
+    "sample_values": [
+     550.563,
+     581.658,
+     587.587
+    ],
+    "extra": {
+     "column": "T2"
+    }
+   },
+   {
+    "name": "P48",
+    "datatype": "float",
+    "unit": "bar",
+    "description": "HP Turbine exit pressure (P48) - gas turbine measure at steady state",
+    "sample_values": [
+     1.096,
+     1.331,
+     1.389
+    ],
+    "extra": {
+     "column": "P48"
+    }
+   },
+   {
+    "name": "P1",
+    "datatype": "float",
+    "unit": "bar",
+    "description": "GT Compressor inlet air pressure (P1) - gas turbine measure at steady state",
+    "sample_values": [
+     0.998,
+     0.998,
+     0.998
+    ],
+    "extra": {
+     "column": "P1"
+    }
+   },
+   {
+    "name": "P2",
+    "datatype": "float",
+    "unit": "bar",
+    "description": "GT Compressor outlet air pressure (P2) - gas turbine measure at steady state",
+    "sample_values": [
+     5.947,
+     7.282,
+     7.574
+    ],
+    "extra": {
+     "column": "P2"
+    }
+   },
+   {
+    "name": "Pexh",
+    "datatype": "float",
+    "unit": "bar",
+    "description": "Gas Turbine exhaust gas pressure (Pexh) - gas turbine measure at steady state",
+    "sample_values": [
+     1.019,
+     1.019,
+     1.02
+    ],
+    "extra": {
+     "column": "Pexh"
+    }
+   },
+   {
+    "name": "TIC",
+    "datatype": "float",
+    "unit": "%",
+    "description": "Turbine Injecton Control (TIC) - gas turbine measure at steady state",
+    "sample_values": [
+     7.137,
+     10.655,
+     13.086
+    ],
+    "extra": {
+     "column": "TIC"
+    }
+   },
+   {
+    "name": "mf",
+    "datatype": "float",
+    "unit": "kg/s",
+    "description": "Fuel flow (mf) - gas turbine measure at steady state",
+    "sample_values": [
+     0.082,
+     0.287,
+     0.259
+    ],
+    "extra": {
+     "column": "mf"
+    }
+   },
+   {
+    "name": "kMc",
+    "datatype": "float",
+    "unit": null,
+    "description": "GT Compressor decay state coefficient - gas turbine measure at steady state",
+    "sample_values": [
+     0.95,
+     0.95,
+     0.95
+    ],
+    "extra": {
+     "column": "kMc"
+    }
+   },
+   {
+    "name": "kMt",
+    "datatype": "float",
+    "unit": null,
+    "description": "GT Turbine decay state coefficient - gas turbine measure at steady state",
+    "sample_values": [
+     0.975,
+     0.975,
+     0.975
+    ],
+    "extra": {
+     "column": "kMt"
+    }
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "B_naval_target",
+  "role": "target",
+  "family": "naval",
+  "description": "MTConnect 2.7 device information model (researcher-constructed selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "GasTurbine/Torque",
+    "category": "SAMPLE",
+    "type": "TORQUE",
+    "unit": "NEWTON_METER",
+    "datatype": "float",
+    "description": "MTConnect TORQUE: turning force exerted on an object or by an object. Component: Gas turbine output shaft."
+   },
+   {
+    "name": "GasTurbine/RotaryVelocity",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: Gas turbine (power turbine shaft). subType: ACTUAL.",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "GasGenerator/RotaryVelocity",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: Gas generator shaft. subType: ACTUAL.",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "StarboardPropeller/Torque",
+    "category": "SAMPLE",
+    "type": "TORQUE",
+    "unit": "NEWTON_METER",
+    "datatype": "float",
+    "description": "MTConnect TORQUE: turning force exerted on an object or by an object. Component: Starboard propeller shaft."
+   },
+   {
+    "name": "HPTurbine/Temperature.exit",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: High-pressure turbine exit."
+   },
+   {
+    "name": "Compressor/Temperature.inlet",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: Compressor inlet air."
+   },
+   {
+    "name": "Compressor/Temperature.outlet",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: Compressor outlet air."
+   },
+   {
+    "name": "Compressor/PressureAbsolute.inlet",
+    "category": "SAMPLE",
+    "type": "PRESSURE_ABSOLUTE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE_ABSOLUTE: force per unit area measured relative to a vacuum. Component: Compressor inlet air."
+   },
+   {
+    "name": "Fuel/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: Fuel supply."
+   }
+  ]
+ }
+}

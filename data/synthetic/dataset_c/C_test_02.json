@@ -1,0 +1,242 @@
+{
+ "pair_id": "C_test_02",
+ "dataset": "C",
+ "family": "packaging_line",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_02_source",
+  "role": "source",
+  "family": "packaging_line",
+  "description": "Synthetic packaging line telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "IT-470",
+    "datatype": "float",
+    "description": "current, film unwinder",
+    "unit": "A",
+    "sample_values": [
+     29.70357,
+     31.6036,
+     32.77907
+    ]
+   },
+   {
+    "name": "ConveyorSpeedSp",
+    "datatype": "float",
+    "description": "requested rotational speed, conveyor in 1/min",
+    "sample_values": [
+     860.0,
+     1800.0,
+     2770.0
+    ]
+   },
+   {
+    "name": "filunw_n_max",
+    "datatype": "float",
+    "description": "film unwinder rotational speed (1-minute max)",
+    "unit": "r/min",
+    "sample_values": [
+     2695.15539,
+     2669.27327,
+     1138.45262
+    ]
+   },
+   {
+    "name": "Conveyor temperature",
+    "datatype": "float",
+    "description": "50-point temperature trace per cycle at conveyor",
+    "structure": "array[50]",
+    "unit": "Kelvin",
+    "sample_values": [
+     [
+      351.61098,
+      351.23458,
+      350.56331,
+      352.98778,
+      353.95546,
+      353.86843
+     ],
+     [
+      329.45533,
+      330.11624,
+      329.45759,
+      329.15864,
+      330.2088,
+      330.59212
+     ]
+    ]
+   },
+   {
+    "name": "ST-467A",
+    "datatype": "float",
+    "description": "physical rotational speed of conveyor",
+    "unit": "1/min",
+    "sample_values": [
+     872.66862,
+     1820.90413,
+     2759.66733
+    ]
+   },
+   {
+    "name": "MainDriveP",
+    "datatype": "float",
+    "description": "main drive pressure above ambient",
+    "unit": "MPa",
+    "sample_values": [
+     0.23227,
+     0.35261,
+     0.36678
+    ]
+   },
+   {
+    "name": "AssetNumber",
+    "datatype": "integer",
+    "description": "sequence counter of the asset, resets every shift",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "con_temp",
+    "datatype": "float",
+    "description": "temperature sensed at conveyor",
+    "unit": "deg F",
+    "sample_values": [
+     170.9497,
+     132.24581,
+     193.49783
+    ]
+   },
+   {
+    "name": "FilmUnwinderRuntime",
+    "datatype": "float",
+    "description": "film unwinder: operating time reading",
+    "unit": "sec",
+    "sample_values": [
+     744531.94975,
+     1362205.98009,
+     2124370.95116
+    ]
+   },
+   {
+    "name": "ST-468A",
+    "datatype": "float",
+    "description": "mean rotational speed at film unwinder across the logging interval",
+    "unit": "r/min",
+    "sample_values": [
+     2591.25849,
+     2385.49689,
+     1101.64656
+    ]
+   },
+   {
+    "name": "Main drive pressure [bar(a)]",
+    "datatype": "float",
+    "description": "main drive pressure, absolute",
+    "sample_values": [
+     3.33594,
+     4.53938,
+     4.68106
+    ]
+   },
+   {
+    "name": "Main drive volume flow",
+    "datatype": "float",
+    "description": "main drive: volume flow reading",
+    "sample_values": [
+     32.28296,
+     41.12804,
+     25.15047
+    ]
+   },
+   {
+    "name": "Heat sealer current",
+    "datatype": "float",
+    "description": "current, heat sealer",
+    "unit": "amps",
+    "sample_values": [
+     35.53719,
+     21.43244,
+     9.2351
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_02_target",
+  "role": "target",
+  "family": "packaging_line",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "Conveyor/Temperature.average",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: conveyor. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "HeatSealer/AmperageAc",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: heat sealer."
+   },
+   {
+    "name": "Conveyor/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: conveyor."
+   },
+   {
+    "name": "Asset/DeviceUuid",
+    "category": "EVENT",
+    "type": "DEVICE_UUID",
+    "datatype": "string",
+    "description": "MTConnect DEVICE_UUID: identifier of another piece of equipment that is temporarily associated with a component of this piece of equipment to perform a particular function. Component: asset."
+   },
+   {
+    "name": "MainDrive/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: main drive."
+   },
+   {
+    "name": "MainDrive/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: main drive."
+   },
+   {
+    "name": "FilmUnwinder/RotaryVelocity.average",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: film unwinder. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Conveyor/RotaryVelocity.actual",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: conveyor. subType: ACTUAL.",
+    "subtype": "ACTUAL"
+   }
+  ]
+ }
+}

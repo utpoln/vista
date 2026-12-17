@@ -1,0 +1,231 @@
+{
+ "pair_id": "C_dev_01",
+ "dataset": "C",
+ "family": "compressor",
+ "split": "dev",
+ "lexicon": "dev",
+ "source": {
+  "schema_id": "C_dev_01_source",
+  "role": "source",
+  "family": "compressor",
+  "description": "Synthetic compressor telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "com_p_avg",
+    "datatype": "float",
+    "description": "average power of the compressor over 1 min",
+    "unit": "W",
+    "sample_values": [
+     6114.52442,
+     8709.57663,
+     32874.26333
+    ]
+   },
+   {
+    "name": "Air receiver rotational speed",
+    "datatype": "float",
+    "description": "air receiver rotational speed",
+    "unit": "rpm",
+    "sample_values": [
+     1321.36847,
+     2116.69376,
+     1685.42089
+    ]
+   },
+   {
+    "name": "Drive motor voltage",
+    "datatype": "float",
+    "description": "drive motor voltage in kV",
+    "sample_values": [
+     0.40819,
+     0.39166,
+     0.39369
+    ]
+   },
+   {
+    "name": "airrec_curr [mA]",
+    "datatype": "float",
+    "description": "air receiver current",
+    "sample_values": [
+     39159.13987,
+     26974.51587,
+     30635.90578
+    ]
+   },
+   {
+    "name": "dry_press",
+    "datatype": "float",
+    "description": "gauge pressure at the dryer",
+    "unit": "bar",
+    "sample_values": [
+     6.71838,
+     3.90418,
+     7.15145
+    ]
+   },
+   {
+    "name": "DryerTemp",
+    "datatype": "float",
+    "description": "temperature of the dryer",
+    "sample_values": [
+     20.2175,
+     41.97992,
+     42.18967
+    ]
+   },
+   {
+    "name": "drimot_q",
+    "datatype": "float",
+    "description": "drive motor volume flow",
+    "unit": "L/min",
+    "sample_values": [
+     750.85664,
+     428.79341,
+     574.16253
+    ]
+   },
+   {
+    "name": "CompressorPowerMax",
+    "datatype": "float",
+    "description": "compressor power, peak value per minute",
+    "unit": "W",
+    "sample_values": [
+     6814.1707,
+     9720.85076,
+     35207.72493
+    ]
+   },
+   {
+    "name": "DryerI",
+    "datatype": "float",
+    "description": "dryer current waveform: 100 samples per record",
+    "structure": "array[100]",
+    "unit": "mA",
+    "sample_values": [
+     [
+      33845.31059,
+      34773.77724,
+      33855.8127,
+      33464.49022,
+      34361.73788,
+      34192.25447
+     ],
+     [
+      39032.29048,
+      38141.68476,
+      38549.84098,
+      39193.07026,
+      38668.33993,
+      38835.82304
+     ]
+    ]
+   },
+   {
+    "name": "dry_p",
+    "datatype": "float",
+    "description": "dryer pressure relative to vacuum",
+    "unit": "bara",
+    "sample_values": [
+     7.73163,
+     4.91743,
+     8.1647
+    ]
+   },
+   {
+    "name": "drimot_hz",
+    "datatype": "float",
+    "description": "frequency of the drive motor",
+    "unit": "Hz",
+    "sample_values": [
+     49.1715,
+     48.47712,
+     48.95421
+    ]
+   },
+   {
+    "name": "DriveMotorMdot",
+    "datatype": "float",
+    "description": "drive motor mass flow",
+    "unit": "kg/h",
+    "sample_values": [
+     1715.39034,
+     3311.84673,
+     4816.30371
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_dev_01_target",
+  "role": "target",
+  "family": "compressor",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "AirReceiver/AmperageAc",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: air receiver."
+   },
+   {
+    "name": "AirReceiver/RotaryVelocity",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: air receiver."
+   },
+   {
+    "name": "Dryer/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: dryer."
+   },
+   {
+    "name": "Dryer/AmperageAc.average",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: dryer. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "DriveMotor/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: drive motor."
+   },
+   {
+    "name": "Dryer/PressureAbsolute",
+    "category": "SAMPLE",
+    "type": "PRESSURE_ABSOLUTE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE_ABSOLUTE: force per unit area measured relative to a vacuum. Component: dryer."
+   },
+   {
+    "name": "DriveMotor/VoltageAc",
+    "category": "SAMPLE",
+    "type": "VOLTAGE_AC",
+    "unit": "VOLT",
+    "datatype": "float",
+    "description": "MTConnect VOLTAGE_AC: electrical potential between two points in an electrical circuit in which the current periodically reverses direction. Component: drive motor."
+   },
+   {
+    "name": "Compressor/Wattage",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: compressor."
+   }
+  ]
+ }
+}

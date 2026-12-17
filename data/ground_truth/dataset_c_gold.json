@@ -1,0 +1,6054 @@
+{
+ "C_dev_00": {
+  "CoolantSystem/Temperature": {
+   "sources": [
+    "CoolantSystemT"
+   ],
+   "src_unit": "kelvin",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Spindle/Flow.average": {
+   "sources": [
+    "spi_flow_avg"
+   ],
+   "src_unit": "L/s",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  },
+  "CuttingTool/Mass": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "KILOGRAM"
+  },
+  "CuttingTool/PathFeedrate.actual": {
+   "sources": [
+    "Cutting tool feed rate act"
+   ],
+   "src_unit": "mm/s",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND"
+  },
+  "Spindle/Mass": {
+   "sources": [
+    "SpindleM"
+   ],
+   "src_unit": "lb",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "KILOGRAM"
+  },
+  "CuttingTool/RotaryVelocity": {
+   "sources": [
+    "Cutting tool rotational speed"
+   ],
+   "src_unit": "revolution/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  },
+  "CoolantSystem/Pressure": {
+   "sources": [
+    "coosys_press"
+   ],
+   "src_unit": "psi",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "MachineTool/Timestamp": {
+   "sources": [
+    "ts"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  }
+ },
+ "C_dev_01": {
+  "AirReceiver/AmperageAc": {
+   "sources": [
+    "airrec_curr [mA]"
+   ],
+   "src_unit": "mA",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "AMPERE"
+  },
+  "Dryer/Temperature": {
+   "sources": [
+    "DryerTemp"
+   ],
+   "src_unit": "degC",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "AirReceiver/RotaryVelocity": {
+   "sources": [
+    "Air receiver rotational speed"
+   ],
+   "src_unit": "revolution/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  },
+  "Dryer/AmperageAc.average": {
+   "sources": [
+    "DryerI"
+   ],
+   "src_unit": "mA",
+   "reduce": "mean",
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "AMPERE"
+  },
+  "DriveMotor/VoltageAc": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "VOLT"
+  },
+  "Compressor/Wattage": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "Dryer/PressureAbsolute": {
+   "sources": [
+    "dry_p"
+   ],
+   "src_unit": "bar",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "DriveMotor/Flow": {
+   "sources": [
+    "drimot_q"
+   ],
+   "src_unit": "L/min",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  }
+ },
+ "C_dev_02": {
+  "PumpMotor/Wattage.average": {
+   "sources": [
+    "Pump motor power"
+   ],
+   "src_unit": "hp",
+   "reduce": "mean",
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "PumpStation/Timestamp": {
+   "sources": [
+    "ts"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "SuctionLine/PathFeedrate.actual": {
+   "sources": [
+    "SuctionLineFAct"
+   ],
+   "src_unit": "mm/s",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND"
+  },
+  "PumpMotor/Temperature": {
+   "sources": [
+    "pummot_temp"
+   ],
+   "src_unit": "kelvin",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "SuctionLine/PressureAbsolute": {
+   "sources": [
+    "suclin_pabs_a"
+   ],
+   "src_unit": "bar",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "Pump/Mass": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "KILOGRAM"
+  },
+  "SuctionLine/Torque.average": {
+   "sources": [
+    "suclin_torque_avg"
+   ],
+   "src_unit": "N*m",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "NEWTON_METER"
+  },
+  "Machine/DeviceUuid": {
+   "sources": [
+    "MachineUUID"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  }
+ },
+ "C_dev_03": {
+  "Spindle/Temperature": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "MachineTool/Timestamp": {
+   "sources": [
+    "timestamp"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "CuttingTool/Wattage": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "XAxis/Pressure": {
+   "sources": [
+    "XAxisPres"
+   ],
+   "src_unit": "psi",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "XAxis/Temperature": {
+   "sources": [
+    "XAxisTemp"
+   ],
+   "src_unit": "kelvin",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "CoolantSystem/PressureAbsolute": {
+   "sources": [
+    "Coolant system pressure a"
+   ],
+   "src_unit": "psi",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "CoolantSystem/Temperature.actual": {
+   "sources": [
+    "CoolantSystemTmpAct"
+   ],
+   "src_unit": "degF",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Spindle/Flow": {
+   "sources": [
+    "spi_flow"
+   ],
+   "src_unit": "m**3/h",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  }
+ },
+ "C_dev_04": {
+  "Compressor/Pressure": {
+   "sources": [
+    "com_pres"
+   ],
+   "src_unit": "psi",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "Dryer/Position": {
+   "sources": [
+    "DryerX"
+   ],
+   "src_unit": "inch",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "MILLIMETER"
+  },
+  "Compressor/RotaryVelocity": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  },
+  "AirReceiver/Load": {
+   "sources": [
+    "airrec_l [%]"
+   ],
+   "src_unit": "percent",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "PERCENT"
+  },
+  "AirReceiver/Torque": {
+   "sources": [
+    "AirReceiverM"
+   ],
+   "src_unit": "kN*m",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "NEWTON_METER"
+  },
+  "AirReceiver/RotaryVelocity.actual": {
+   "sources": [
+    "airrec_n_act"
+   ],
+   "src_unit": "revolution/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  },
+  "Dryer/Wattage": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "Workpiece/PartUniqueId": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  }
+ },
+ "C_dev_05": {
+  "Asset/DeviceUuid": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  },
+  "PumpStation/Timestamp": {
+   "sources": [
+    "ts"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "DischargeLine/HumidityRelative": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "PERCENT"
+  },
+  "PumpMotor/Wattage": {
+   "sources": [
+    "Pump motor power"
+   ],
+   "src_unit": "W",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "DischargeLine/PressureAbsolute": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "Pump/Temperature": {
+   "sources": [
+    "Pump temperature"
+   ],
+   "src_unit": "degF",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Pump/Temperature.commanded": {
+   "sources": [
+    "PumpTSp [K]"
+   ],
+   "src_unit": "kelvin",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "PumpMotor/Flow": {
+   "sources": [
+    "PumpMotorFlow"
+   ],
+   "src_unit": "m**3/h",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  }
+ },
+ "C_dev_06": {
+  "XAxis/Wattage": {
+   "sources": [
+    "X axis power"
+   ],
+   "src_unit": "hp",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "CoolantSystem/Temperature": {
+   "sources": [
+    "coosys_tmp"
+   ],
+   "src_unit": "kelvin",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Spindle/Pressure": {
+   "sources": [
+    "SpindleP [bar]"
+   ],
+   "src_unit": "bar",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "CuttingTool/ElectricalEnergy": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "WATT_SECOND"
+  },
+  "CuttingTool/Position": {
+   "sources": [
+    "CuttingToolX"
+   ],
+   "src_unit": "mm",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "MILLIMETER"
+  },
+  "CuttingTool/Temperature.average": {
+   "sources": [
+    "Cutting tool temperature avg"
+   ],
+   "src_unit": "degF",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Spindle/RotaryVelocity.commanded": {
+   "sources": [
+    "Spindle rotational speed sp"
+   ],
+   "src_unit": "revolution/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  },
+  "Machine/DeviceUuid": {
+   "sources": [
+    "machine_guid"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  }
+ },
+ "C_dev_07": {
+  "Compressor/PathFeedrate.commanded": {
+   "sources": [
+    "CompressorFrSp"
+   ],
+   "src_unit": "inch/s",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND"
+  },
+  "Machine/DeviceUuid": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  },
+  "Dryer/AmperageAc.maximum": {
+   "sources": [
+    "Dryer current max"
+   ],
+   "src_unit": "mA",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "AMPERE"
+  },
+  "AirReceiver/Temperature": {
+   "sources": [
+    "Air receiver temperature"
+   ],
+   "src_unit": "degF",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Dryer/Torque": {
+   "sources": [
+    "DryerTrq"
+   ],
+   "src_unit": "kN*m",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "NEWTON_METER"
+  },
+  "Compressor/Flow": {
+   "sources": [
+    "CompressorQ"
+   ],
+   "src_unit": "L/s",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  },
+  "DriveMotor/Temperature.average": {
+   "sources": [
+    "DriveMotorTemp"
+   ],
+   "src_unit": "degC",
+   "reduce": "mean",
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Compressor/Timestamp": {
+   "sources": [
+    "sample_time"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  }
+ },
+ "C_dev_08": {
+  "Pump/Position": {
+   "sources": [
+    "Pump position"
+   ],
+   "src_unit": "inch",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "MILLIMETER"
+  },
+  "SuctionLine/AmperageAc": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "AMPERE"
+  },
+  "Part/PartUniqueId": {
+   "sources": [
+    "part_id"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  },
+  "SuctionLine/Temperature": {
+   "sources": [
+    "Suction line temperature"
+   ],
+   "src_unit": "degF",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "DischargeLine/Pressure": {
+   "sources": [
+    "dislin_press"
+   ],
+   "src_unit": "bar",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "PumpMotor/RotaryVelocity.average": {
+   "sources": [
+    "Pump motor rotational speed avg"
+   ],
+   "src_unit": "revolution/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  },
+  "PumpMotor/Temperature": {
+   "sources": [
+    "PumpMotorT"
+   ],
+   "src_unit": "degC",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "PumpMotor/Flow": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  }
+ },
+ "C_dev_09": {
+  "Spindle/PressureAbsolute": {
+   "sources": [
+    "SpindlePress"
+   ],
+   "src_unit": "psi",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "Spindle/Position": {
+   "sources": [
+    "spi_x"
+   ],
+   "src_unit": "mm",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "MILLIMETER"
+  },
+  "CuttingTool/Position": {
+   "sources": [
+    "CuttingToolPos"
+   ],
+   "src_unit": "mm",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "MILLIMETER"
+  },
+  "XAxis/Temperature": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "XAxis/ElectricalEnergy": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "WATT_SECOND"
+  },
+  "Spindle/Temperature": {
+   "sources": [
+    "spi_temp"
+   ],
+   "src_unit": "kelvin",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "XAxis/Temperature.actual": {
+   "sources": [
+    "xaxi_t_act"
+   ],
+   "src_unit": "degF",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "MachineTool/Timestamp": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  }
+ },
+ "C_pilot_00": {
+  "CoolantSystem/ElectricalEnergy": {
+   "sources": [
+    "coosys_energy"
+   ],
+   "src_unit": "W*h",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "WATT_SECOND"
+  },
+  "XAxis/AccumulatedTime": {
+   "sources": [
+    "XAxisRuntime"
+   ],
+   "src_unit": "s",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "SECOND"
+  },
+  "Workpiece/PartUniqueId": {
+   "sources": [
+    "workpiece_serial"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  },
+  "CoolantSystem/Wattage": {
+   "sources": [
+    "Coolant system power"
+   ],
+   "src_unit": "kW",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "XAxis/Pressure": {
+   "sources": [
+    "xaxi_pres"
+   ],
+   "src_unit": "bar",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "CoolantSystem/Flow": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  },
+  "CoolantSystem/Pressure.average": {
+   "sources": [
+    "coosys_press"
+   ],
+   "src_unit": "bar",
+   "reduce": "mean",
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "Spindle/Flow.maximum": {
+   "sources": [
+    "SpindleFlwMax"
+   ],
+   "src_unit": "L/min",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  }
+ },
+ "C_pilot_01": {
+  "DriveMotor/Pressure": {
+   "sources": [
+    "DriveMotorPress"
+   ],
+   "src_unit": "psi",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "DriveMotor/RotaryVelocity.commanded": {
+   "sources": [
+    "drimot_n_sp"
+   ],
+   "src_unit": "revolution/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  },
+  "Compressor/Temperature": {
+   "sources": [
+    "com_temp"
+   ],
+   "src_unit": "degF",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Compressor/AmperageAc": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "AMPERE"
+  },
+  "DriveMotor/Temperature": {
+   "sources": [
+    "Drive motor temperature"
+   ],
+   "src_unit": "degF",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "AirReceiver/HumidityRelative": {
+   "sources": [
+    "AirReceiverRh"
+   ],
+   "src_unit": "percent",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "PERCENT"
+  },
+  "Compressor/Timestamp": {
+   "sources": [
+    "ts"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  }
+ },
+ "C_pilot_02": {
+  "SuctionLine/Wattage": {
+   "sources": [
+    "Suction line power"
+   ],
+   "src_unit": "hp",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "DischargeLine/RotaryVelocity.maximum": {
+   "sources": [
+    "dislin_n_max"
+   ],
+   "src_unit": "revolution/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  },
+  "PumpStation/Timestamp": {
+   "sources": [
+    "ts"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "PumpMotor/Load": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "PERCENT"
+  },
+  "Part/PartUniqueId": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  },
+  "SuctionLine/PressureAbsolute": {
+   "sources": [
+    "SuctionLinePabs"
+   ],
+   "src_unit": "psi",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "PumpMotor/VoltageAc": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "VOLT"
+  },
+  "Pump/AmperageAc.average": {
+   "sources": [
+    "Pump current"
+   ],
+   "src_unit": "mA",
+   "reduce": "mean",
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "AMPERE"
+  }
+ },
+ "C_pilot_03": {
+  "XAxis/VoltageAc": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "VOLT"
+  },
+  "MachineTool/Timestamp": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "XAxis/Torque": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "NEWTON_METER"
+  },
+  "CoolantSystem/Pressure": {
+   "sources": [
+    "coosys_p"
+   ],
+   "src_unit": "bar",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "Spindle/Pressure": {
+   "sources": [
+    "spi_pres [barg]"
+   ],
+   "src_unit": "bar",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "CuttingTool/RotaryVelocity.commanded": {
+   "sources": [
+    "CuttingToolSpeedSp"
+   ],
+   "src_unit": "revolution/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  },
+  "XAxis/Wattage": {
+   "sources": [
+    "xaxi_power"
+   ],
+   "src_unit": "W",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "Machine/DeviceUuid": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  }
+ },
+ "C_pilot_04": {
+  "AirReceiver/Flow": {
+   "sources": [
+    "Air receiver volume flow"
+   ],
+   "src_unit": "L/min",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  },
+  "Machine/DeviceUuid": {
+   "sources": [
+    "MachineUUID"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  },
+  "Compressor/Flow": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  },
+  "Compressor/Pressure": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "Compressor/Timestamp": {
+   "sources": [
+    "sample_time"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "AirReceiver/Torque": {
+   "sources": [
+    "Air receiver torque [Nm]"
+   ],
+   "src_unit": "N*m",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "NEWTON_METER"
+  },
+  "Dryer/Temperature": {
+   "sources": [
+    "DryerT [K]"
+   ],
+   "src_unit": "kelvin",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "AirReceiver/Temperature.commanded": {
+   "sources": [
+    "AirReceiverTSp [K]"
+   ],
+   "src_unit": "kelvin",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  }
+ },
+ "C_pilot_05": {
+  "DischargeLine/Temperature.average": {
+   "sources": [
+    "Discharge line temperature"
+   ],
+   "src_unit": "kelvin",
+   "reduce": "mean",
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "PumpStation/Timestamp": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "DischargeLine/Pressure": {
+   "sources": [
+    "DischargeLinePress [psig]"
+   ],
+   "src_unit": "psi",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "DischargeLine/PathFeedrate.actual": {
+   "sources": [
+    "dislin_f_act"
+   ],
+   "src_unit": "inch/s",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND"
+  },
+  "Pump/Torque": {
+   "sources": [
+    "pum_trq"
+   ],
+   "src_unit": "N*m",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "NEWTON_METER"
+  },
+  "PumpMotor/AmperageAc": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "AMPERE"
+  },
+  "PumpMotor/ElectricalEnergy": {
+   "sources": [
+    "PumpMotorE [Wh]"
+   ],
+   "src_unit": "W*h",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "WATT_SECOND"
+  },
+  "Pump/AmperageAc": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "AMPERE"
+  }
+ },
+ "C_test_00": {
+  "CombustionChamber/ElectricalEnergy": {
+   "sources": [
+    "comcha_enrg"
+   ],
+   "src_unit": "kW*h",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "WATT_SECOND"
+  },
+  "Furnace/Timestamp": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "Burner/Pressure": {
+   "sources": [
+    "PT-717"
+   ],
+   "src_unit": "MPa",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "CombustionAirFan/Position": {
+   "sources": [
+    "comair_pos [mm]"
+   ],
+   "src_unit": "mm",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "MILLIMETER"
+  },
+  "CombustionAirFan/Temperature": {
+   "sources": [
+    "CombustionAirFanTmp"
+   ],
+   "src_unit": "kelvin",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "CombustionChamber/Mass": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "KILOGRAM"
+  },
+  "Burner/Flow": {
+   "sources": [
+    "FT-719"
+   ],
+   "src_unit": "L/min",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  }
+ },
+ "C_test_01": {
+  "ScrewDrive/Pressure": {
+   "sources": [
+    "PT-365"
+   ],
+   "src_unit": "MPa",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "Mold/Temperature": {
+   "sources": [
+    "Mold temperature"
+   ],
+   "src_unit": "degR",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "ScrewDrive/Torque": {
+   "sources": [
+    "ScrewDriveTorque"
+   ],
+   "src_unit": "N*m",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "NEWTON_METER"
+  },
+  "HydraulicUnit/AmperageAc": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "AMPERE"
+  },
+  "InjectionMolding/Timestamp": {
+   "sources": [
+    "t_meas"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "Part/PartUniqueId": {
+   "sources": [
+    "part_id"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  },
+  "HydraulicUnit/Mass": {
+   "sources": [
+    "Hydraulic unit mass [lbs]"
+   ],
+   "src_unit": "lb",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "KILOGRAM"
+  },
+  "ScrewDrive/Temperature": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  }
+ },
+ "C_test_02": {
+  "Conveyor/RotaryVelocity.actual": {
+   "sources": [
+    "ST-467A"
+   ],
+   "src_unit": "revolution/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  },
+  "MainDrive/Flow": {
+   "sources": [
+    "Main drive volume flow"
+   ],
+   "src_unit": "m**3/h",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  },
+  "FilmUnwinder/RotaryVelocity.average": {
+   "sources": [
+    "ST-468A"
+   ],
+   "src_unit": "revolution/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  },
+  "Conveyor/Temperature": {
+   "sources": [
+    "con_temp"
+   ],
+   "src_unit": "degF",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Conveyor/Temperature.average": {
+   "sources": [
+    "Conveyor temperature"
+   ],
+   "src_unit": "kelvin",
+   "reduce": "mean",
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "MainDrive/Pressure": {
+   "sources": [
+    "MainDriveP"
+   ],
+   "src_unit": "MPa",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "HeatSealer/AmperageAc": {
+   "sources": [
+    "Heat sealer current"
+   ],
+   "src_unit": "A",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "AMPERE"
+  },
+  "Asset/DeviceUuid": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  }
+ },
+ "C_test_03": {
+  "Evaporator/AmperageAc.average": {
+   "sources": [
+    "Evaporator current [A]"
+   ],
+   "src_unit": "A",
+   "reduce": "mean",
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "AMPERE"
+  },
+  "ChillerCompressor/PressureAbsolute": {
+   "sources": [
+    "PT-862"
+   ],
+   "src_unit": "kPa",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "ChilledWaterLoop/Wattage.average": {
+   "sources": [
+    "chiwat_power_avg"
+   ],
+   "src_unit": "MW",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "Evaporator/Temperature": {
+   "sources": [
+    "TT-865"
+   ],
+   "src_unit": "kelvin",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "ChilledWaterLoop/PathFeedrate.actual": {
+   "sources": [
+    "SI-866A"
+   ],
+   "src_unit": "inch/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND"
+  },
+  "Chiller/Timestamp": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "Evaporator/Flow": {
+   "sources": [
+    "FT-867"
+   ],
+   "src_unit": "L/s",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  },
+  "Machine/DeviceUuid": {
+   "sources": [
+    "machine_uid"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  }
+ },
+ "C_test_04": {
+  "MeltPump/Pressure": {
+   "sources": [
+    "Melt pump pressure [MPa]"
+   ],
+   "src_unit": "MPa",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "ExtruderBarrelZone1/HumidityRelative": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "PERCENT"
+  },
+  "ExtruderBarrelZone1/Temperature": {
+   "sources": [
+    "ExtruderBarrelZone1Temp"
+   ],
+   "src_unit": "degF",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "MeltPump/Wattage": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "MeltPump/PathFeedrate": {
+   "sources": [
+    "SI-362"
+   ],
+   "src_unit": "inch/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND"
+  },
+  "Extruder/Timestamp": {
+   "sources": [
+    "sample_time"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "DieHead/Temperature.average": {
+   "sources": [
+    "Die head temperature avg"
+   ],
+   "src_unit": "degC",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "ScrewDriveMotor/Wattage": {
+   "sources": [
+    "JT-363"
+   ],
+   "src_unit": "MW",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "WATT"
+  }
+ },
+ "C_test_05": {
+  "Furnace/Timestamp": {
+   "sources": [
+    "ts"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "Burner/Temperature": {
+   "sources": [
+    "TT-561"
+   ],
+   "src_unit": "degR",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Workpiece/PartUniqueId": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  },
+  "Burner/ElectricalEnergy": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "WATT_SECOND"
+  },
+  "CombustionAirFan/Wattage": {
+   "sources": [
+    "Combustion air fan power"
+   ],
+   "src_unit": "kW",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "CombustionChamber/Wattage.average": {
+   "sources": [
+    "JT-562"
+   ],
+   "src_unit": "kW",
+   "reduce": "mean",
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "CombustionAirFan/PathFeedrate": {
+   "sources": [
+    "CombustionAirFanF"
+   ],
+   "src_unit": "mm/s",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND"
+  }
+ },
+ "C_test_06": {
+  "Barrel/Pressure": {
+   "sources": [
+    "PT-220"
+   ],
+   "src_unit": "kPa",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "InjectionMolding/Timestamp": {
+   "sources": [
+    "t_meas"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "Machine/DeviceUuid": {
+   "sources": [
+    "MachineUUID"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  },
+  "Mold/Temperature": {
+   "sources": [
+    "Mold temperature"
+   ],
+   "src_unit": "degF",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "HydraulicUnit/Wattage": {
+   "sources": [
+    "JT-222"
+   ],
+   "src_unit": "kW",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "Barrel/RotaryVelocity.average": {
+   "sources": [
+    "ST-223A"
+   ],
+   "src_unit": "revolution/second",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  },
+  "Barrel/Temperature": {
+   "sources": [
+    "Barrel temperature"
+   ],
+   "src_unit": "degC",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "HydraulicUnit/Load": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "PERCENT"
+  }
+ },
+ "C_test_07": {
+  "HeatSealer/AmperageAc.average": {
+   "sources": [
+    "IT-866"
+   ],
+   "src_unit": "A",
+   "reduce": "mean",
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "AMPERE"
+  },
+  "FilmUnwinder/AccumulatedTime": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "SECOND"
+  },
+  "MainDrive/Temperature": {
+   "sources": [
+    "MainDriveTemp"
+   ],
+   "src_unit": "degF",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "MainDrive/Flow": {
+   "sources": [
+    "MainDriveQ"
+   ],
+   "src_unit": "L/min",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  },
+  "PackagingLine/Timestamp": {
+   "sources": [
+    "timestamp"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "FilmUnwinder/PathFeedrate.actual": {
+   "sources": [
+    "SI-867A"
+   ],
+   "src_unit": "m/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND"
+  },
+  "FilmUnwinder/AmperageAc": {
+   "sources": [
+    "IT-868"
+   ],
+   "src_unit": "mA",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "AMPERE"
+  },
+  "Conveyor/PressureAbsolute": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  }
+ },
+ "C_test_08": {
+  "ChilledWaterLoop/Temperature": {
+   "sources": [
+    "TT-734"
+   ],
+   "src_unit": "degC",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "ChillerCompressor/Temperature.average": {
+   "sources": [
+    "TT-735A"
+   ],
+   "src_unit": "degF",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "ChillerCompressor/Pressure": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "ChilledWaterLoop/Pressure": {
+   "sources": [
+    "PT-736G"
+   ],
+   "src_unit": "psi",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "ChillerCompressor/PathFeedrate.actual": {
+   "sources": [
+    "ChillerCompressorFAct [m/min]"
+   ],
+   "src_unit": "m/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND"
+  },
+  "Chiller/Timestamp": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "Evaporator/PathFeedrate": {
+   "sources": [
+    "SI-737"
+   ],
+   "src_unit": "inch/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND"
+  },
+  "Part/PartUniqueId": {
+   "sources": [
+    "part_serial"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  }
+ },
+ "C_test_09": {
+  "MeltPump/Temperature": {
+   "sources": [
+    "TT-313"
+   ],
+   "src_unit": "kelvin",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "DieHead/Temperature": {
+   "sources": [
+    "diehea_t"
+   ],
+   "src_unit": "degF",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "ExtruderBarrelZone1/AccumulatedTime": {
+   "sources": [
+    "KQ-314"
+   ],
+   "src_unit": "hour",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "SECOND"
+  },
+  "DieHead/Position": {
+   "sources": [
+    "ZT-315"
+   ],
+   "src_unit": "cm",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "MILLIMETER"
+  },
+  "Extruder/Timestamp": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "Workpiece/PartUniqueId": {
+   "sources": [
+    "WorkpieceSN"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  },
+  "DieHead/Load": {
+   "sources": [
+    "WI-316"
+   ],
+   "src_unit": "percent",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "PERCENT"
+  },
+  "MeltPump/Pressure": {
+   "sources": [
+    "PT-317"
+   ],
+   "src_unit": "kgf/cm**2",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  }
+ },
+ "C_test_10": {
+  "Burner/Flow.maximum": {
+   "sources": [
+    "Burner volume flow max"
+   ],
+   "src_unit": "L/min",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  },
+  "Burner/VoltageAc": {
+   "sources": [
+    "ET-893"
+   ],
+   "src_unit": "V",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "VOLT"
+  },
+  "CombustionAirFan/Pressure": {
+   "sources": [
+    "CombustionAirFanP [MPa]"
+   ],
+   "src_unit": "MPa",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "CombustionAirFan/AmperageAc": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "AMPERE"
+  },
+  "CombustionAirFan/Temperature.commanded": {
+   "sources": [
+    "TT-895S"
+   ],
+   "src_unit": "degR",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "CombustionAirFan/AccumulatedTime": {
+   "sources": [
+    "Combustion air fan operating time [sec]"
+   ],
+   "src_unit": "s",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "SECOND"
+  },
+  "Burner/AccumulatedTime": {
+   "sources": [
+    "BurnerOp_time [minutes]"
+   ],
+   "src_unit": "minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "SECOND"
+  },
+  "CombustionAirFan/Temperature": {
+   "sources": [
+    "CombustionAirFanT"
+   ],
+   "src_unit": "kelvin",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  }
+ },
+ "C_test_11": {
+  "ScrewDrive/RotaryVelocity": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  },
+  "Barrel/ElectricalEnergy": {
+   "sources": [
+    "JQ-842"
+   ],
+   "src_unit": "kJ",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "WATT_SECOND"
+  },
+  "Mold/Frequency": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "HERTZ"
+  },
+  "Barrel/Flow": {
+   "sources": [
+    "FT-843"
+   ],
+   "src_unit": "m**3/h",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  },
+  "HydraulicUnit/Pressure": {
+   "sources": [
+    "HydraulicUnitPres"
+   ],
+   "src_unit": "psi",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "Machine/DeviceUuid": {
+   "sources": [
+    "machine_guid"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  },
+  "InjectionMolding/Timestamp": {
+   "sources": [
+    "timestamp"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "Barrel/Pressure": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  }
+ },
+ "C_test_12": {
+  "Conveyor/Temperature": {
+   "sources": [
+    "con_temp"
+   ],
+   "src_unit": "degC",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "MainDrive/Temperature": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "HeatSealer/Flow": {
+   "sources": [
+    "heasea_q"
+   ],
+   "src_unit": "m**3/h",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  },
+  "FilmUnwinder/ElectricalEnergy": {
+   "sources": [
+    "Film unwinder energy consumption"
+   ],
+   "src_unit": "MW*h",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "WATT_SECOND"
+  },
+  "FilmUnwinder/PathFeedrate": {
+   "sources": [
+    "SI-591"
+   ],
+   "src_unit": "inch/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND"
+  },
+  "MainDrive/PressureAbsolute": {
+   "sources": [
+    "PT-593"
+   ],
+   "src_unit": "psi",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "MainDrive/PathFeedrate.actual": {
+   "sources": [
+    "SI-594A"
+   ],
+   "src_unit": "m/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND"
+  }
+ },
+ "C_test_13": {
+  "Evaporator/Pressure": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "Workpiece/PartUniqueId": {
+   "sources": [
+    "workpiece_id"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  },
+  "Condenser/Temperature.actual": {
+   "sources": [
+    "TT-789A"
+   ],
+   "src_unit": "degF",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Condenser/PressureAbsolute": {
+   "sources": [
+    "PT-792"
+   ],
+   "src_unit": "mbar",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "Evaporator/Frequency": {
+   "sources": [
+    "EvaporatorFreq"
+   ],
+   "src_unit": "Hz",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "HERTZ"
+  },
+  "ChilledWaterLoop/Temperature": {
+   "sources": [
+    "ChilledWaterLoopTemp"
+   ],
+   "src_unit": "degF",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Evaporator/Temperature.maximum": {
+   "sources": [
+    "Evaporator temperature max"
+   ],
+   "src_unit": "degC",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Evaporator/Position": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "MILLIMETER"
+  }
+ },
+ "C_test_14": {
+  "ScrewDriveMotor/Temperature.actual": {
+   "sources": [
+    "TT-326A"
+   ],
+   "src_unit": "degC",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "MeltPump/Temperature": {
+   "sources": [
+    "melpum_t"
+   ],
+   "src_unit": "degC",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "DieHead/Temperature": {
+   "sources": [
+    "diehea_tmp"
+   ],
+   "src_unit": "degF",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "DieHead/Pressure": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "DieHead/Position": {
+   "sources": [
+    "Die head position"
+   ],
+   "src_unit": "inch",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "MILLIMETER"
+  },
+  "MeltPump/Position": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "MILLIMETER"
+  },
+  "ScrewDriveMotor/ElectricalEnergy": {
+   "sources": [
+    "ScrewDriveMotorEnrg [MWh]"
+   ],
+   "src_unit": "MW*h",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "WATT_SECOND"
+  }
+ },
+ "C_test_15": {
+  "Furnace/Timestamp": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "Burner/Wattage": {
+   "sources": [
+    "Burner power"
+   ],
+   "src_unit": "W",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "ExhaustStack/RotaryVelocity.commanded": {
+   "sources": [
+    "ExhaustStackNSp [1/min]"
+   ],
+   "src_unit": "revolution/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  },
+  "CombustionAirFan/Flow": {
+   "sources": [
+    "FT-523"
+   ],
+   "src_unit": "gallon/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  },
+  "CombustionAirFan/Temperature": {
+   "sources": [
+    "TT-524"
+   ],
+   "src_unit": "degF",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "CombustionChamber/Temperature": {
+   "sources": [
+    "Combustion chamber temperature [deg F]"
+   ],
+   "src_unit": "degF",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Burner/PressureAbsolute": {
+   "sources": [
+    "PT-526A"
+   ],
+   "src_unit": "mbar",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "CombustionChamber/Flow": {
+   "sources": [
+    "FT-527"
+   ],
+   "src_unit": "m**3/h",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  }
+ },
+ "C_test_16": {
+  "ScrewDrive/Torque.average": {
+   "sources": [
+    "WT-657A"
+   ],
+   "src_unit": "ft*lbf",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "NEWTON_METER"
+  },
+  "Barrel/PressureAbsolute": {
+   "sources": [
+    "bar_pabs [bar(a)]"
+   ],
+   "src_unit": "bar",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "InjectionMolding/Timestamp": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "Barrel/Temperature.average": {
+   "sources": [
+    "Barrel temperature [deg F]"
+   ],
+   "src_unit": "degF",
+   "reduce": "mean",
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "ScrewDrive/PathFeedrate.actual": {
+   "sources": [
+    "ScrewDriveFeedAct"
+   ],
+   "src_unit": "m/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND"
+  },
+  "Mold/PathFeedrate": {
+   "sources": [
+    "mol_f"
+   ],
+   "src_unit": "m/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND"
+  },
+  "Mold/Flow": {
+   "sources": [
+    "Mold volume flow"
+   ],
+   "src_unit": "gallon/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  },
+  "Barrel/Torque": {
+   "sources": [
+    "WT-660"
+   ],
+   "src_unit": "ft*lbf",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "NEWTON_METER"
+  }
+ },
+ "C_test_17": {
+  "Machine/DeviceUuid": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  },
+  "Conveyor/Position": {
+   "sources": [
+    "ConveyorPosition"
+   ],
+   "src_unit": "cm",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "MILLIMETER"
+  },
+  "HeatSealer/PressureAbsolute": {
+   "sources": [
+    "PT-287"
+   ],
+   "src_unit": "bar",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "HeatSealer/HumidityRelative": {
+   "sources": [
+    "Heat sealer relative humidity"
+   ],
+   "src_unit": "percent",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "PERCENT"
+  },
+  "MainDrive/AmperageAc": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "AMPERE"
+  },
+  "Conveyor/Temperature": {
+   "sources": [
+    "ConveyorTmp [deg F]"
+   ],
+   "src_unit": "degF",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "MainDrive/Frequency": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "HERTZ"
+  },
+  "FilmUnwinder/Torque": {
+   "sources": [
+    "WT-288"
+   ],
+   "src_unit": "N*m",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "NEWTON_METER"
+  }
+ },
+ "C_test_18": {
+  "Condenser/Pressure": {
+   "sources": [
+    "CondenserP"
+   ],
+   "src_unit": "kgf/cm**2",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "Chiller/Timestamp": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "Condenser/PathFeedrate.commanded": {
+   "sources": [
+    "SI-555S"
+   ],
+   "src_unit": "inch/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND"
+  },
+  "ChilledWaterLoop/Flow": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  },
+  "ChillerCompressor/AccumulatedTime": {
+   "sources": [
+    "ChillerCompressorRuntime"
+   ],
+   "src_unit": "hour",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "SECOND"
+  },
+  "Condenser/RotaryVelocity": {
+   "sources": [
+    "Condenser rotational speed"
+   ],
+   "src_unit": "revolution/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  },
+  "Evaporator/Temperature": {
+   "sources": [
+    "EvaporatorTemp"
+   ],
+   "src_unit": "kelvin",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "ChilledWaterLoop/Torque": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "NEWTON_METER"
+  }
+ },
+ "C_test_19": {
+  "DieHead/Torque": {
+   "sources": [
+    "WT-794"
+   ],
+   "src_unit": "N*m",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "NEWTON_METER"
+  },
+  "ScrewDriveMotor/Flow": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  },
+  "MeltPump/Temperature": {
+   "sources": [
+    "MeltPumpTmp"
+   ],
+   "src_unit": "degF",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Extruder/Timestamp": {
+   "sources": [
+    "t_meas"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "Part/PartUniqueId": {
+   "sources": [
+    "PartSN"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  },
+  "DieHead/Pressure": {
+   "sources": [
+    "Die head pressure"
+   ],
+   "src_unit": "kgf/cm**2",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "ScrewDriveMotor/Position": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "MILLIMETER"
+  },
+  "DieHead/Temperature.average": {
+   "sources": [
+    "DieHeadTmp"
+   ],
+   "src_unit": "kelvin",
+   "reduce": "mean",
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  }
+ },
+ "C_test_20": {
+  "ExhaustStack/PathFeedrate.actual": {
+   "sources": [
+    "exhsta_fr_act"
+   ],
+   "src_unit": "inch/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND"
+  },
+  "Furnace/Timestamp": {
+   "sources": [
+    "ts"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "CombustionAirFan/Pressure": {
+   "sources": [
+    "comair_press"
+   ],
+   "src_unit": "psi",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "Burner/VoltageAc": {
+   "sources": [
+    "Burner voltage"
+   ],
+   "src_unit": "V",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "VOLT"
+  },
+  "CombustionChamber/PathFeedrate": {
+   "sources": [
+    "SI-597"
+   ],
+   "src_unit": "mm/s",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND"
+  },
+  "ExhaustStack/ElectricalEnergy": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "WATT_SECOND"
+  },
+  "Burner/Flow": {
+   "sources": [
+    "bur_flw [m³/h]"
+   ],
+   "src_unit": "m**3/h",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  },
+  "Machine/DeviceUuid": {
+   "sources": [
+    "machine_uid"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  }
+ },
+ "C_test_21": {
+  "Asset/DeviceUuid": {
+   "sources": [
+    "asset_guid"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  },
+  "HydraulicUnit/Frequency": {
+   "sources": [
+    "HydraulicUnitHz"
+   ],
+   "src_unit": "Hz",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "HERTZ"
+  },
+  "Mold/Temperature": {
+   "sources": [
+    "TT-555"
+   ],
+   "src_unit": "degR",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "InjectionMolding/Timestamp": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "Mold/Wattage": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "HydraulicUnit/VoltageAc": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "VOLT"
+  },
+  "Mold/Pressure": {
+   "sources": [
+    "Mold pressure"
+   ],
+   "src_unit": "kPa",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "Mold/Torque.average": {
+   "sources": [
+    "mol_trq_avg"
+   ],
+   "src_unit": "ft*lbf",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "NEWTON_METER"
+  }
+ },
+ "C_test_22": {
+  "Asset/DeviceUuid": {
+   "sources": [
+    "asset_uid"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  },
+  "MainDrive/RotaryVelocity.actual": {
+   "sources": [
+    "ST-808A"
+   ],
+   "src_unit": "revolution/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  },
+  "MainDrive/AmperageAc.average": {
+   "sources": [
+    "IT-809A"
+   ],
+   "src_unit": "mA",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "AMPERE"
+  },
+  "FilmUnwinder/Wattage": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "Conveyor/AmperageAc.average": {
+   "sources": [
+    "IT-811"
+   ],
+   "src_unit": "A",
+   "reduce": "mean",
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "AMPERE"
+  },
+  "FilmUnwinder/Torque": {
+   "sources": [
+    "WT-812"
+   ],
+   "src_unit": "N*m",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "NEWTON_METER"
+  },
+  "FilmUnwinder/Temperature": {
+   "sources": [
+    "filunw_temp [°R]"
+   ],
+   "src_unit": "degR",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Conveyor/Pressure": {
+   "sources": [
+    "Conveyor pressure"
+   ],
+   "src_unit": "kPa",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  }
+ },
+ "C_test_23": {
+  "Evaporator/Position": {
+   "sources": [
+    "Evaporator position"
+   ],
+   "src_unit": "mm",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "MILLIMETER"
+  },
+  "ChilledWaterLoop/Wattage.average": {
+   "sources": [
+    "JT-380"
+   ],
+   "src_unit": "kW",
+   "reduce": "mean",
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "Condenser/Pressure": {
+   "sources": [
+    "con_press [MPa]"
+   ],
+   "src_unit": "MPa",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "ChilledWaterLoop/AmperageAc": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "AMPERE"
+  },
+  "Evaporator/PressureAbsolute": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "ChillerCompressor/Mass": {
+   "sources": [
+    "ChillerCompressorMass"
+   ],
+   "src_unit": "lb",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "KILOGRAM"
+  },
+  "Evaporator/Temperature.actual": {
+   "sources": [
+    "EvaporatorTAct"
+   ],
+   "src_unit": "degC",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "ChilledWaterLoop/Torque": {
+   "sources": [
+    "WT-383"
+   ],
+   "src_unit": "N*m",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "NEWTON_METER"
+  }
+ },
+ "C_test_24": {
+  "DieHead/VoltageAc": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "VOLT"
+  },
+  "DieHead/Position": {
+   "sources": [
+    "ZT-203"
+   ],
+   "src_unit": "um",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "MILLIMETER"
+  },
+  "Part/PartUniqueId": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  },
+  "DieHead/Temperature": {
+   "sources": [
+    "DieHeadTemp"
+   ],
+   "src_unit": "degF",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "ScrewDriveMotor/Temperature": {
+   "sources": [
+    "ScrewDriveMotorTmp [°R]"
+   ],
+   "src_unit": "degR",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "ScrewDriveMotor/AmperageAc.average": {
+   "sources": [
+    "ScrewDriveMotorI"
+   ],
+   "src_unit": "A",
+   "reduce": "mean",
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "AMPERE"
+  },
+  "MeltPump/PathFeedrate": {
+   "sources": [
+    "melpum_feed"
+   ],
+   "src_unit": "mm/s",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND"
+  },
+  "DieHead/RotaryVelocity.actual": {
+   "sources": [
+    "Die head rotational speed act"
+   ],
+   "src_unit": "revolution/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  }
+ },
+ "C_test_25": {
+  "CombustionAirFan/Flow": {
+   "sources": [
+    "comair_flw"
+   ],
+   "src_unit": "L/min",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  },
+  "Asset/DeviceUuid": {
+   "sources": [
+    "asset_uid"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  },
+  "Burner/Wattage": {
+   "sources": [
+    "JT-831"
+   ],
+   "src_unit": "W",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "CombustionAirFan/RotaryVelocity.commanded": {
+   "sources": [
+    "Combustion air fan rotational speed sp"
+   ],
+   "src_unit": "revolution/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  },
+  "CombustionChamber/Torque": {
+   "sources": [
+    "CombustionChamberTrq"
+   ],
+   "src_unit": "kN*m",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "NEWTON_METER"
+  },
+  "CombustionAirFan/PressureAbsolute": {
+   "sources": [
+    "CombustionAirFanPA"
+   ],
+   "src_unit": "kPa",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "CombustionAirFan/Temperature.maximum": {
+   "sources": [
+    "CombustionAirFanTempMax"
+   ],
+   "src_unit": "kelvin",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "CombustionAirFan/Pressure": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  }
+ },
+ "C_test_26": {
+  "HydraulicUnit/AmperageAc": {
+   "sources": [
+    "IT-270"
+   ],
+   "src_unit": "A",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "AMPERE"
+  },
+  "Barrel/Torque": {
+   "sources": [
+    "WT-271"
+   ],
+   "src_unit": "N*m",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "NEWTON_METER"
+  },
+  "Barrel/Pressure": {
+   "sources": [
+    "Barrel pressure [PSI]"
+   ],
+   "src_unit": "psi",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "Machine/DeviceUuid": {
+   "sources": [
+    "machine_uid"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  },
+  "HydraulicUnit/Temperature.actual": {
+   "sources": [
+    "hyduni_t_act"
+   ],
+   "src_unit": "degC",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "ScrewDrive/Mass": {
+   "sources": [
+    "WT-273"
+   ],
+   "src_unit": "lb",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "KILOGRAM"
+  },
+  "InjectionMolding/Timestamp": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "Barrel/PathFeedrate": {
+   "sources": [
+    "BarrelF"
+   ],
+   "src_unit": "mm/s",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND"
+  }
+ },
+ "C_test_27": {
+  "Conveyor/VoltageAc": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "VOLT"
+  },
+  "Conveyor/Wattage.average": {
+   "sources": [
+    "con_p"
+   ],
+   "src_unit": "MW",
+   "reduce": "mean",
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "FilmUnwinder/HumidityRelative": {
+   "sources": [
+    "MT-391"
+   ],
+   "src_unit": "percent",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "PERCENT"
+  },
+  "MainDrive/RotaryVelocity.commanded": {
+   "sources": [
+    "maidri_speed_sp"
+   ],
+   "src_unit": "revolution/second",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  },
+  "MainDrive/Pressure": {
+   "sources": [
+    "PT-393"
+   ],
+   "src_unit": "kPa",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "PackagingLine/Timestamp": {
+   "sources": [
+    "ts"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "Asset/DeviceUuid": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  },
+  "HeatSealer/Torque": {
+   "sources": [
+    "WT-394"
+   ],
+   "src_unit": "N*m",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "NEWTON_METER"
+  }
+ },
+ "C_test_28": {
+  "Chiller/Timestamp": {
+   "sources": [
+    "t_meas"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "ChilledWaterLoop/Torque": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "NEWTON_METER"
+  },
+  "ChilledWaterLoop/Temperature": {
+   "sources": [
+    "Chilled water loop temperature"
+   ],
+   "src_unit": "degF",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "ChillerCompressor/PathFeedrate": {
+   "sources": [
+    "ChillerCompressorF"
+   ],
+   "src_unit": "inch/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND"
+  },
+  "Evaporator/PathFeedrate.actual": {
+   "sources": [
+    "EvaporatorFeedAct"
+   ],
+   "src_unit": "inch/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND"
+  },
+  "ChilledWaterLoop/AmperageAc": {
+   "sources": [
+    "ChilledWaterLoopI [amps]"
+   ],
+   "src_unit": "A",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "AMPERE"
+  },
+  "ChillerCompressor/Temperature": {
+   "sources": [
+    "chicom_tmp"
+   ],
+   "src_unit": "degC",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "ChillerCompressor/Torque": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "NEWTON_METER"
+  }
+ },
+ "C_test_29": {
+  "Extruder/Timestamp": {
+   "sources": [
+    "timestamp"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "DieHead/RotaryVelocity.actual": {
+   "sources": [
+    "ST-396A"
+   ],
+   "src_unit": "revolution/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  },
+  "MeltPump/Flow": {
+   "sources": [
+    "MeltPumpFlw"
+   ],
+   "src_unit": "m**3/h",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  },
+  "Machine/DeviceUuid": {
+   "sources": [
+    "MachineUUID"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  },
+  "DieHead/Temperature": {
+   "sources": [
+    "TT-397"
+   ],
+   "src_unit": "degR",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "DieHead/PathFeedrate": {
+   "sources": [
+    "SI-398"
+   ],
+   "src_unit": "m/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND"
+  },
+  "MeltPump/RotaryVelocity": {
+   "sources": [
+    "Melt pump rotational speed"
+   ],
+   "src_unit": "revolution/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  },
+  "ExtruderBarrelZone1/RotaryVelocity": {
+   "sources": [
+    "ST-399"
+   ],
+   "src_unit": "revolution/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  }
+ },
+ "C_test_30": {
+  "CombustionChamber/PathFeedrate.commanded": {
+   "sources": [
+    "Combustion chamber feed rate sp [ipm]"
+   ],
+   "src_unit": "inch/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND"
+  },
+  "CombustionAirFan/Temperature": {
+   "sources": [
+    "TT-549"
+   ],
+   "src_unit": "degF",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Burner/Wattage": {
+   "sources": [
+    "Burner power"
+   ],
+   "src_unit": "hp",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "CombustionAirFan/AccumulatedTime": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "SECOND"
+  },
+  "Furnace/Timestamp": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "Machine/DeviceUuid": {
+   "sources": [
+    "machine_uid"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  },
+  "CombustionChamber/Wattage": {
+   "sources": [
+    "JT-552"
+   ],
+   "src_unit": "MW",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "WATT"
+  }
+ },
+ "C_test_31": {
+  "InjectionMolding/Timestamp": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "Barrel/Position": {
+   "sources": [
+    "ZT-417"
+   ],
+   "src_unit": "cm",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "MILLIMETER"
+  },
+  "HydraulicUnit/RotaryVelocity": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  },
+  "Mold/Torque.maximum": {
+   "sources": [
+    "Mold torque max"
+   ],
+   "src_unit": "N*m",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "NEWTON_METER"
+  },
+  "HydraulicUnit/Wattage": {
+   "sources": [
+    "HydraulicUnitPwr"
+   ],
+   "src_unit": "W",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "Barrel/Wattage": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "Asset/DeviceUuid": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  },
+  "HydraulicUnit/Temperature": {
+   "sources": [
+    "TT-420"
+   ],
+   "src_unit": "degF",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  }
+ },
+ "C_test_32": {
+  "MainDrive/Flow": {
+   "sources": [
+    "FT-569"
+   ],
+   "src_unit": "L/min",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  },
+  "FilmUnwinder/Wattage": {
+   "sources": [
+    "JT-570"
+   ],
+   "src_unit": "kW",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "Conveyor/Wattage": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "HeatSealer/Wattage": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "Asset/DeviceUuid": {
+   "sources": [
+    "asset_uid"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  },
+  "FilmUnwinder/PathFeedrate.actual": {
+   "sources": [
+    "filunw_fr_act"
+   ],
+   "src_unit": "inch/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND"
+  },
+  "HeatSealer/PathFeedrate": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND"
+  },
+  "Conveyor/Temperature": {
+   "sources": [
+    "con_tmp [degrees Fahrenheit]"
+   ],
+   "src_unit": "degF",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  }
+ },
+ "C_test_33": {
+  "ChillerCompressor/Flow": {
+   "sources": [
+    "FT-355"
+   ],
+   "src_unit": "gallon/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  },
+  "Condenser/Temperature": {
+   "sources": [
+    "con_t"
+   ],
+   "src_unit": "degF",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Chiller/Timestamp": {
+   "sources": [
+    "ts"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "Condenser/AmperageAc": {
+   "sources": [
+    "IT-356"
+   ],
+   "src_unit": "mA",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "AMPERE"
+  },
+  "Evaporator/Flow": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  },
+  "ChillerCompressor/Wattage.average": {
+   "sources": [
+    "chicom_p [MW]"
+   ],
+   "src_unit": "MW",
+   "reduce": "mean",
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "Evaporator/Pressure": {
+   "sources": [
+    "PT-358"
+   ],
+   "src_unit": "psi",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  }
+ },
+ "C_test_34": {
+  "ExtruderBarrelZone1/PathFeedrate": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND"
+  },
+  "MeltPump/RotaryVelocity.maximum": {
+   "sources": [
+    "ST-283M"
+   ],
+   "src_unit": "revolution/second",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  },
+  "Extruder/Timestamp": {
+   "sources": [
+    "ts"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "ExtruderBarrelZone1/Torque": {
+   "sources": [
+    "ExtruderBarrelZone1Torque"
+   ],
+   "src_unit": "N*m",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "NEWTON_METER"
+  },
+  "ScrewDriveMotor/Pressure.average": {
+   "sources": [
+    "scrdri_press"
+   ],
+   "src_unit": "psi",
+   "reduce": "mean",
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "Asset/DeviceUuid": {
+   "sources": [
+    "AssetUUID"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  },
+  "DieHead/Flow": {
+   "sources": [
+    "DieHeadFlw"
+   ],
+   "src_unit": "m**3/h",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  },
+  "ScrewDriveMotor/PressureAbsolute": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  }
+ },
+ "C_test_35": {
+  "Burner/Torque": {
+   "sources": [
+    "BurnerTorque"
+   ],
+   "src_unit": "N*m",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "NEWTON_METER"
+  },
+  "CombustionAirFan/Temperature": {
+   "sources": [
+    "CombustionAirFanT"
+   ],
+   "src_unit": "degF",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Burner/Position": {
+   "sources": [
+    "Burner position"
+   ],
+   "src_unit": "inch",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "MILLIMETER"
+  },
+  "ExhaustStack/Flow": {
+   "sources": [
+    "exhsta_q [gpm]"
+   ],
+   "src_unit": "gallon/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  },
+  "Burner/Flow": {
+   "sources": [
+    "FT-253"
+   ],
+   "src_unit": "L/s",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  },
+  "Burner/AmperageAc": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "AMPERE"
+  },
+  "Furnace/Timestamp": {
+   "sources": [
+    "t_meas"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "ExhaustStack/Temperature.maximum": {
+   "sources": [
+    "exhsta_tmp_max"
+   ],
+   "src_unit": "degC",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  }
+ },
+ "C_test_36": {
+  "Workpiece/PartUniqueId": {
+   "sources": [
+    "workpiece_id"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  },
+  "HydraulicUnit/Flow.maximum": {
+   "sources": [
+    "HydraulicUnitQMax"
+   ],
+   "src_unit": "m**3/h",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "LITER/SECOND"
+  },
+  "Mold/Load": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "PERCENT"
+  },
+  "InjectionMolding/Timestamp": {
+   "sources": [
+    "timestamp"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "Barrel/RotaryVelocity.commanded": {
+   "sources": [
+    "ST-792S"
+   ],
+   "src_unit": "revolution/minute",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  },
+  "ScrewDrive/PressureAbsolute": {
+   "sources": [
+    "ScrewDriveP [mbar]"
+   ],
+   "src_unit": "mbar",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "Mold/Temperature": {
+   "sources": [
+    "TT-793"
+   ],
+   "src_unit": "degF",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Barrel/AmperageAc": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "AMPERE"
+  }
+ },
+ "C_test_37": {
+  "Asset/DeviceUuid": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  },
+  "MainDrive/PressureAbsolute": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "Conveyor/Wattage": {
+   "sources": [
+    "ConveyorP"
+   ],
+   "src_unit": "MW",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "dimension_trap"
+   ],
+   "rationale": "latent truth (dimension_trap)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "MainDrive/Temperature": {
+   "sources": [
+    "MainDriveT [F]"
+   ],
+   "src_unit": "degF",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "HeatSealer/Wattage.average": {
+   "sources": [
+    "JT-795"
+   ],
+   "src_unit": "MW",
+   "reduce": "mean",
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "PackagingLine/Timestamp": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "MainDrive/AmperageAc.average": {
+   "sources": [
+    "MainDriveCurrAvg"
+   ],
+   "src_unit": "mA",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "AMPERE"
+  }
+ },
+ "C_test_38": {
+  "ChilledWaterLoop/VoltageAc": {
+   "sources": [
+    "Chilled water loop voltage"
+   ],
+   "src_unit": "V",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identity"
+   ],
+   "rationale": "latent truth (identity)",
+   "ops": null,
+   "target_unit": "VOLT"
+  },
+  "ChilledWaterLoop/Temperature.commanded": {
+   "sources": [
+    "ChilledWaterLoopTempSp"
+   ],
+   "src_unit": "degC",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "setpoint"
+   ],
+   "rationale": "latent truth (setpoint)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "Evaporator/Pressure": {
+   "sources": [
+    "PT-299"
+   ],
+   "src_unit": "kPa",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "scale_conversion"
+   ],
+   "rationale": "latent truth (scale_conversion)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "ChilledWaterLoop/Wattage.average": {
+   "sources": [
+    "JT-300A"
+   ],
+   "src_unit": "kW",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "WATT"
+  },
+  "Machine/DeviceUuid": {
+   "sources": [
+    "machine_guid"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  },
+  "Evaporator/AmperageAc.average": {
+   "sources": [
+    "IT-301"
+   ],
+   "src_unit": "mA",
+   "reduce": "mean",
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "AMPERE"
+  },
+  "Chiller/Timestamp": {
+   "sources": [
+    "ts"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "ChilledWaterLoop/Temperature": {
+   "sources": [
+    "Chilled water loop temperature"
+   ],
+   "src_unit": "degC",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "missing_metadata"
+   ],
+   "rationale": "latent truth (missing_metadata)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  }
+ },
+ "C_test_39": {
+  "DieHead/Temperature": {
+   "sources": [
+    "TT-520"
+   ],
+   "src_unit": "kelvin",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "offset_conversion"
+   ],
+   "rationale": "latent truth (offset_conversion)",
+   "ops": null,
+   "target_unit": "CELSIUS"
+  },
+  "ExtruderBarrelZone1/PathFeedrate": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "valid_non_match"
+   ],
+   "rationale": "latent truth (valid_non_match)",
+   "ops": null,
+   "target_unit": "MILLIMETER/SECOND"
+  },
+  "Workpiece/PartUniqueId": {
+   "sources": [
+    "WorkpieceSN"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "identifier"
+   ],
+   "rationale": "latent truth (identifier)",
+   "ops": null,
+   "target_unit": null
+  },
+  "Extruder/Timestamp": {
+   "sources": [
+    "sample_time"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "temporal"
+   ],
+   "rationale": "latent truth (temporal)",
+   "ops": null,
+   "target_unit": null
+  },
+  "MeltPump/RotaryVelocity.average": {
+   "sources": [
+    "ST-521A"
+   ],
+   "src_unit": "revolution/second",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "aggregation"
+   ],
+   "rationale": "latent truth (aggregation)",
+   "ops": null,
+   "target_unit": "REVOLUTION/MINUTE"
+  },
+  "DieHead/Pressure": {
+   "sources": [
+    "Die head pressure [kgf/cm2]"
+   ],
+   "src_unit": "kgf/cm**2",
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "pressure_reference"
+   ],
+   "rationale": "latent truth (pressure_reference)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  },
+  "ScrewDriveMotor/Pressure": {
+   "sources": [],
+   "src_unit": null,
+   "reduce": null,
+   "status": "synthetic",
+   "tags": [
+    "cardinality"
+   ],
+   "rationale": "latent truth (cardinality)",
+   "ops": null,
+   "target_unit": "PASCAL"
+  }
+ }
+}

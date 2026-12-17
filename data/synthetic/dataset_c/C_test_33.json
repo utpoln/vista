@@ -1,0 +1,205 @@
+{
+ "pair_id": "C_test_33",
+ "dataset": "C",
+ "family": "chiller",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_33_source",
+  "role": "source",
+  "family": "chiller",
+  "description": "Synthetic chiller telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "PT-358",
+    "datatype": "float",
+    "description": "evaporator pressure above ambient in psi(g)",
+    "sample_values": [
+     60.85458,
+     104.15435,
+     103.56282
+    ]
+   },
+   {
+    "name": "FT-357",
+    "datatype": "float",
+    "description": "evaporator: mass flow reading in kg/min",
+    "sample_values": [
+     67.1033,
+     52.40604,
+     38.13855
+    ]
+   },
+   {
+    "name": "FT-355",
+    "datatype": "float",
+    "description": "volume flow, chiller compressor",
+    "sample_values": [
+     148.05048,
+     214.35661,
+     163.65409
+    ]
+   },
+   {
+    "name": "chicom_tmp",
+    "datatype": "float",
+    "description": "temperature sensed at chiller compressor",
+    "unit": "deg C",
+    "sample_values": [
+     53.39188,
+     64.94693,
+     29.42571
+    ]
+   },
+   {
+    "name": "IT-356",
+    "datatype": "float",
+    "description": "condenser: current reading in mA",
+    "sample_values": [
+     34838.96126,
+     35327.19014,
+     10663.60338
+    ]
+   },
+   {
+    "name": "con_f [m/min]",
+    "datatype": "float",
+    "description": "condenser: feed rate reading",
+    "sample_values": [
+     1.34474,
+     0.39078,
+     0.34341
+    ]
+   },
+   {
+    "name": "chicom_p [MW]",
+    "datatype": "float",
+    "description": "20-point power trace per cycle at chiller compressor",
+    "structure": "array[20]",
+    "sample_values": [
+     [
+      0.0422,
+      0.04137,
+      0.04285,
+      0.0436,
+      0.04506,
+      0.04472
+     ],
+     [
+      0.01252,
+      0.01278,
+      0.01279,
+      0.01309,
+      0.01283,
+      0.01305
+     ]
+    ]
+   },
+   {
+    "name": "load_ts",
+    "datatype": "timestamp",
+    "description": "time the historian received the value",
+    "sample_values": [
+     "2026-03-01T08:07:08",
+     "2026-03-01T08:10:31",
+     "2026-03-01T08:08:47"
+    ]
+   },
+   {
+    "name": "ts",
+    "datatype": "timestamp",
+    "description": "timestamp when the value was sampled by the sensor",
+    "sample_values": [
+     "2026-03-01T08:00:03",
+     "2026-03-01T08:01:03",
+     "2026-03-01T08:02:00"
+    ]
+   },
+   {
+    "name": "con_t",
+    "datatype": "float",
+    "description": "condenser: temperature reading",
+    "unit": "degrees Fahrenheit",
+    "sample_values": [
+     101.30053,
+     159.34431,
+     142.2799
+    ]
+   },
+   {
+    "name": "Evaporator volume flow [lpm]",
+    "datatype": "float",
+    "description": "volume flow, evaporator",
+    "sample_values": [
+     966.84188,
+     654.06117,
+     149.69014
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_33_target",
+  "role": "target",
+  "family": "chiller",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "ChillerCompressor/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: chiller compressor."
+   },
+   {
+    "name": "Evaporator/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: evaporator."
+   },
+   {
+    "name": "Chiller/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: chiller."
+   },
+   {
+    "name": "ChillerCompressor/Wattage.average",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: chiller compressor. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Evaporator/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: evaporator."
+   },
+   {
+    "name": "Condenser/AmperageAc",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: condenser."
+   },
+   {
+    "name": "Condenser/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: condenser."
+   }
+  ]
+ }
+}

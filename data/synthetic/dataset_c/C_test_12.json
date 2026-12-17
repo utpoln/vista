@@ -1,0 +1,243 @@
+{
+ "pair_id": "C_test_12",
+ "dataset": "C",
+ "family": "packaging_line",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_12_source",
+  "role": "source",
+  "family": "packaging_line",
+  "description": "Synthetic packaging line telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "HeatSealerPwr [KW]",
+    "datatype": "float",
+    "description": "heat sealer: power reading",
+    "sample_values": [
+     7.67127,
+     20.46442,
+     18.04486
+    ]
+   },
+   {
+    "name": "TT-590",
+    "datatype": "float",
+    "description": "temperature, main drive in Kelvin",
+    "sample_values": [
+     301.93603,
+     363.04872,
+     348.3774
+    ]
+   },
+   {
+    "name": "SI-594A",
+    "datatype": "float",
+    "description": "physical feed rate of main drive",
+    "unit": "m/min",
+    "sample_values": [
+     1.18941,
+     1.30466,
+     1.01006
+    ]
+   },
+   {
+    "name": "filunw_p",
+    "datatype": "float",
+    "description": "power sensed at film unwinder",
+    "unit": "MW",
+    "sample_values": [
+     0.0057,
+     0.03635,
+     0.03763
+    ]
+   },
+   {
+    "name": "SI-591",
+    "datatype": "float",
+    "description": "feed rate, film unwinder",
+    "unit": "ipm",
+    "sample_values": [
+     12.8281,
+     46.84784,
+     108.87862
+    ]
+   },
+   {
+    "name": "Film unwinder energy consumption",
+    "datatype": "float",
+    "description": "energy consumption sensed at film unwinder in MWh",
+    "sample_values": [
+     0.01556,
+     0.00489,
+     0.02077
+    ]
+   },
+   {
+    "name": "PT-593",
+    "datatype": "float",
+    "description": "main drive pressure, absolute",
+    "unit": "psi(a)",
+    "sample_values": [
+     65.00974,
+     107.97759,
+     121.50056
+    ]
+   },
+   {
+    "name": "con_temp",
+    "datatype": "float",
+    "description": "temperature sensed at conveyor",
+    "unit": "deg C",
+    "sample_values": [
+     73.71615,
+     45.29707,
+     84.32668
+    ]
+   },
+   {
+    "name": "PT-592G",
+    "datatype": "float",
+    "description": "gage pressure, main drive",
+    "unit": "MPa",
+    "sample_values": [
+     0.3469,
+     0.64315,
+     0.73639
+    ]
+   },
+   {
+    "name": "MainDriveFSp [m/min]",
+    "datatype": "float",
+    "description": "requested feed rate, main drive",
+    "sample_values": [
+     1.2,
+     1.32,
+     1.02
+    ]
+   },
+   {
+    "name": "maidri_tmp",
+    "datatype": "float",
+    "description": "20-point temperature trace per cycle at main drive",
+    "structure": "array[20]",
+    "unit": "C",
+    "sample_values": [
+     [
+      28.76316,
+      29.52466,
+      29.11726,
+      30.01735,
+      30.30742,
+      30.12621
+     ],
+     [
+      90.36627,
+      92.01215,
+      93.748,
+      94.03406,
+      93.8114,
+      95.06588
+     ]
+    ]
+   },
+   {
+    "name": "filunw_rpm",
+    "datatype": "float",
+    "description": "rotational speed sensed at film unwinder",
+    "unit": "rps",
+    "sample_values": [
+     40.67885,
+     10.33123,
+     12.60077
+    ]
+   },
+   {
+    "name": "ConveyorN",
+    "datatype": "float",
+    "description": "conveyor: rotational speed reading",
+    "unit": "1/min",
+    "sample_values": [
+     761.46414,
+     2987.06387,
+     2224.47535
+    ]
+   },
+   {
+    "name": "heasea_q",
+    "datatype": "float",
+    "description": "volume flow, heat sealer",
+    "sample_values": [
+     13.26221,
+     19.38152,
+     66.88735
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_12_target",
+  "role": "target",
+  "family": "packaging_line",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "HeatSealer/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: heat sealer."
+   },
+   {
+    "name": "MainDrive/PressureAbsolute",
+    "category": "SAMPLE",
+    "type": "PRESSURE_ABSOLUTE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE_ABSOLUTE: force per unit area measured relative to a vacuum. Component: main drive."
+   },
+   {
+    "name": "Conveyor/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: conveyor."
+   },
+   {
+    "name": "FilmUnwinder/PathFeedrate",
+    "category": "SAMPLE",
+    "type": "PATH_FEEDRATE",
+    "unit": "MILLIMETER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect PATH_FEEDRATE: feedrate for the axes, or a single axis, associated with a {{block(Path)}} component. Component: film unwinder."
+   },
+   {
+    "name": "MainDrive/PathFeedrate.actual",
+    "category": "SAMPLE",
+    "type": "PATH_FEEDRATE",
+    "unit": "MILLIMETER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect PATH_FEEDRATE: feedrate for the axes, or a single axis, associated with a {{block(Path)}} component. Component: main drive. subType: ACTUAL.",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "FilmUnwinder/ElectricalEnergy",
+    "category": "SAMPLE",
+    "type": "ELECTRICAL_ENERGY",
+    "unit": "WATT_SECOND",
+    "datatype": "float",
+    "description": "MTConnect ELECTRICAL_ENERGY: {{block(Wattage)}} used or generated by a component over an interval of time. Component: film unwinder."
+   },
+   {
+    "name": "MainDrive/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: main drive."
+   }
+  ]
+ }
+}

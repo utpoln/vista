@@ -1,0 +1,276 @@
+{
+ "pair_id": "B_gasturbine",
+ "dataset": "B",
+ "family": "gasturbine",
+ "split": "test",
+ "source": {
+  "schema_id": "B_gasturbine_source",
+  "role": "source",
+  "family": "gasturbine",
+  "description": "Gas Turbine CO and NOx Emission Data Set (UCI id 551): 36733 instances of 11 sensor measures aggregated over one hour (by means of average or sum) from a gas turbine. Dates are not given in the instances.",
+  "attributes": [
+   {
+    "name": "year",
+    "datatype": "integer",
+    "unit": null,
+    "description": "year of the measurement (dates are not given in the instances)",
+    "sample_values": [
+     2011.0,
+     2011.0,
+     2011.0
+    ],
+    "extra": {
+     "column": "year"
+    }
+   },
+   {
+    "name": "AT",
+    "datatype": "float",
+    "unit": "C",
+    "description": "Ambient temperature (AT)",
+    "sample_values": [
+     4.5878,
+     4.2932,
+     3.9045
+    ],
+    "extra": {
+     "column": "AT"
+    }
+   },
+   {
+    "name": "AP",
+    "datatype": "float",
+    "unit": "mbar",
+    "description": "Ambient pressure (AP)",
+    "sample_values": [
+     1018.7,
+     1018.3,
+     1018.4
+    ],
+    "extra": {
+     "column": "AP"
+    }
+   },
+   {
+    "name": "AH",
+    "datatype": "float",
+    "unit": "%",
+    "description": "Ambient humidity (AH)",
+    "sample_values": [
+     83.675,
+     84.235,
+     84.858
+    ],
+    "extra": {
+     "column": "AH"
+    }
+   },
+   {
+    "name": "AFDP",
+    "datatype": "float",
+    "unit": "mbar",
+    "description": "Air filter difference pressure (AFDP)",
+    "sample_values": [
+     3.5758,
+     3.5709,
+     3.5828
+    ],
+    "extra": {
+     "column": "AFDP"
+    }
+   },
+   {
+    "name": "GTEP",
+    "datatype": "float",
+    "unit": "mbar",
+    "description": "Gas turbine exhaust pressure (GTEP)",
+    "sample_values": [
+     23.979,
+     23.951,
+     23.99
+    ],
+    "extra": {
+     "column": "GTEP"
+    }
+   },
+   {
+    "name": "TIT",
+    "datatype": "float",
+    "unit": "C",
+    "description": "Turbine inlet temperature (TIT)",
+    "sample_values": [
+     1086.2,
+     1086.1,
+     1086.5
+    ],
+    "extra": {
+     "column": "TIT"
+    }
+   },
+   {
+    "name": "TAT",
+    "datatype": "float",
+    "unit": "C",
+    "description": "Turbine after temperature (TAT)",
+    "sample_values": [
+     549.83,
+     550.05,
+     550.19
+    ],
+    "extra": {
+     "column": "TAT"
+    }
+   },
+   {
+    "name": "TEY",
+    "datatype": "float",
+    "unit": "MWH",
+    "description": "Turbine energy yield (TEY)",
+    "sample_values": [
+     134.67,
+     134.67,
+     135.1
+    ],
+    "extra": {
+     "column": "TEY"
+    }
+   },
+   {
+    "name": "CDP",
+    "datatype": "float",
+    "unit": "mbar",
+    "description": "Compressor discharge pressure (CDP)",
+    "sample_values": [
+     11.898,
+     11.892,
+     12.042
+    ],
+    "extra": {
+     "column": "CDP"
+    }
+   },
+   {
+    "name": "CO",
+    "datatype": "float",
+    "unit": "mg/m3",
+    "description": "Carbon monoxide (CO)",
+    "sample_values": [
+     0.32663,
+     0.44784,
+     0.45144
+    ],
+    "extra": {
+     "column": "CO"
+    }
+   },
+   {
+    "name": "NOX",
+    "datatype": "float",
+    "unit": "mg/m3",
+    "description": "Nitrogen oxides (NOx)",
+    "sample_values": [
+     81.952,
+     82.377,
+     83.776
+    ],
+    "extra": {
+     "column": "NOX"
+    }
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "B_gasturbine_target",
+  "role": "target",
+  "family": "gasturbine",
+  "description": "MTConnect 2.7 device information model (researcher-constructed selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "Environment/Temperature.avg",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: Ambient air. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Environment/PressureAbsolute.avg",
+    "category": "SAMPLE",
+    "type": "PRESSURE_ABSOLUTE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE_ABSOLUTE: force per unit area measured relative to a vacuum. Component: Ambient air. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Environment/HumidityRelative.avg",
+    "category": "SAMPLE",
+    "type": "HUMIDITY_RELATIVE",
+    "unit": "PERCENT",
+    "datatype": "float",
+    "description": "MTConnect HUMIDITY_RELATIVE: amount of water vapor present expressed as a percent to reach saturation at the same temperature. Component: Ambient air. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Turbine/Temperature.inlet.avg",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: Gas turbine inlet. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Turbine/Temperature.exhaust.avg",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: Gas turbine exhaust (after turbine). Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Turbine/Pressure.exhaust.avg",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: Gas turbine exhaust. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Compressor/Pressure.discharge.avg",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: Compressor discharge. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Turbine/ElectricalEnergy",
+    "category": "SAMPLE",
+    "type": "ELECTRICAL_ENERGY",
+    "unit": "WATT_SECOND",
+    "datatype": "float",
+    "description": "MTConnect ELECTRICAL_ENERGY: {{block(Wattage)}} used or generated by a component over an interval of time. Component: Gas turbine generator."
+   },
+   {
+    "name": "Exhaust/Concentration",
+    "category": "SAMPLE",
+    "type": "CONCENTRATION",
+    "unit": "PERCENT",
+    "datatype": "float",
+    "description": "MTConnect CONCENTRATION: percentage of one component within a mixture of components. Component: Flue gas (CO)."
+   },
+   {
+    "name": "Device/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: Gas turbine."
+   }
+  ]
+ }
+}

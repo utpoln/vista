@@ -1,0 +1,3 @@
+v2-freeze commit: 89ab0d5ae018442ff724502c7d7f4eaf657a7d7d
+tagged: 2026-12-15T21:49:36Z
+frozen files:       28

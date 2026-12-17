@@ -1,0 +1,148 @@
+{
+ "pair_id": "F_magellan_fodors_zagats",
+ "dataset": "F",
+ "family": "magellan_fodors_zagats",
+ "split": "fresh",
+ "source": {
+  "schema_id": "F_magellan_fodors_zagats_source",
+  "role": "source",
+  "family": "magellan_fodors_zagats",
+  "description": null,
+  "attributes": [
+   {
+    "name": "id",
+    "datatype": "string",
+    "sample_values": [
+     "0",
+     "1",
+     "2"
+    ]
+   },
+   {
+    "name": "name",
+    "datatype": "string",
+    "sample_values": [
+     "` arnie morton \\ 's of chicago '",
+     "` art \\ 's delicatessen '",
+     "` hotel bel-air '"
+    ]
+   },
+   {
+    "name": "addr",
+    "datatype": "string",
+    "sample_values": [
+     "' 435 s. la cienega blv . '",
+     "' 12224 ventura blvd. '",
+     "' 701 stone canyon rd. '"
+    ]
+   },
+   {
+    "name": "city",
+    "datatype": "string",
+    "sample_values": [
+     "` los angeles '",
+     "` studio city '",
+     "` bel air '"
+    ]
+   },
+   {
+    "name": "phone",
+    "datatype": "string",
+    "sample_values": [
+     "310/246 -1501",
+     "818/762 -1221",
+     "310/472 -1211"
+    ]
+   },
+   {
+    "name": "type",
+    "datatype": "string",
+    "sample_values": [
+     "american",
+     "american",
+     "californian"
+    ]
+   },
+   {
+    "name": "class",
+    "datatype": "string",
+    "sample_values": [
+     "0",
+     "1",
+     "2"
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "F_magellan_fodors_zagats_target",
+  "role": "target",
+  "family": "magellan_fodors_zagats",
+  "description": null,
+  "attributes": [
+   {
+    "name": "id",
+    "datatype": "integer",
+    "sample_values": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "name": "name",
+    "datatype": "string",
+    "sample_values": [
+     "` apple pan the '",
+     "` asahi ramen '",
+     "` baja fresh '"
+    ]
+   },
+   {
+    "name": "addr",
+    "datatype": "string",
+    "sample_values": [
+     "' 10801 w. pico blvd. '",
+     "' 2027 sawtelle blvd. '",
+     "' 3345 kimber dr. '"
+    ]
+   },
+   {
+    "name": "city",
+    "datatype": "string",
+    "sample_values": [
+     "` west la '",
+     "` west la '",
+     "` westlake village '"
+    ]
+   },
+   {
+    "name": "phone",
+    "datatype": "string",
+    "sample_values": [
+     "310-475-3585",
+     "310-479-2231",
+     "805-498-4049"
+    ]
+   },
+   {
+    "name": "type",
+    "datatype": "string",
+    "sample_values": [
+     "american",
+     "` noodle shops '",
+     "mexican"
+    ]
+   },
+   {
+    "name": "class",
+    "datatype": "integer",
+    "sample_values": [
+     534,
+     535,
+     536
+    ]
+   }
+  ]
+ }
+}

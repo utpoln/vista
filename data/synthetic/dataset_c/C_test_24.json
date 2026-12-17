@@ -1,0 +1,217 @@
+{
+ "pair_id": "C_test_24",
+ "dataset": "C",
+ "family": "extruder",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_24_source",
+  "role": "source",
+  "family": "extruder",
+  "description": "Synthetic extruder telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "KQ-204",
+    "datatype": "float",
+    "description": "operating time, screw drive motor in hrs",
+    "sample_values": [
+     790.58849,
+     789.93203,
+     120.06025
+    ]
+   },
+   {
+    "name": "ScrewDriveMotorTmp [°R]",
+    "datatype": "float",
+    "description": "temperature sensed at screw drive motor",
+    "sample_values": [
+     538.07288,
+     578.8752,
+     625.73548
+    ]
+   },
+   {
+    "name": "ZT-203",
+    "datatype": "float",
+    "description": "die head: position reading in µm",
+    "sample_values": [
+     203341.96037,
+     108456.70534,
+     97281.69724
+    ]
+   },
+   {
+    "name": "PartNumber",
+    "datatype": "integer",
+    "description": "local part number on this line",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "melpum_feed",
+    "datatype": "float",
+    "description": "feed rate, melt pump",
+    "unit": "mm/s",
+    "sample_values": [
+     24.28318,
+     5.84813,
+     29.52912
+    ]
+   },
+   {
+    "name": "ScrewDriveMotorI",
+    "datatype": "float",
+    "description": "20-point current trace per cycle at screw drive motor",
+    "structure": "array[20]",
+    "unit": "amps",
+    "sample_values": [
+     [
+      39.45915,
+      38.82534,
+      40.21528,
+      40.52136,
+      41.18803,
+      41.82135
+     ],
+     [
+      36.87887,
+      37.50663,
+      38.30104,
+      38.22583,
+      38.87647,
+      39.25611
+     ]
+    ]
+   },
+   {
+    "name": "DieHeadNSp [r/min]",
+    "datatype": "float",
+    "description": "die head rotational speed demand",
+    "sample_values": [
+     1580.0,
+     2480.0,
+     2350.0
+    ]
+   },
+   {
+    "name": "diehea_feed",
+    "datatype": "float",
+    "description": "feed rate sensed at die head",
+    "unit": "ipm",
+    "sample_values": [
+     54.51769,
+     78.26589,
+     101.60844
+    ]
+   },
+   {
+    "name": "DieHeadTemp",
+    "datatype": "float",
+    "description": "die head: temperature reading",
+    "sample_values": [
+     170.69694,
+     103.32479,
+     111.31372
+    ]
+   },
+   {
+    "name": "PT-205",
+    "datatype": "float",
+    "description": "die head pressure above ambient",
+    "unit": "kPa(g)",
+    "sample_values": [
+     532.11701,
+     475.05924,
+     367.90889
+    ]
+   },
+   {
+    "name": "Die head rotational speed act",
+    "datatype": "float",
+    "description": "die head rotational speed, actual",
+    "unit": "r/min",
+    "sample_values": [
+     1555.06172,
+     2502.70379,
+     2349.61792
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_24_target",
+  "role": "target",
+  "family": "extruder",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "ScrewDriveMotor/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: screw drive motor."
+   },
+   {
+    "name": "DieHead/Position",
+    "category": "SAMPLE",
+    "type": "POSITION",
+    "unit": "MILLIMETER",
+    "datatype": "float",
+    "description": "MTConnect POSITION: point along an axis in a {{term(cartesian coordinate system)}}. Component: die head."
+   },
+   {
+    "name": "DieHead/VoltageAc",
+    "category": "SAMPLE",
+    "type": "VOLTAGE_AC",
+    "unit": "VOLT",
+    "datatype": "float",
+    "description": "MTConnect VOLTAGE_AC: electrical potential between two points in an electrical circuit in which the current periodically reverses direction. Component: die head."
+   },
+   {
+    "name": "Part/PartUniqueId",
+    "category": "EVENT",
+    "type": "PART_UNIQUE_ID",
+    "datatype": "string",
+    "description": "MTConnect PART_UNIQUE_ID: identifier given to a distinguishable, individual part. Component: part."
+   },
+   {
+    "name": "ScrewDriveMotor/AmperageAc.average",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: screw drive motor. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "DieHead/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: die head."
+   },
+   {
+    "name": "DieHead/RotaryVelocity.actual",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: die head. subType: ACTUAL.",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "MeltPump/PathFeedrate",
+    "category": "SAMPLE",
+    "type": "PATH_FEEDRATE",
+    "unit": "MILLIMETER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect PATH_FEEDRATE: feedrate for the axes, or a single axis, associated with a {{block(Path)}} component. Component: melt pump."
+   }
+  ]
+ }
+}

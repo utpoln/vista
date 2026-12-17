@@ -1,0 +1,224 @@
+{
+ "pair_id": "C_test_04",
+ "dataset": "C",
+ "family": "extruder",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_04_source",
+  "role": "source",
+  "family": "extruder",
+  "description": "Synthetic extruder telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "Melt pump pressure [MPa]",
+    "datatype": "float",
+    "description": "melt pump pressure above ambient",
+    "sample_values": [
+     0.48314,
+     0.33962,
+     0.24772
+    ]
+   },
+   {
+    "name": "sample_time",
+    "datatype": "timestamp",
+    "description": "timestamp when the value was sampled by the sensor",
+    "sample_values": [
+     "2026-03-01T08:00:00",
+     "2026-03-01T08:01:04",
+     "2026-03-01T08:02:02"
+    ]
+   },
+   {
+    "name": "melpum_l",
+    "datatype": "float",
+    "description": "load, melt pump",
+    "unit": "pct",
+    "sample_values": [
+     23.50444,
+     91.70168,
+     69.48448
+    ]
+   },
+   {
+    "name": "SI-362",
+    "datatype": "float",
+    "description": "melt pump: feed rate reading",
+    "unit": "ipm",
+    "sample_values": [
+     45.52544,
+     92.22318,
+     41.32478
+    ]
+   },
+   {
+    "name": "JQ-365",
+    "datatype": "float",
+    "description": "energy consumption, screw drive motor in MWh",
+    "sample_values": [
+     0.02095,
+     0.01738,
+     0.00462
+    ]
+   },
+   {
+    "name": "Die head temperature max",
+    "datatype": "float",
+    "description": "highest temperature at die head within the logging interval in C",
+    "sample_values": [
+     94.54667,
+     79.81933,
+     22.34719
+    ]
+   },
+   {
+    "name": "ET-364",
+    "datatype": "float",
+    "description": "die head: voltage reading in V",
+    "sample_values": [
+     406.80927,
+     413.12875,
+     408.41173
+    ]
+   },
+   {
+    "name": "ExtruderBarrelZone1Temp",
+    "datatype": "float",
+    "description": "temperature sensed at extruder barrel zone 1 in F",
+    "sample_values": [
+     122.30327,
+     192.76336,
+     73.67859
+    ]
+   },
+   {
+    "name": "Melt pump power [HP]",
+    "datatype": "float",
+    "description": "20-point power trace per cycle at melt pump",
+    "structure": "array[20]",
+    "sample_values": [
+     [
+      1.99554,
+      1.97751,
+      2.04319,
+      2.04494,
+      2.07683,
+      2.07164
+     ],
+     [
+      53.43,
+      51.857,
+      54.42304,
+      54.85697,
+      54.70375,
+      54.79395
+     ]
+    ]
+   },
+   {
+    "name": "Die head temperature avg",
+    "datatype": "float",
+    "description": "temperature at die head, averaged per 10 s window",
+    "unit": "C",
+    "sample_values": [
+     84.52215,
+     73.00898,
+     20.04244
+    ]
+   },
+   {
+    "name": "load_ts",
+    "datatype": "timestamp",
+    "description": "time the historian received the value",
+    "sample_values": [
+     "2026-03-01T08:03:59",
+     "2026-03-01T08:09:57",
+     "2026-03-01T08:03:17"
+    ]
+   },
+   {
+    "name": "JT-363",
+    "datatype": "float",
+    "description": "power sensed at screw drive motor",
+    "sample_values": [
+     0.00974,
+     0.03094,
+     0.02353
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_04_target",
+  "role": "target",
+  "family": "extruder",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "ExtruderBarrelZone1/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: extruder barrel zone 1."
+   },
+   {
+    "name": "ScrewDriveMotor/Wattage",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: screw drive motor."
+   },
+   {
+    "name": "MeltPump/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: melt pump."
+   },
+   {
+    "name": "Extruder/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: extruder."
+   },
+   {
+    "name": "MeltPump/Wattage",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: melt pump."
+   },
+   {
+    "name": "ExtruderBarrelZone1/HumidityRelative",
+    "category": "SAMPLE",
+    "type": "HUMIDITY_RELATIVE",
+    "unit": "PERCENT",
+    "datatype": "float",
+    "description": "MTConnect HUMIDITY_RELATIVE: amount of water vapor present expressed as a percent to reach saturation at the same temperature. Component: extruder barrel zone 1."
+   },
+   {
+    "name": "DieHead/Temperature.average",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: die head. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "MeltPump/PathFeedrate",
+    "category": "SAMPLE",
+    "type": "PATH_FEEDRATE",
+    "unit": "MILLIMETER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect PATH_FEEDRATE: feedrate for the axes, or a single axis, associated with a {{block(Path)}} component. Component: melt pump."
+   }
+  ]
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "pair_id": "C_dev_00",
+ "dataset": "C",
+ "family": "machine_tool",
+ "split": "dev",
+ "lexicon": "dev",
+ "source": {
+  "schema_id": "C_dev_00_source",
+  "role": "source",
+  "family": "machine_tool",
+  "description": "Synthetic machine tool telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "SpindleM",
+    "datatype": "float",
+    "description": "mass of the spindle",
+    "unit": "lb",
+    "sample_values": [
+     47.64736,
+     67.45067,
+     184.56443
+    ]
+   },
+   {
+    "name": "coosys_pos",
+    "datatype": "float",
+    "description": "coolant system position",
+    "unit": "mm",
+    "sample_values": [
+     96.58374,
+     479.54777,
+     337.49682
+    ]
+   },
+   {
+    "name": "Cutting tool rotational speed",
+    "datatype": "float",
+    "description": "measured rotational speed at the cutting tool",
+    "unit": "rpm",
+    "sample_values": [
+     931.05363,
+     1524.92651,
+     1679.5156
+    ]
+   },
+   {
+    "name": "cuttoo_f_sp",
+    "datatype": "float",
+    "description": "commanded feed rate of the cutting tool",
+    "unit": "mm/s",
+    "sample_values": [
+     30.0,
+     34.0,
+     34.0
+    ]
+   },
+   {
+    "name": "Coolant system operating time",
+    "datatype": "float",
+    "description": "measured operating time at the coolant system",
+    "unit": "s",
+    "sample_values": [
+     1483879.85319,
+     2430573.57692,
+     3134603.19901
+    ]
+   },
+   {
+    "name": "cuttoo_m",
+    "datatype": "float",
+    "description": "measured torque at the cutting tool in kN·m",
+    "sample_values": [
+     0.18396,
+     0.03899,
+     0.05014
+    ]
+   },
+   {
+    "name": "spi_q_max",
+    "datatype": "float",
+    "description": "maximum volume flow of the spindle over 1 min",
+    "unit": "l/s",
+    "sample_values": [
+     3.97528,
+     16.28649,
+     0.77382
+    ]
+   },
+   {
+    "name": "cuttoo_runtime",
+    "datatype": "float",
+    "description": "operating time of the cutting tool",
+    "unit": "min",
+    "sample_values": [
+     36919.64465,
+     14895.10166,
+     31979.79521
+    ]
+   },
+   {
+    "name": "coosys_press",
+    "datatype": "float",
+    "description": "gauge pressure at the coolant system",
+    "unit": "psig",
+    "sample_values": [
+     33.57842,
+     98.82345,
+     58.56049
+    ]
+   },
+   {
+    "name": "CoolantSystemT",
+    "datatype": "float",
+    "description": "temperature of the coolant system",
+    "unit": "K",
+    "sample_values": [
+     358.99564,
+     296.42759,
+     299.33083
+    ]
+   },
+   {
+    "name": "ts_ingest",
+    "datatype": "timestamp",
+    "description": "ingest time of the message",
+    "sample_values": [
+     "2026-03-01T08:05:16",
+     "2026-03-01T08:09:04",
+     "2026-03-01T08:03:43"
+    ]
+   },
+   {
+    "name": "ts",
+    "datatype": "timestamp",
+    "description": "time the measurement was taken",
+    "sample_values": [
+     "2026-03-01T08:00:04",
+     "2026-03-01T08:01:00",
+     "2026-03-01T08:02:01"
+    ]
+   },
+   {
+    "name": "Cutting tool feed rate act",
+    "datatype": "float",
+    "description": "measured feed rate of the cutting tool in mm/s",
+    "sample_values": [
+     29.52513,
+     34.18065,
+     33.23601
+    ]
+   },
+   {
+    "name": "spi_flow_avg",
+    "datatype": "float",
+    "description": "average volume flow of the spindle over 1 min",
+    "unit": "l/s",
+    "sample_values": [
+     3.55397,
+     15.15913,
+     0.73534
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_dev_00_target",
+  "role": "target",
+  "family": "machine_tool",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "CoolantSystem/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: coolant system."
+   },
+   {
+    "name": "Spindle/Mass",
+    "category": "SAMPLE",
+    "type": "MASS",
+    "unit": "KILOGRAM",
+    "datatype": "float",
+    "description": "MTConnect MASS: mass of an object(s) or an amount of material. Component: spindle."
+   },
+   {
+    "name": "CoolantSystem/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: coolant system."
+   },
+   {
+    "name": "MachineTool/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: machine tool."
+   },
+   {
+    "name": "CuttingTool/RotaryVelocity",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: cutting tool."
+   },
+   {
+    "name": "Spindle/Flow.average",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: spindle. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "CuttingTool/Mass",
+    "category": "SAMPLE",
+    "type": "MASS",
+    "unit": "KILOGRAM",
+    "datatype": "float",
+    "description": "MTConnect MASS: mass of an object(s) or an amount of material. Component: cutting tool."
+   },
+   {
+    "name": "CuttingTool/PathFeedrate.actual",
+    "category": "SAMPLE",
+    "type": "PATH_FEEDRATE",
+    "unit": "MILLIMETER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect PATH_FEEDRATE: feedrate for the axes, or a single axis, associated with a {{block(Path)}} component. Component: cutting tool. subType: ACTUAL.",
+    "subtype": "ACTUAL"
+   }
+  ]
+ }
+}

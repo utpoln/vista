@@ -1,0 +1,277 @@
+{
+ "pair_id": "C_test_36",
+ "dataset": "C",
+ "family": "injection_molding",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_36_source",
+  "role": "source",
+  "family": "injection_molding",
+  "description": "Synthetic injection molding telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "SY-794",
+    "datatype": "float",
+    "description": "barrel: frequency reading in cps",
+    "sample_values": [
+     46.03341,
+     54.27537,
+     48.63136
+    ]
+   },
+   {
+    "name": "KQ-795",
+    "datatype": "float",
+    "description": "hydraulic unit: operating time reading in hrs",
+    "sample_values": [
+     323.91257,
+     961.48403,
+     561.50601
+    ]
+   },
+   {
+    "name": "TT-793",
+    "datatype": "float",
+    "description": "mold: temperature reading",
+    "unit": "deg F",
+    "sample_values": [
+     105.32402,
+     149.35249,
+     144.6116
+    ]
+   },
+   {
+    "name": "FT-790A",
+    "datatype": "float",
+    "description": "mean volume flow at hydraulic unit across the logging interval in m³/h",
+    "sample_values": [
+     24.16368,
+     68.21922,
+     27.84242
+    ]
+   },
+   {
+    "name": "insert_time",
+    "datatype": "timestamp",
+    "description": "time the historian received the value",
+    "sample_values": [
+     "2026-03-01T08:07:27",
+     "2026-03-01T08:07:35",
+     "2026-03-01T08:04:25"
+    ]
+   },
+   {
+    "name": "Screw drive voltage",
+    "datatype": "float",
+    "description": "screw drive: voltage reading in V",
+    "sample_values": [
+     384.66205,
+     398.94745,
+     381.16653
+    ]
+   },
+   {
+    "name": "workpiece_seq",
+    "datatype": "integer",
+    "description": "local workpiece number on this line",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "Hydraulic unit rotational speed",
+    "datatype": "float",
+    "description": "rotational speed, hydraulic unit",
+    "unit": "RPM",
+    "sample_values": [
+     850.19919,
+     2990.68041,
+     2284.40975
+    ]
+   },
+   {
+    "name": "ST-791A",
+    "datatype": "float",
+    "description": "barrel rotational speed, actual in RPM",
+    "sample_values": [
+     1824.43822,
+     2834.32342,
+     2674.0421
+    ]
+   },
+   {
+    "name": "HydraulicUnitQMax",
+    "datatype": "float",
+    "description": "highest volume flow at hydraulic unit within the logging interval",
+    "unit": "m³/h",
+    "sample_values": [
+     26.92512,
+     73.63492,
+     31.04535
+    ]
+   },
+   {
+    "name": "ST-792S",
+    "datatype": "float",
+    "description": "requested rotational speed, barrel in RPM",
+    "sample_values": [
+     1830.0,
+     2810.0,
+     2670.0
+    ]
+   },
+   {
+    "name": "timestamp",
+    "datatype": "timestamp",
+    "description": "timestamp when the value was sampled by the sensor",
+    "sample_values": [
+     "2026-03-01T08:00:02",
+     "2026-03-01T08:01:03",
+     "2026-03-01T08:02:04"
+    ]
+   },
+   {
+    "name": "MoldPower",
+    "datatype": "float",
+    "description": "power, mold",
+    "unit": "HP",
+    "sample_values": [
+     34.35903,
+     30.29422,
+     11.55398
+    ]
+   },
+   {
+    "name": "workpiece_id",
+    "datatype": "string",
+    "description": "serial no. of the workpiece",
+    "sample_values": [
+     "SN-_36-61522",
+     "SN-_36-87000",
+     "SN-_36-87158"
+    ]
+   },
+   {
+    "name": "BarrelCurr",
+    "datatype": "float",
+    "description": "20-point current trace per cycle at barrel",
+    "structure": "array[20]",
+    "unit": "A",
+    "sample_values": [
+     [
+      31.56909,
+      32.0667,
+      32.03884,
+      33.35065,
+      33.02582,
+      32.8402
+     ],
+     [
+      30.1428,
+      30.43772,
+      30.67929,
+      31.0159,
+      32.03481,
+      32.05231
+     ]
+    ]
+   },
+   {
+    "name": "Screw drive pressure",
+    "datatype": "float",
+    "description": "screw drive pressure above ambient",
+    "unit": "kPa(g)",
+    "sample_values": [
+     314.48561,
+     443.12059,
+     268.07047
+    ]
+   },
+   {
+    "name": "ScrewDriveP [mbar]",
+    "datatype": "float",
+    "description": "screw drive pressure, absolute",
+    "sample_values": [
+     4158.10612,
+     5444.45593,
+     3693.95473
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_36_target",
+  "role": "target",
+  "family": "injection_molding",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "ScrewDrive/PressureAbsolute",
+    "category": "SAMPLE",
+    "type": "PRESSURE_ABSOLUTE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE_ABSOLUTE: force per unit area measured relative to a vacuum. Component: screw drive."
+   },
+   {
+    "name": "Workpiece/PartUniqueId",
+    "category": "EVENT",
+    "type": "PART_UNIQUE_ID",
+    "datatype": "string",
+    "description": "MTConnect PART_UNIQUE_ID: identifier given to a distinguishable, individual part. Component: workpiece."
+   },
+   {
+    "name": "Mold/Load",
+    "category": "SAMPLE",
+    "type": "LOAD",
+    "unit": "PERCENT",
+    "datatype": "float",
+    "description": "MTConnect LOAD: actual versus the standard rating of a piece of equipment. Component: mold."
+   },
+   {
+    "name": "Mold/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: mold."
+   },
+   {
+    "name": "InjectionMolding/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: injection molding."
+   },
+   {
+    "name": "HydraulicUnit/Flow.maximum",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: hydraulic unit. Statistic: MAXIMUM over the reporting interval.",
+    "statistic": "MAXIMUM"
+   },
+   {
+    "name": "Barrel/RotaryVelocity.commanded",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: barrel. subType: COMMANDED.",
+    "subtype": "COMMANDED"
+   },
+   {
+    "name": "Barrel/AmperageAc",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: barrel."
+   }
+  ]
+ }
+}

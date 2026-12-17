@@ -1,0 +1,14 @@
+Below are a SOURCE schema, a TARGET information model, and an INITIAL mapping that you produced earlier.
+Critically verify every entry. Check in particular: physical dimension and unit; correctness of the conversion formula (scale and offset); gauge versus absolute pressure; aggregation/statistic (instantaneous, average, maximum); actual versus commanded/setpoint values; identifier scope (local row numbers versus unique/global identifiers) and identified entity; event time versus processing time; array-valued versus scalar fields; and whether a correct source exists at all (use null if not).
+Correct any error. Output the complete corrected mapping in the same JSON format (one entry per target attribute, with "target", "source", "transform", "confidence", "alternatives").
+
+SOURCE:
+{SOURCE}
+
+TARGET:
+{TARGET}
+
+INITIAL:
+{INITIAL}
+
+Answer with JSON only: {"mappings": [ ... ]}

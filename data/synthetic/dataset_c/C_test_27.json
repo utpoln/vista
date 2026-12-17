@@ -1,0 +1,215 @@
+{
+ "pair_id": "C_test_27",
+ "dataset": "C",
+ "family": "packaging_line",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_27_source",
+  "role": "source",
+  "family": "packaging_line",
+  "description": "Synthetic packaging line telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "AssetNumber",
+    "datatype": "integer",
+    "description": "sequence counter of the asset, resets every shift",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "ST-392A",
+    "datatype": "float",
+    "description": "physical rotational speed of main drive in rps",
+    "sample_values": [
+     16.45127,
+     13.39395,
+     9.31556
+    ]
+   },
+   {
+    "name": "WI-395",
+    "datatype": "float",
+    "description": "load, film unwinder",
+    "unit": "pct",
+    "sample_values": [
+     82.63655,
+     48.62923,
+     87.2946
+    ]
+   },
+   {
+    "name": "WT-394",
+    "datatype": "float",
+    "description": "torque sensed at heat sealer",
+    "sample_values": [
+     154.95035,
+     192.01405,
+     18.17022
+    ]
+   },
+   {
+    "name": "MT-391",
+    "datatype": "float",
+    "description": "relative humidity, film unwinder",
+    "unit": "%RH",
+    "sample_values": [
+     66.44005,
+     78.77947,
+     24.12162
+    ]
+   },
+   {
+    "name": "maidri_speed_sp",
+    "datatype": "float",
+    "description": "main drive rotational speed demand in rps",
+    "sample_values": [
+     16.66667,
+     13.33333,
+     9.33333
+    ]
+   },
+   {
+    "name": "con_p",
+    "datatype": "float",
+    "description": "100-point power trace per cycle at conveyor",
+    "structure": "array[100]",
+    "unit": "MW",
+    "sample_values": [
+     [
+      0.04465,
+      0.04403,
+      0.04477,
+      0.04486,
+      0.04576,
+      0.04528
+     ],
+     [
+      0.04563,
+      0.0461,
+      0.04587,
+      0.04677,
+      0.04635,
+      0.0466
+     ]
+    ]
+   },
+   {
+    "name": "heasea_freq",
+    "datatype": "float",
+    "description": "heat sealer: frequency reading",
+    "unit": "cps",
+    "sample_values": [
+     54.5381,
+     51.18922,
+     52.86644
+    ]
+   },
+   {
+    "name": "insert_time",
+    "datatype": "timestamp",
+    "description": "time the historian received the value",
+    "sample_values": [
+     "2026-03-01T08:00:23",
+     "2026-03-01T08:03:14",
+     "2026-03-01T08:09:44"
+    ]
+   },
+   {
+    "name": "PT-393",
+    "datatype": "float",
+    "description": "main drive pressure above ambient in kPa(g)",
+    "sample_values": [
+     386.49697,
+     479.13866,
+     269.31253
+    ]
+   },
+   {
+    "name": "ts",
+    "datatype": "timestamp",
+    "description": "observation time reported by the PLC",
+    "sample_values": [
+     "2026-03-01T08:00:00",
+     "2026-03-01T08:01:00",
+     "2026-03-01T08:02:04"
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_27_target",
+  "role": "target",
+  "family": "packaging_line",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "Conveyor/VoltageAc",
+    "category": "SAMPLE",
+    "type": "VOLTAGE_AC",
+    "unit": "VOLT",
+    "datatype": "float",
+    "description": "MTConnect VOLTAGE_AC: electrical potential between two points in an electrical circuit in which the current periodically reverses direction. Component: conveyor."
+   },
+   {
+    "name": "HeatSealer/Torque",
+    "category": "SAMPLE",
+    "type": "TORQUE",
+    "unit": "NEWTON_METER",
+    "datatype": "float",
+    "description": "MTConnect TORQUE: turning force exerted on an object or by an object. Component: heat sealer."
+   },
+   {
+    "name": "MainDrive/RotaryVelocity.commanded",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: main drive. subType: COMMANDED.",
+    "subtype": "COMMANDED"
+   },
+   {
+    "name": "FilmUnwinder/HumidityRelative",
+    "category": "SAMPLE",
+    "type": "HUMIDITY_RELATIVE",
+    "unit": "PERCENT",
+    "datatype": "float",
+    "description": "MTConnect HUMIDITY_RELATIVE: amount of water vapor present expressed as a percent to reach saturation at the same temperature. Component: film unwinder."
+   },
+   {
+    "name": "MainDrive/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: main drive."
+   },
+   {
+    "name": "PackagingLine/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: packaging line."
+   },
+   {
+    "name": "Conveyor/Wattage.average",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: conveyor. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Asset/DeviceUuid",
+    "category": "EVENT",
+    "type": "DEVICE_UUID",
+    "datatype": "string",
+    "description": "MTConnect DEVICE_UUID: identifier of another piece of equipment that is temporarily associated with a component of this piece of equipment to perform a particular function. Component: asset."
+   }
+  ]
+ }
+}

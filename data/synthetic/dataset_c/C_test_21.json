@@ -1,0 +1,227 @@
+{
+ "pair_id": "C_test_21",
+ "dataset": "C",
+ "family": "injection_molding",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_21_source",
+  "role": "source",
+  "family": "injection_molding",
+  "description": "Synthetic injection molding telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "ST-557",
+    "datatype": "float",
+    "description": "rotational speed, mold in RPM",
+    "sample_values": [
+     2599.35056,
+     596.38564,
+     1371.69101
+    ]
+   },
+   {
+    "name": "mol_trq_avg",
+    "datatype": "float",
+    "description": "mean torque at mold across the logging interval",
+    "unit": "ft-lb",
+    "sample_values": [
+     34.62566,
+     61.9933,
+     63.46116
+    ]
+   },
+   {
+    "name": "asset_guid",
+    "datatype": "string",
+    "description": "globally unique identifier (GUID) of the asset",
+    "sample_values": [
+     "851cca98-fb8c-4ff3-acbb-247101d425d3",
+     "90461808-bcea-47f2-a8d3-9359ccf10fae",
+     "d240dbb1-6b52-46b4-a62f-5de3a7ea616e"
+    ]
+   },
+   {
+    "name": "insert_time",
+    "datatype": "timestamp",
+    "description": "server-side processing timestamp (ETL load)",
+    "sample_values": [
+     "2026-03-01T08:08:03",
+     "2026-03-01T08:08:10",
+     "2026-03-01T08:11:57"
+    ]
+   },
+   {
+    "name": "TT-555",
+    "datatype": "float",
+    "description": "temperature, mold",
+    "unit": "°R",
+    "sample_values": [
+     625.65986,
+     548.87107,
+     555.09638
+    ]
+   },
+   {
+    "name": "ScrewDriveP",
+    "datatype": "float",
+    "description": "power sensed at screw drive in MW",
+    "sample_values": [
+     0.04094,
+     0.008,
+     0.03112
+    ]
+   },
+   {
+    "name": "MoldHours",
+    "datatype": "float",
+    "description": "operating time sensed at mold",
+    "unit": "hrs",
+    "sample_values": [
+     852.87544,
+     136.51182,
+     12.93987
+    ]
+   },
+   {
+    "name": "Mold pressure",
+    "datatype": "float",
+    "description": "gage pressure, mold",
+    "unit": "kPa(g)",
+    "sample_values": [
+     791.7158,
+     349.12424,
+     418.45703
+    ]
+   },
+   {
+    "name": "WT-556M",
+    "datatype": "float",
+    "description": "highest torque at mold within the logging interval",
+    "unit": "ft-lb",
+    "sample_values": [
+     38.72969,
+     64.60427,
+     68.95221
+    ]
+   },
+   {
+    "name": "AssetNumber",
+    "datatype": "integer",
+    "description": "sequence counter of the asset, resets every shift",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "MoldPwr",
+    "datatype": "float",
+    "description": "100-point power trace per cycle at mold",
+    "structure": "array[100]",
+    "unit": "kW",
+    "sample_values": [
+     [
+      3.02473,
+      3.02398,
+      3.05992,
+      3.02318,
+      3.01605,
+      3.01671
+     ],
+     [
+      49.17496,
+      48.73191,
+      48.99317,
+      47.22196,
+      48.55491,
+      48.86414
+     ]
+    ]
+   },
+   {
+    "name": "HydraulicUnitHz",
+    "datatype": "float",
+    "description": "hydraulic unit: frequency reading",
+    "unit": "Hz",
+    "sample_values": [
+     54.21707,
+     53.22636,
+     47.72227
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_21_target",
+  "role": "target",
+  "family": "injection_molding",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "Mold/Torque.average",
+    "category": "SAMPLE",
+    "type": "TORQUE",
+    "unit": "NEWTON_METER",
+    "datatype": "float",
+    "description": "MTConnect TORQUE: turning force exerted on an object or by an object. Component: mold. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Mold/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: mold."
+   },
+   {
+    "name": "Asset/DeviceUuid",
+    "category": "EVENT",
+    "type": "DEVICE_UUID",
+    "datatype": "string",
+    "description": "MTConnect DEVICE_UUID: identifier of another piece of equipment that is temporarily associated with a component of this piece of equipment to perform a particular function. Component: asset."
+   },
+   {
+    "name": "Mold/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: mold."
+   },
+   {
+    "name": "Mold/Wattage",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: mold."
+   },
+   {
+    "name": "HydraulicUnit/Frequency",
+    "category": "SAMPLE",
+    "type": "FREQUENCY",
+    "unit": "HERTZ",
+    "datatype": "float",
+    "description": "MTConnect FREQUENCY: number of occurrences of a repeating event per unit time. Component: hydraulic unit."
+   },
+   {
+    "name": "InjectionMolding/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: injection molding."
+   },
+   {
+    "name": "HydraulicUnit/VoltageAc",
+    "category": "SAMPLE",
+    "type": "VOLTAGE_AC",
+    "unit": "VOLT",
+    "datatype": "float",
+    "description": "MTConnect VOLTAGE_AC: electrical potential between two points in an electrical circuit in which the current periodically reverses direction. Component: hydraulic unit."
+   }
+  ]
+ }
+}

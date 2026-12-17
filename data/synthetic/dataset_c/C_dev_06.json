@@ -1,0 +1,214 @@
+{
+ "pair_id": "C_dev_06",
+ "dataset": "C",
+ "family": "machine_tool",
+ "split": "dev",
+ "lexicon": "dev",
+ "source": {
+  "schema_id": "C_dev_06_source",
+  "role": "source",
+  "family": "machine_tool",
+  "description": "Synthetic machine tool telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "Spindle pressure",
+    "datatype": "float",
+    "description": "spindle pressure relative to vacuum",
+    "unit": "kPa",
+    "sample_values": [
+     474.74417,
+     608.99625,
+     440.25711
+    ]
+   },
+   {
+    "name": "coosys_tmp",
+    "datatype": "float",
+    "description": "temperature of the coolant system",
+    "unit": "K",
+    "sample_values": [
+     353.42767,
+     350.25358,
+     297.82284
+    ]
+   },
+   {
+    "name": "CuttingToolX",
+    "datatype": "float",
+    "description": "measured position at the cutting tool",
+    "sample_values": [
+     35.34161,
+     236.84036,
+     54.96588
+    ]
+   },
+   {
+    "name": "X axis power",
+    "datatype": "float",
+    "description": "power of the X axis",
+    "unit": "hp",
+    "sample_values": [
+     13.17433,
+     62.2136,
+     41.0897
+    ]
+   },
+   {
+    "name": "CuttingToolTmpMax [°F]",
+    "datatype": "float",
+    "description": "cutting tool temperature, peak value per minute",
+    "sample_values": [
+     177.10268,
+     74.71637,
+     132.63353
+    ]
+   },
+   {
+    "name": "SpindleP [bar]",
+    "datatype": "float",
+    "description": "gauge pressure at the spindle",
+    "sample_values": [
+     3.73419,
+     5.07671,
+     3.38932
+    ]
+   },
+   {
+    "name": "machine_seq",
+    "datatype": "integer",
+    "description": "row index",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "machine_guid",
+    "datatype": "string",
+    "description": "UUID of the machine",
+    "sample_values": [
+     "7d36a144-f1c2-43ed-a000-6c5914e110c5",
+     "2b84053a-8adc-4777-a161-124d3ad7adb6",
+     "c56840bd-b749-4724-a6e1-1d24e052d879"
+    ]
+   },
+   {
+    "name": "xaxi_m",
+    "datatype": "float",
+    "description": "measured torque at the X axis",
+    "unit": "lbf·ft",
+    "sample_values": [
+     114.23416,
+     71.26171,
+     145.42311
+    ]
+   },
+   {
+    "name": "spi_n_act",
+    "datatype": "float",
+    "description": "actual rotational speed of the spindle",
+    "unit": "rev/min",
+    "sample_values": [
+     1520.47929,
+     1443.44788,
+     1835.72729
+    ]
+   },
+   {
+    "name": "Spindle rotational speed sp",
+    "datatype": "float",
+    "description": "commanded rotational speed of the spindle in rev/min",
+    "sample_values": [
+     1530.0,
+     1440.0,
+     1820.0
+    ]
+   },
+   {
+    "name": "Cutting tool temperature avg",
+    "datatype": "float",
+    "description": "cutting tool temperature, mean value per minute",
+    "unit": "°F",
+    "sample_values": [
+     168.15875,
+     70.75445,
+     124.35707
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_dev_06_target",
+  "role": "target",
+  "family": "machine_tool",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "Machine/DeviceUuid",
+    "category": "EVENT",
+    "type": "DEVICE_UUID",
+    "datatype": "string",
+    "description": "MTConnect DEVICE_UUID: identifier of another piece of equipment that is temporarily associated with a component of this piece of equipment to perform a particular function. Component: machine."
+   },
+   {
+    "name": "CuttingTool/Position",
+    "category": "SAMPLE",
+    "type": "POSITION",
+    "unit": "MILLIMETER",
+    "datatype": "float",
+    "description": "MTConnect POSITION: point along an axis in a {{term(cartesian coordinate system)}}. Component: cutting tool."
+   },
+   {
+    "name": "XAxis/Wattage",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: X axis."
+   },
+   {
+    "name": "Spindle/RotaryVelocity.commanded",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: spindle. subType: COMMANDED.",
+    "subtype": "COMMANDED"
+   },
+   {
+    "name": "Spindle/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: spindle."
+   },
+   {
+    "name": "CuttingTool/Temperature.average",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: cutting tool. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "CuttingTool/ElectricalEnergy",
+    "category": "SAMPLE",
+    "type": "ELECTRICAL_ENERGY",
+    "unit": "WATT_SECOND",
+    "datatype": "float",
+    "description": "MTConnect ELECTRICAL_ENERGY: {{block(Wattage)}} used or generated by a component over an interval of time. Component: cutting tool."
+   },
+   {
+    "name": "CoolantSystem/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: coolant system."
+   }
+  ]
+ }
+}

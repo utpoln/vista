@@ -1,0 +1,6084 @@
+{
+ "C_dev_00": {
+  "SpindleM": {
+   "kind": "mass",
+   "unit": "lb",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "spindle"
+  },
+  "coosys_pos": {
+   "kind": "position",
+   "unit": "mm",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "coolant system"
+  },
+  "Cutting tool rotational speed": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "cutting tool"
+  },
+  "cuttoo_f_sp": {
+   "kind": "feedrate",
+   "unit": "mm/s",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "cutting tool"
+  },
+  "Coolant system operating time": {
+   "kind": "acctime",
+   "unit": "s",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "coolant system"
+  },
+  "cuttoo_m": {
+   "kind": "torque",
+   "unit": "kN*m",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "cutting tool"
+  },
+  "spi_q_max": {
+   "kind": "flow",
+   "unit": "L/s",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "spindle"
+  },
+  "cuttoo_runtime": {
+   "kind": "acctime",
+   "unit": "minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "cutting tool"
+  },
+  "coosys_press": {
+   "kind": "pressure_g",
+   "unit": "psi",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "coolant system"
+  },
+  "CoolantSystemT": {
+   "kind": "temperature",
+   "unit": "kelvin",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "coolant system"
+  },
+  "ts_ingest": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "ts": {
+   "kind": "time",
+   "role": "event_time"
+  },
+  "Cutting tool feed rate act": {
+   "kind": "feedrate",
+   "unit": "mm/s",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "cutting tool"
+  },
+  "spi_flow_avg": {
+   "kind": "flow",
+   "unit": "L/s",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "spindle"
+  }
+ },
+ "C_dev_01": {
+  "com_p_avg": {
+   "kind": "power",
+   "unit": "W",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "compressor"
+  },
+  "Air receiver rotational speed": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "air receiver"
+  },
+  "Drive motor voltage": {
+   "kind": "voltage",
+   "unit": "kV",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "drive motor"
+  },
+  "airrec_curr [mA]": {
+   "kind": "current",
+   "unit": "mA",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "air receiver"
+  },
+  "dry_press": {
+   "kind": "pressure_g",
+   "unit": "bar",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "dryer"
+  },
+  "DryerTemp": {
+   "kind": "temperature",
+   "unit": "degC",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "dryer"
+  },
+  "drimot_q": {
+   "kind": "flow",
+   "unit": "L/min",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "drive motor"
+  },
+  "CompressorPowerMax": {
+   "kind": "power",
+   "unit": "W",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "compressor"
+  },
+  "DryerI": {
+   "kind": "current",
+   "unit": "mA",
+   "ref": null,
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 100,
+   "comp": "dryer"
+  },
+  "dry_p": {
+   "kind": "pressure_a",
+   "unit": "bar",
+   "ref": "absolute",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "dryer"
+  },
+  "drimot_hz": {
+   "kind": "frequency",
+   "unit": "Hz",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "drive motor"
+  },
+  "DriveMotorMdot": {
+   "kind": "massflow",
+   "unit": "kg/h",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "drive motor"
+  }
+ },
+ "C_dev_02": {
+  "Suction line feed rate sp": {
+   "kind": "feedrate",
+   "unit": "mm/s",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "suction line"
+  },
+  "PumpMotorHum": {
+   "kind": "humidity",
+   "unit": "percent",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "pump motor"
+  },
+  "suclin_press_g": {
+   "kind": "pressure_g",
+   "unit": "psi",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "suction line"
+  },
+  "suclin_torque_avg": {
+   "kind": "torque",
+   "unit": "N*m",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "suction line"
+  },
+  "machine_seq": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "machine"
+  },
+  "MachineUUID": {
+   "kind": "id",
+   "scope": "global",
+   "entity": "machine"
+  },
+  "Pump mass flow": {
+   "kind": "massflow",
+   "unit": "kg/h",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "pump"
+  },
+  "received_at": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "dislin_load": {
+   "kind": "load",
+   "unit": "percent",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "discharge line"
+  },
+  "ts": {
+   "kind": "time",
+   "role": "event_time"
+  },
+  "SuctionLineTrqMax": {
+   "kind": "torque",
+   "unit": "N*m",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "suction line"
+  },
+  "pummot_temp": {
+   "kind": "temperature",
+   "unit": "kelvin",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "pump motor"
+  },
+  "PumpP [psig]": {
+   "kind": "pressure_g",
+   "unit": "psi",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "pump"
+  },
+  "suclin_pabs_a": {
+   "kind": "pressure_a",
+   "unit": "bar",
+   "ref": "absolute",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "suction line"
+  },
+  "SuctionLineFAct": {
+   "kind": "feedrate",
+   "unit": "mm/s",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "suction line"
+  },
+  "suclin_power": {
+   "kind": "power",
+   "unit": "W",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "suction line"
+  },
+  "Pump motor power": {
+   "kind": "power",
+   "unit": "hp",
+   "ref": null,
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 50,
+   "comp": "pump motor"
+  }
+ },
+ "C_dev_03": {
+  "spi_flow": {
+   "kind": "flow",
+   "unit": "m**3/h",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "spindle"
+  },
+  "XAxisPres": {
+   "kind": "pressure_g",
+   "unit": "psi",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "X axis"
+  },
+  "coosys_pres [psig]": {
+   "kind": "pressure_g",
+   "unit": "psi",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "coolant system"
+  },
+  "received_at": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "Cutting tool feed rate": {
+   "kind": "feedrate",
+   "unit": "mm/s",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "cutting tool"
+  },
+  "Cutting tool power avg": {
+   "kind": "power",
+   "unit": "hp",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "cutting tool"
+  },
+  "CoolantSystemTmpAct": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "coolant system"
+  },
+  "spi_hum": {
+   "kind": "humidity",
+   "unit": "percent",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "spindle"
+  },
+  "SpindleT [degC]": {
+   "kind": "temperature",
+   "unit": "degC",
+   "ref": null,
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 20,
+   "comp": "spindle"
+  },
+  "CuttingToolPMax": {
+   "kind": "power",
+   "unit": "hp",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "cutting tool"
+  },
+  "Coolant system pressure a": {
+   "kind": "pressure_a",
+   "unit": "psi",
+   "ref": "absolute",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "coolant system"
+  },
+  "CoolantSystemTempSp": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "coolant system"
+  },
+  "timestamp": {
+   "kind": "time",
+   "role": "event_time"
+  },
+  "XAxisTemp": {
+   "kind": "temperature",
+   "unit": "kelvin",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "X axis"
+  }
+ },
+ "C_dev_04": {
+  "com_freq": {
+   "kind": "frequency",
+   "unit": "Hz",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "compressor"
+  },
+  "Air receiver relative humidity": {
+   "kind": "humidity",
+   "unit": "percent",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "air receiver"
+  },
+  "airrec_n_act": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "air receiver"
+  },
+  "Compressor pressure": {
+   "kind": "pressure_a",
+   "unit": "psi",
+   "ref": "absolute",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "compressor"
+  },
+  "drimot_hours": {
+   "kind": "acctime",
+   "unit": "hour",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "drive motor"
+  },
+  "DryerX": {
+   "kind": "position",
+   "unit": "inch",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "dryer"
+  },
+  "AirReceiverM": {
+   "kind": "torque",
+   "unit": "kN*m",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "air receiver"
+  },
+  "com_pres": {
+   "kind": "pressure_g",
+   "unit": "psi",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "compressor"
+  },
+  "DryerPress": {
+   "kind": "pressure_g",
+   "unit": "bar",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "dryer"
+  },
+  "Air receiver rotational speed sp": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "air receiver"
+  },
+  "DryerP": {
+   "kind": "power",
+   "unit": "kW",
+   "ref": null,
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 20,
+   "comp": "dryer"
+  },
+  "workpiece_seq": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "workpiece"
+  },
+  "airrec_l [%]": {
+   "kind": "load",
+   "unit": "percent",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "air receiver"
+  }
+ },
+ "C_dev_05": {
+  "Discharge line current": {
+   "kind": "current",
+   "unit": "mA",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "discharge line"
+  },
+  "ts": {
+   "kind": "time",
+   "role": "event_time"
+  },
+  "PumpMotorFlow": {
+   "kind": "flow",
+   "unit": "m**3/h",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "pump motor"
+  },
+  "Pump temperature": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "pump"
+  },
+  "PumpTSp [K]": {
+   "kind": "temperature",
+   "unit": "kelvin",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "pump"
+  },
+  "Pump motor power": {
+   "kind": "power",
+   "unit": "W",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "pump motor"
+  },
+  "insert_time": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "PumpMotorX": {
+   "kind": "position",
+   "unit": "mm",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "pump motor"
+  },
+  "PumpPress": {
+   "kind": "pressure_g",
+   "unit": "bar",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "pump"
+  },
+  "DischargeLinePress": {
+   "kind": "pressure_g",
+   "unit": "bar",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "discharge line"
+  },
+  "SuctionLinePos": {
+   "kind": "position",
+   "unit": "inch",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "suction line"
+  },
+  "Pump temperature act": {
+   "kind": "temperature",
+   "unit": "kelvin",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "pump"
+  },
+  "asset_seq": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "asset"
+  }
+ },
+ "C_dev_06": {
+  "Spindle pressure": {
+   "kind": "pressure_a",
+   "unit": "kPa",
+   "ref": "absolute",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "spindle"
+  },
+  "coosys_tmp": {
+   "kind": "temperature",
+   "unit": "kelvin",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "coolant system"
+  },
+  "CuttingToolX": {
+   "kind": "position",
+   "unit": "mm",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "cutting tool"
+  },
+  "X axis power": {
+   "kind": "power",
+   "unit": "hp",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "X axis"
+  },
+  "CuttingToolTmpMax [°F]": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "cutting tool"
+  },
+  "SpindleP [bar]": {
+   "kind": "pressure_g",
+   "unit": "bar",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "spindle"
+  },
+  "machine_seq": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "machine"
+  },
+  "machine_guid": {
+   "kind": "id",
+   "scope": "global",
+   "entity": "machine"
+  },
+  "xaxi_m": {
+   "kind": "torque",
+   "unit": "lbf*ft",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "X axis"
+  },
+  "spi_n_act": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "spindle"
+  },
+  "Spindle rotational speed sp": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "spindle"
+  },
+  "Cutting tool temperature avg": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "cutting tool"
+  }
+ },
+ "C_dev_07": {
+  "CompressorSpeed": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "compressor"
+  },
+  "Drive motor load [%]": {
+   "kind": "load",
+   "unit": "percent",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "drive motor"
+  },
+  "CompressorQ": {
+   "kind": "flow",
+   "unit": "L/s",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "compressor"
+  },
+  "CompressorFrAct": {
+   "kind": "feedrate",
+   "unit": "inch/s",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "compressor"
+  },
+  "insert_time": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "machine_no": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "machine"
+  },
+  "DryerWt": {
+   "kind": "mass",
+   "unit": "lb",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "dryer"
+  },
+  "Dryer current avg": {
+   "kind": "current",
+   "unit": "mA",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "dryer"
+  },
+  "Air receiver temperature": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "air receiver"
+  },
+  "DriveMotorTemp": {
+   "kind": "temperature",
+   "unit": "degC",
+   "ref": null,
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 100,
+   "comp": "drive motor"
+  },
+  "Dryer current max": {
+   "kind": "current",
+   "unit": "mA",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "dryer"
+  },
+  "DryerTrq": {
+   "kind": "torque",
+   "unit": "kN*m",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "dryer"
+  },
+  "sample_time": {
+   "kind": "time",
+   "role": "event_time"
+  },
+  "CompressorFrSp": {
+   "kind": "feedrate",
+   "unit": "inch/s",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "compressor"
+  }
+ },
+ "C_dev_08": {
+  "Suction line temperature": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "suction line"
+  },
+  "Discharge line current": {
+   "kind": "current",
+   "unit": "A",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "discharge line"
+  },
+  "Pump position": {
+   "kind": "position",
+   "unit": "inch",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "pump"
+  },
+  "PumpMotorNMax [rpm]": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "pump motor"
+  },
+  "pum_temp": {
+   "kind": "temperature",
+   "unit": "degC",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "pump"
+  },
+  "PumpMotorT": {
+   "kind": "temperature",
+   "unit": "degC",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "pump motor"
+  },
+  "part_id": {
+   "kind": "id",
+   "scope": "unique",
+   "entity": "part"
+  },
+  "part_seq": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "part"
+  },
+  "Pump motor mass flow [kg/s]": {
+   "kind": "massflow",
+   "unit": "kg/s",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "pump motor"
+  },
+  "Pump motor rotational speed avg": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "pump motor"
+  },
+  "dislin_press": {
+   "kind": "pressure_g",
+   "unit": "bar",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "discharge line"
+  }
+ },
+ "C_dev_09": {
+  "xaxi_temp_sp": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "X axis"
+  },
+  "insert_time": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "spi_temp": {
+   "kind": "temperature",
+   "unit": "kelvin",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "spindle"
+  },
+  "SpindlePress": {
+   "kind": "pressure_a",
+   "unit": "psi",
+   "ref": "absolute",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "spindle"
+  },
+  "XAxisT [K]": {
+   "kind": "temperature",
+   "unit": "kelvin",
+   "ref": null,
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 20,
+   "comp": "X axis"
+  },
+  "spi_p_g [barg]": {
+   "kind": "pressure_g",
+   "unit": "bar",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "spindle"
+  },
+  "SpindleFreq": {
+   "kind": "frequency",
+   "unit": "Hz",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "spindle"
+  },
+  "Cutting tool load": {
+   "kind": "load",
+   "unit": "percent",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "cutting tool"
+  },
+  "CuttingToolPos": {
+   "kind": "position",
+   "unit": "mm",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "cutting tool"
+  },
+  "CoolantSystemRpm": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "coolant system"
+  },
+  "xaxi_t_act": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "X axis"
+  },
+  "Spindle feed rate [in/s]": {
+   "kind": "feedrate",
+   "unit": "inch/s",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "spindle"
+  },
+  "spi_x": {
+   "kind": "position",
+   "unit": "mm",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "spindle"
+  }
+ },
+ "C_pilot_00": {
+  "workpiece_seq": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "workpiece"
+  },
+  "coosys_press": {
+   "kind": "pressure_g",
+   "unit": "bar",
+   "ref": "gauge",
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 50,
+   "comp": "coolant system"
+  },
+  "xaxi_pres": {
+   "kind": "pressure_g",
+   "unit": "bar",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "X axis"
+  },
+  "coosys_energy": {
+   "kind": "energy",
+   "unit": "W*h",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "coolant system"
+  },
+  "workpiece_serial": {
+   "kind": "id",
+   "scope": "unique",
+   "entity": "workpiece"
+  },
+  "XAxisRuntime": {
+   "kind": "acctime",
+   "unit": "s",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "X axis"
+  },
+  "SpindleFlwAvg": {
+   "kind": "flow",
+   "unit": "L/min",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "spindle"
+  },
+  "Coolant system power": {
+   "kind": "power",
+   "unit": "kW",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "coolant system"
+  },
+  "CoolantSystemSpeed [rpm]": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "coolant system"
+  },
+  "XAxisTemp [°C]": {
+   "kind": "temperature",
+   "unit": "degC",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "X axis"
+  },
+  "SpindleFlwMax": {
+   "kind": "flow",
+   "unit": "L/min",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "spindle"
+  },
+  "Cutting tool power": {
+   "kind": "power",
+   "unit": "hp",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "cutting tool"
+  }
+ },
+ "C_pilot_01": {
+  "Drive motor frequency": {
+   "kind": "frequency",
+   "unit": "Hz",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "drive motor"
+  },
+  "DriveMotorPress": {
+   "kind": "pressure_g",
+   "unit": "psi",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "drive motor"
+  },
+  "Drive motor temperature": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "drive motor"
+  },
+  "com_temp": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "compressor"
+  },
+  "com_m": {
+   "kind": "torque",
+   "unit": "lbf*ft",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "compressor"
+  },
+  "DriveMotorSpeedAct": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "drive motor"
+  },
+  "load_ts": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "drimot_n_sp": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "drive motor"
+  },
+  "AirReceiverRh": {
+   "kind": "humidity",
+   "unit": "percent",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "air receiver"
+  },
+  "drimot_flw [l/s]": {
+   "kind": "flow",
+   "unit": "L/s",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "drive motor"
+  },
+  "ts": {
+   "kind": "time",
+   "role": "event_time"
+  },
+  "drimot_pres": {
+   "kind": "pressure_g",
+   "unit": "bar",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "drive motor"
+  },
+  "CompressorFreq": {
+   "kind": "frequency",
+   "unit": "Hz",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "compressor"
+  }
+ },
+ "C_pilot_02": {
+  "part_no": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "part"
+  },
+  "Pump motor power": {
+   "kind": "power",
+   "unit": "hp",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "pump motor"
+  },
+  "Pump current": {
+   "kind": "current",
+   "unit": "mA",
+   "ref": null,
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 20,
+   "comp": "pump"
+  },
+  "dislin_n_max": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "discharge line"
+  },
+  "insert_time": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "SuctionLinePabs": {
+   "kind": "pressure_a",
+   "unit": "psi",
+   "ref": "absolute",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "suction line"
+  },
+  "Pump rotational speed": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "pump"
+  },
+  "pummot_curr [A]": {
+   "kind": "current",
+   "unit": "A",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "pump motor"
+  },
+  "ts": {
+   "kind": "time",
+   "role": "event_time"
+  },
+  "dislin_speed_avg": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "discharge line"
+  },
+  "Suction line pressure g": {
+   "kind": "pressure_g",
+   "unit": "psi",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "suction line"
+  },
+  "Suction line power": {
+   "kind": "power",
+   "unit": "hp",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "suction line"
+  }
+ },
+ "C_pilot_03": {
+  "xaxi_power": {
+   "kind": "power",
+   "unit": "W",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "X axis"
+  },
+  "coosys_p": {
+   "kind": "pressure_g",
+   "unit": "bar",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "coolant system"
+  },
+  "CuttingToolRpmAct": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "cutting tool"
+  },
+  "cuttoo_i": {
+   "kind": "current",
+   "unit": "A",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "cutting tool"
+  },
+  "xaxi_trq_max": {
+   "kind": "torque",
+   "unit": "kN*m",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "X axis"
+  },
+  "machine_seq": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "machine"
+  },
+  "spi_tmp": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "spindle"
+  },
+  "spi_pres [barg]": {
+   "kind": "pressure_g",
+   "unit": "bar",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "spindle"
+  },
+  "xaxi_runtime": {
+   "kind": "acctime",
+   "unit": "minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "X axis"
+  },
+  "CuttingToolSpeedSp": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "cutting tool"
+  },
+  "received_at": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "xaxi_trq_avg": {
+   "kind": "torque",
+   "unit": "kN*m",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "X axis"
+  }
+ },
+ "C_pilot_04": {
+  "AirReceiverP": {
+   "kind": "power",
+   "unit": "W",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "air receiver"
+  },
+  "Compressor pressure": {
+   "kind": "pressure_g",
+   "unit": "bar",
+   "ref": "gauge",
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 100,
+   "comp": "compressor"
+  },
+  "sample_time": {
+   "kind": "time",
+   "role": "event_time"
+  },
+  "Air receiver torque [Nm]": {
+   "kind": "torque",
+   "unit": "N*m",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "air receiver"
+  },
+  "MachineUUID": {
+   "kind": "id",
+   "scope": "global",
+   "entity": "machine"
+  },
+  "DriveMotorE [MJ]": {
+   "kind": "energy",
+   "unit": "MJ",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "drive motor"
+  },
+  "AirReceiverTSp [K]": {
+   "kind": "temperature",
+   "unit": "kelvin",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "air receiver"
+  },
+  "com_flw_max": {
+   "kind": "flow",
+   "unit": "m**3/h",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "compressor"
+  },
+  "machine_no": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "machine"
+  },
+  "received_at": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "dry_speed": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "dryer"
+  },
+  "Air receiver volume flow": {
+   "kind": "flow",
+   "unit": "L/min",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "air receiver"
+  },
+  "Compressor volume flow avg [m3/h]": {
+   "kind": "flow",
+   "unit": "m**3/h",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "compressor"
+  },
+  "Air receiver temperature act": {
+   "kind": "temperature",
+   "unit": "kelvin",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "air receiver"
+  },
+  "DryerT [K]": {
+   "kind": "temperature",
+   "unit": "kelvin",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "dryer"
+  }
+ },
+ "C_pilot_05": {
+  "PumpMotorE [Wh]": {
+   "kind": "energy",
+   "unit": "W*h",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "pump motor"
+  },
+  "PumpPwr": {
+   "kind": "power",
+   "unit": "kW",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "pump"
+  },
+  "dislin_f_act": {
+   "kind": "feedrate",
+   "unit": "inch/s",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "discharge line"
+  },
+  "pum_trq": {
+   "kind": "torque",
+   "unit": "N*m",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "pump"
+  },
+  "Discharge line temperature": {
+   "kind": "temperature",
+   "unit": "kelvin",
+   "ref": null,
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 50,
+   "comp": "discharge line"
+  },
+  "DischargeLinePress [psig]": {
+   "kind": "pressure_g",
+   "unit": "psi",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "discharge line"
+  },
+  "received_at": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "Discharge line feed rate sp": {
+   "kind": "feedrate",
+   "unit": "inch/s",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "discharge line"
+  },
+  "SuctionLineTrq": {
+   "kind": "torque",
+   "unit": "N*m",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "suction line"
+  },
+  "Pump motor current avg": {
+   "kind": "current",
+   "unit": "mA",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "pump motor"
+  },
+  "DischargeLineHum": {
+   "kind": "humidity",
+   "unit": "percent",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "discharge line"
+  },
+  "PumpMotorIMax": {
+   "kind": "current",
+   "unit": "mA",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "pump motor"
+  },
+  "SuctionLineLoad": {
+   "kind": "load",
+   "unit": "percent",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "suction line"
+  }
+ },
+ "C_test_00": {
+  "WI-722": {
+   "kind": "load",
+   "unit": "percent",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "burner"
+  },
+  "load_ts": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "comcha_enrg": {
+   "kind": "energy",
+   "unit": "kW*h",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion chamber"
+  },
+  "PT-717": {
+   "kind": "pressure_g",
+   "unit": "MPa",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "burner"
+  },
+  "Combustion air fan pressure": {
+   "kind": "pressure_g",
+   "unit": "psi",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion air fan"
+  },
+  "CombustionAirFanTmp": {
+   "kind": "temperature",
+   "unit": "kelvin",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion air fan"
+  },
+  "FT-719": {
+   "kind": "flow",
+   "unit": "L/min",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "burner"
+  },
+  "ST-721": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "burner"
+  },
+  "PT-718A": {
+   "kind": "pressure_a",
+   "unit": "kPa",
+   "ref": "absolute",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "burner"
+  },
+  "comair_t [degrees Fahrenheit]": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion air fan"
+  },
+  "ET-720": {
+   "kind": "voltage",
+   "unit": "V",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion air fan"
+  },
+  "comair_pos [mm]": {
+   "kind": "position",
+   "unit": "mm",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion air fan"
+  }
+ },
+ "C_test_01": {
+  "BarrelHours": {
+   "kind": "acctime",
+   "unit": "s",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "barrel"
+  },
+  "t_meas": {
+   "kind": "time",
+   "role": "event_time"
+  },
+  "ScrewDriveTorque": {
+   "kind": "torque",
+   "unit": "N*m",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "screw drive"
+  },
+  "part_id": {
+   "kind": "id",
+   "scope": "unique",
+   "entity": "part"
+  },
+  "part_no": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "part"
+  },
+  "Hydraulic unit current max": {
+   "kind": "current",
+   "unit": "A",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "hydraulic unit"
+  },
+  "TT-368": {
+   "kind": "temperature",
+   "unit": "degC",
+   "ref": null,
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 20,
+   "comp": "screw drive"
+  },
+  "PT-366": {
+   "kind": "pressure_a",
+   "unit": "bar",
+   "ref": "absolute",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "screw drive"
+  },
+  "ST-367": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "screw drive"
+  },
+  "HydraulicUnitCurrAvg [amps]": {
+   "kind": "current",
+   "unit": "A",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "hydraulic unit"
+  },
+  "ts_ingest": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "Hydraulic unit mass [lbs]": {
+   "kind": "mass",
+   "unit": "lb",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "hydraulic unit"
+  },
+  "BarrelTemp [degrees Fahrenheit]": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "barrel"
+  },
+  "Mold temperature": {
+   "kind": "temperature",
+   "unit": "degR",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "mold"
+  },
+  "PT-365": {
+   "kind": "pressure_g",
+   "unit": "MPa",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "screw drive"
+  }
+ },
+ "C_test_02": {
+  "IT-470": {
+   "kind": "current",
+   "unit": "A",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "film unwinder"
+  },
+  "ConveyorSpeedSp": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "conveyor"
+  },
+  "filunw_n_max": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "film unwinder"
+  },
+  "Conveyor temperature": {
+   "kind": "temperature",
+   "unit": "kelvin",
+   "ref": null,
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 50,
+   "comp": "conveyor"
+  },
+  "ST-467A": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "conveyor"
+  },
+  "MainDriveP": {
+   "kind": "pressure_g",
+   "unit": "MPa",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "main drive"
+  },
+  "AssetNumber": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "asset"
+  },
+  "con_temp": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "conveyor"
+  },
+  "FilmUnwinderRuntime": {
+   "kind": "acctime",
+   "unit": "s",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "film unwinder"
+  },
+  "ST-468A": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "film unwinder"
+  },
+  "Main drive pressure [bar(a)]": {
+   "kind": "pressure_a",
+   "unit": "bar",
+   "ref": "absolute",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "main drive"
+  },
+  "Main drive volume flow": {
+   "kind": "flow",
+   "unit": "m**3/h",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "main drive"
+  },
+  "Heat sealer current": {
+   "kind": "current",
+   "unit": "A",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "heat sealer"
+  }
+ },
+ "C_test_03": {
+  "WT-868": {
+   "kind": "mass",
+   "unit": "lb",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "evaporator"
+  },
+  "Chilled water loop feed rate sp": {
+   "kind": "feedrate",
+   "unit": "inch/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "chilled water loop"
+  },
+  "PT-864": {
+   "kind": "pressure_g",
+   "unit": "MPa",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "evaporator"
+  },
+  "machine_uid": {
+   "kind": "id",
+   "scope": "global",
+   "entity": "machine"
+  },
+  "JT-870": {
+   "kind": "power",
+   "unit": "hp",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chiller compressor"
+  },
+  "PT-869": {
+   "kind": "pressure_g",
+   "unit": "psi",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "condenser"
+  },
+  "Evaporator current [A]": {
+   "kind": "current",
+   "unit": "A",
+   "ref": null,
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 100,
+   "comp": "evaporator"
+  },
+  "chiwat_power_avg": {
+   "kind": "power",
+   "unit": "MW",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chilled water loop"
+  },
+  "JT-863M": {
+   "kind": "power",
+   "unit": "MW",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chilled water loop"
+  },
+  "MachineNumber": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "machine"
+  },
+  "PT-862": {
+   "kind": "pressure_a",
+   "unit": "kPa",
+   "ref": "absolute",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chiller compressor"
+  },
+  "CondenserM": {
+   "kind": "torque",
+   "unit": "N*m",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "condenser"
+  },
+  "ts_ingest": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "FT-867": {
+   "kind": "flow",
+   "unit": "L/s",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "evaporator"
+  },
+  "SI-866A": {
+   "kind": "feedrate",
+   "unit": "inch/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "chilled water loop"
+  },
+  "TT-865": {
+   "kind": "temperature",
+   "unit": "kelvin",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "evaporator"
+  },
+  "chicom_pres": {
+   "kind": "pressure_g",
+   "unit": "kPa",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chiller compressor"
+  }
+ },
+ "C_test_04": {
+  "Melt pump pressure [MPa]": {
+   "kind": "pressure_g",
+   "unit": "MPa",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "melt pump"
+  },
+  "sample_time": {
+   "kind": "time",
+   "role": "event_time"
+  },
+  "melpum_l": {
+   "kind": "load",
+   "unit": "percent",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "melt pump"
+  },
+  "SI-362": {
+   "kind": "feedrate",
+   "unit": "inch/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "melt pump"
+  },
+  "JQ-365": {
+   "kind": "energy",
+   "unit": "MW*h",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "screw drive motor"
+  },
+  "Die head temperature max": {
+   "kind": "temperature",
+   "unit": "degC",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "die head"
+  },
+  "ET-364": {
+   "kind": "voltage",
+   "unit": "V",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "die head"
+  },
+  "ExtruderBarrelZone1Temp": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "extruder barrel zone 1"
+  },
+  "Melt pump power [HP]": {
+   "kind": "power",
+   "unit": "hp",
+   "ref": null,
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 20,
+   "comp": "melt pump"
+  },
+  "Die head temperature avg": {
+   "kind": "temperature",
+   "unit": "degC",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "die head"
+  },
+  "load_ts": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "JT-363": {
+   "kind": "power",
+   "unit": "MW",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "screw drive motor"
+  }
+ },
+ "C_test_05": {
+  "WorkpieceNumber": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "workpiece"
+  },
+  "FT-563": {
+   "kind": "flow",
+   "unit": "gallon/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "burner"
+  },
+  "CombustionAirFanF": {
+   "kind": "feedrate",
+   "unit": "mm/s",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion air fan"
+  },
+  "TT-561": {
+   "kind": "temperature",
+   "unit": "degR",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "burner"
+  },
+  "exhsta_ld": {
+   "kind": "load",
+   "unit": "percent",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "exhaust stack"
+  },
+  "BurnerP [MW]": {
+   "kind": "power",
+   "unit": "MW",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "burner"
+  },
+  "insert_time": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "JT-562": {
+   "kind": "power",
+   "unit": "kW",
+   "ref": null,
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 20,
+   "comp": "combustion chamber"
+  },
+  "ts": {
+   "kind": "time",
+   "role": "event_time"
+  },
+  "Combustion air fan power": {
+   "kind": "power",
+   "unit": "kW",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion air fan"
+  }
+ },
+ "C_test_06": {
+  "SY-224": {
+   "kind": "frequency",
+   "unit": "Hz",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "barrel"
+  },
+  "machine_seq": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "machine"
+  },
+  "Barrel temperature": {
+   "kind": "temperature",
+   "unit": "degC",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "barrel"
+  },
+  "scrdri_hours": {
+   "kind": "acctime",
+   "unit": "hour",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "screw drive"
+  },
+  "load_ts": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "ST-223A": {
+   "kind": "rotary",
+   "unit": "revolution/second",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "barrel"
+  },
+  "bar_rpm_max [rps]": {
+   "kind": "rotary",
+   "unit": "revolution/second",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "barrel"
+  },
+  "hyduni_wt": {
+   "kind": "mass",
+   "unit": "g",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "hydraulic unit"
+  },
+  "t_meas": {
+   "kind": "time",
+   "role": "event_time"
+  },
+  "MachineUUID": {
+   "kind": "id",
+   "scope": "global",
+   "entity": "machine"
+  },
+  "WI-225": {
+   "kind": "load",
+   "unit": "percent",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "barrel"
+  },
+  "JT-222": {
+   "kind": "power",
+   "unit": "kW",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "hydraulic unit"
+  },
+  "Hydraulic unit power [KW]": {
+   "kind": "power",
+   "unit": "kW",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "hydraulic unit"
+  },
+  "Barrel pressure [bar(a)]": {
+   "kind": "pressure_a",
+   "unit": "bar",
+   "ref": "absolute",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "barrel"
+  },
+  "PT-220": {
+   "kind": "pressure_g",
+   "unit": "kPa",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "barrel"
+  },
+  "Mold temperature": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "mold"
+  }
+ },
+ "C_test_07": {
+  "con_pres": {
+   "kind": "pressure_g",
+   "unit": "psi",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "conveyor"
+  },
+  "filunw_feed_sp": {
+   "kind": "feedrate",
+   "unit": "m/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "film unwinder"
+  },
+  "IT-868": {
+   "kind": "current",
+   "unit": "mA",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "film unwinder"
+  },
+  "con_enrg": {
+   "kind": "energy",
+   "unit": "MW*h",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "conveyor"
+  },
+  "JT-869": {
+   "kind": "power",
+   "unit": "MW",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "conveyor"
+  },
+  "MainDriveTemp": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "main drive"
+  },
+  "ts_ingest": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "IT-866": {
+   "kind": "current",
+   "unit": "A",
+   "ref": null,
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 100,
+   "comp": "heat sealer"
+  },
+  "timestamp": {
+   "kind": "time",
+   "role": "event_time"
+  },
+  "SI-867A": {
+   "kind": "feedrate",
+   "unit": "m/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "film unwinder"
+  },
+  "MainDriveQ": {
+   "kind": "flow",
+   "unit": "L/min",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "main drive"
+  }
+ },
+ "C_test_08": {
+  "Chilled water loop position": {
+   "kind": "position",
+   "unit": "um",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chilled water loop"
+  },
+  "TT-734": {
+   "kind": "temperature",
+   "unit": "degC",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chilled water loop"
+  },
+  "ChillerCompressorFAct [m/min]": {
+   "kind": "feedrate",
+   "unit": "m/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "chiller compressor"
+  },
+  "chicom_f_sp": {
+   "kind": "feedrate",
+   "unit": "m/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "chiller compressor"
+  },
+  "part_serial": {
+   "kind": "id",
+   "scope": "unique",
+   "entity": "part"
+  },
+  "Evaporator pressure": {
+   "kind": "pressure_g",
+   "unit": "kgf/cm**2",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "evaporator"
+  },
+  "ChillerCompressorTMax": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chiller compressor"
+  },
+  "PT-736G": {
+   "kind": "pressure_g",
+   "unit": "psi",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chilled water loop"
+  },
+  "ts_ingest": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "TT-735A": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chiller compressor"
+  },
+  "PartNumber": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "part"
+  },
+  "EvaporatorX": {
+   "kind": "position",
+   "unit": "um",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "evaporator"
+  },
+  "SI-737": {
+   "kind": "feedrate",
+   "unit": "inch/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "evaporator"
+  },
+  "WI-739": {
+   "kind": "load",
+   "unit": "percent",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chiller compressor"
+  }
+ },
+ "C_test_09": {
+  "KQ-314": {
+   "kind": "acctime",
+   "unit": "hour",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "extruder barrel zone 1"
+  },
+  "WorkpieceSN": {
+   "kind": "id",
+   "scope": "unique",
+   "entity": "workpiece"
+  },
+  "TT-313": {
+   "kind": "temperature",
+   "unit": "kelvin",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "melt pump"
+  },
+  "diehea_t": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "die head"
+  },
+  "FT-318": {
+   "kind": "flow",
+   "unit": "L/min",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "extruder barrel zone 1"
+  },
+  "PT-317": {
+   "kind": "pressure_g",
+   "unit": "kgf/cm**2",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "melt pump"
+  },
+  "workpiece_seq": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "workpiece"
+  },
+  "ZT-315": {
+   "kind": "position",
+   "unit": "cm",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "die head"
+  },
+  "PT-312": {
+   "kind": "pressure_g",
+   "unit": "kPa",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "melt pump"
+  },
+  "received_at": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "WI-316": {
+   "kind": "load",
+   "unit": "percent",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "die head"
+  }
+ },
+ "C_test_10": {
+  "TT-895S": {
+   "kind": "temperature",
+   "unit": "degR",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "combustion air fan"
+  },
+  "BurnerOp_time [minutes]": {
+   "kind": "acctime",
+   "unit": "minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "burner"
+  },
+  "Combustion air fan operating time [sec]": {
+   "kind": "acctime",
+   "unit": "s",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion air fan"
+  },
+  "Combustion air fan temperature act [°R]": {
+   "kind": "temperature",
+   "unit": "degR",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "combustion air fan"
+  },
+  "ExhaustStackPower": {
+   "kind": "power",
+   "unit": "hp",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "exhaust stack"
+  },
+  "IT-894": {
+   "kind": "current",
+   "unit": "A",
+   "ref": null,
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 50,
+   "comp": "combustion air fan"
+  },
+  "Burner volume flow max": {
+   "kind": "flow",
+   "unit": "L/min",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "burner"
+  },
+  "IT-892": {
+   "kind": "current",
+   "unit": "mA",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "burner"
+  },
+  "bur_flw_avg": {
+   "kind": "flow",
+   "unit": "L/min",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "burner"
+  },
+  "ET-893": {
+   "kind": "voltage",
+   "unit": "V",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "burner"
+  },
+  "CombustionAirFanP [MPa]": {
+   "kind": "pressure_g",
+   "unit": "MPa",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion air fan"
+  },
+  "CombustionAirFanT": {
+   "kind": "temperature",
+   "unit": "kelvin",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion air fan"
+  }
+ },
+ "C_test_11": {
+  "machine_no": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "machine"
+  },
+  "ST-841A": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "screw drive"
+  },
+  "PT-845": {
+   "kind": "pressure_g",
+   "unit": "kgf/cm**2",
+   "ref": "gauge",
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 50,
+   "comp": "barrel"
+  },
+  "HydraulicUnitPres": {
+   "kind": "pressure_g",
+   "unit": "psi",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "hydraulic unit"
+  },
+  "timestamp": {
+   "kind": "time",
+   "role": "event_time"
+  },
+  "load_ts": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "IT-846": {
+   "kind": "current",
+   "unit": "A",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "hydraulic unit"
+  },
+  "machine_guid": {
+   "kind": "id",
+   "scope": "global",
+   "entity": "machine"
+  },
+  "FT-847": {
+   "kind": "flow",
+   "unit": "L/min",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "mold"
+  },
+  "JQ-842": {
+   "kind": "energy",
+   "unit": "kJ",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "barrel"
+  },
+  "Screw drive rotational speed max": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "screw drive"
+  },
+  "FT-843": {
+   "kind": "flow",
+   "unit": "m**3/h",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "barrel"
+  },
+  "HydraulicUnitTrq": {
+   "kind": "torque",
+   "unit": "N*m",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "hydraulic unit"
+  }
+ },
+ "C_test_12": {
+  "HeatSealerPwr [KW]": {
+   "kind": "power",
+   "unit": "kW",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "heat sealer"
+  },
+  "TT-590": {
+   "kind": "temperature",
+   "unit": "kelvin",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "main drive"
+  },
+  "SI-594A": {
+   "kind": "feedrate",
+   "unit": "m/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "main drive"
+  },
+  "filunw_p": {
+   "kind": "power",
+   "unit": "MW",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "film unwinder"
+  },
+  "SI-591": {
+   "kind": "feedrate",
+   "unit": "inch/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "film unwinder"
+  },
+  "Film unwinder energy consumption": {
+   "kind": "energy",
+   "unit": "MW*h",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "film unwinder"
+  },
+  "PT-593": {
+   "kind": "pressure_a",
+   "unit": "psi",
+   "ref": "absolute",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "main drive"
+  },
+  "con_temp": {
+   "kind": "temperature",
+   "unit": "degC",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "conveyor"
+  },
+  "PT-592G": {
+   "kind": "pressure_g",
+   "unit": "MPa",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "main drive"
+  },
+  "MainDriveFSp [m/min]": {
+   "kind": "feedrate",
+   "unit": "m/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "main drive"
+  },
+  "maidri_tmp": {
+   "kind": "temperature",
+   "unit": "degC",
+   "ref": null,
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 20,
+   "comp": "main drive"
+  },
+  "filunw_rpm": {
+   "kind": "rotary",
+   "unit": "revolution/second",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "film unwinder"
+  },
+  "ConveyorN": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "conveyor"
+  },
+  "heasea_q": {
+   "kind": "flow",
+   "unit": "m**3/h",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "heat sealer"
+  }
+ },
+ "C_test_13": {
+  "TT-788": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "evaporator"
+  },
+  "EvaporatorFreq": {
+   "kind": "frequency",
+   "unit": "Hz",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "evaporator"
+  },
+  "TT-793A": {
+   "kind": "temperature",
+   "unit": "degC",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "evaporator"
+  },
+  "PT-791G": {
+   "kind": "pressure_g",
+   "unit": "kgf/cm**2",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "condenser"
+  },
+  "ChilledWaterLoopTemp": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chilled water loop"
+  },
+  "TT-789A": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "condenser"
+  },
+  "ChilledWaterLoopH": {
+   "kind": "humidity",
+   "unit": "percent",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chilled water loop"
+  },
+  "workpiece_id": {
+   "kind": "id",
+   "scope": "unique",
+   "entity": "workpiece"
+  },
+  "Evaporator temperature max": {
+   "kind": "temperature",
+   "unit": "degC",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "evaporator"
+  },
+  "EvaporatorH [%RH]": {
+   "kind": "humidity",
+   "unit": "percent",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "evaporator"
+  },
+  "eva_pres": {
+   "kind": "pressure_g",
+   "unit": "MPa",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "evaporator"
+  },
+  "TT-790S": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "condenser"
+  },
+  "PT-792": {
+   "kind": "pressure_a",
+   "unit": "mbar",
+   "ref": "absolute",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "condenser"
+  },
+  "workpiece_seq": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "workpiece"
+  }
+ },
+ "C_test_14": {
+  "diehea_tmp": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "die head"
+  },
+  "melpum_t": {
+   "kind": "temperature",
+   "unit": "degC",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "melt pump"
+  },
+  "Die head position": {
+   "kind": "position",
+   "unit": "inch",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "die head"
+  },
+  "Extruder barrel zone 1 rotational speed": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "extruder barrel zone 1"
+  },
+  "PT-327": {
+   "kind": "pressure_g",
+   "unit": "psi",
+   "ref": "gauge",
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 100,
+   "comp": "die head"
+  },
+  "TT-326A": {
+   "kind": "temperature",
+   "unit": "degC",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "screw drive motor"
+  },
+  "ScrewDriveMotorEnrg [MWh]": {
+   "kind": "energy",
+   "unit": "MW*h",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "screw drive motor"
+  },
+  "scrdri_temp_sp": {
+   "kind": "temperature",
+   "unit": "degC",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "screw drive motor"
+  },
+  "extbar_m [g]": {
+   "kind": "mass",
+   "unit": "g",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "extruder barrel zone 1"
+  },
+  "SI-328": {
+   "kind": "feedrate",
+   "unit": "inch/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "melt pump"
+  }
+ },
+ "C_test_15": {
+  "load_ts": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "WI-529": {
+   "kind": "load",
+   "unit": "percent",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion air fan"
+  },
+  "PT-526A": {
+   "kind": "pressure_a",
+   "unit": "mbar",
+   "ref": "absolute",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "burner"
+  },
+  "JQ-528": {
+   "kind": "energy",
+   "unit": "kJ",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion chamber"
+  },
+  "PT-525G": {
+   "kind": "pressure_g",
+   "unit": "kPa",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "burner"
+  },
+  "FT-523": {
+   "kind": "flow",
+   "unit": "gallon/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion air fan"
+  },
+  "ST-521A": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "exhaust stack"
+  },
+  "Combustion chamber temperature [deg F]": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion chamber"
+  },
+  "TT-524": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion air fan"
+  },
+  "Burner power": {
+   "kind": "power",
+   "unit": "W",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "burner"
+  },
+  "ExhaustStackNSp [1/min]": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "exhaust stack"
+  },
+  "MT-530": {
+   "kind": "humidity",
+   "unit": "percent",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "exhaust stack"
+  },
+  "FT-527": {
+   "kind": "flow",
+   "unit": "m**3/h",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion chamber"
+  },
+  "FT-522": {
+   "kind": "massflow",
+   "unit": "lb/s",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion air fan"
+  }
+ },
+ "C_test_16": {
+  "mol_pos": {
+   "kind": "position",
+   "unit": "cm",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "mold"
+  },
+  "WT-658M": {
+   "kind": "torque",
+   "unit": "ft*lbf",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "screw drive"
+  },
+  "WT-657A": {
+   "kind": "torque",
+   "unit": "ft*lbf",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "screw drive"
+  },
+  "MoldTorque": {
+   "kind": "torque",
+   "unit": "kN*m",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "mold"
+  },
+  "ScrewDriveFeedAct": {
+   "kind": "feedrate",
+   "unit": "m/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "screw drive"
+  },
+  "ET-662": {
+   "kind": "voltage",
+   "unit": "V",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "barrel"
+  },
+  "load_ts": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "Screw drive feed rate sp": {
+   "kind": "feedrate",
+   "unit": "m/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "screw drive"
+  },
+  "mol_f": {
+   "kind": "feedrate",
+   "unit": "m/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "mold"
+  },
+  "Mold volume flow": {
+   "kind": "flow",
+   "unit": "gallon/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "mold"
+  },
+  "HydraulicUnitI": {
+   "kind": "current",
+   "unit": "A",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "hydraulic unit"
+  },
+  "Barrel temperature [deg F]": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 50,
+   "comp": "barrel"
+  },
+  "WT-660": {
+   "kind": "torque",
+   "unit": "ft*lbf",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "barrel"
+  },
+  "IT-661": {
+   "kind": "current",
+   "unit": "mA",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "mold"
+  },
+  "PT-659": {
+   "kind": "pressure_g",
+   "unit": "psi",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "barrel"
+  },
+  "bar_pabs [bar(a)]": {
+   "kind": "pressure_a",
+   "unit": "bar",
+   "ref": "absolute",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "barrel"
+  }
+ },
+ "C_test_17": {
+  "ConveyorPosition": {
+   "kind": "position",
+   "unit": "cm",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "conveyor"
+  },
+  "PT-287": {
+   "kind": "pressure_a",
+   "unit": "bar",
+   "ref": "absolute",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "heat sealer"
+  },
+  "Heat sealer relative humidity": {
+   "kind": "humidity",
+   "unit": "percent",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "heat sealer"
+  },
+  "MainDriveVoltage": {
+   "kind": "voltage",
+   "unit": "V",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "main drive"
+  },
+  "ConveyorTmp [deg F]": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "conveyor"
+  },
+  "Film unwinder position": {
+   "kind": "position",
+   "unit": "inch",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "film unwinder"
+  },
+  "machine_no": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "machine"
+  },
+  "ConveyorRuntime": {
+   "kind": "acctime",
+   "unit": "s",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "conveyor"
+  },
+  "HeatSealerP [MPa]": {
+   "kind": "pressure_g",
+   "unit": "MPa",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "heat sealer"
+  },
+  "maidri_power [KW]": {
+   "kind": "power",
+   "unit": "kW",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "main drive"
+  },
+  "WT-288": {
+   "kind": "torque",
+   "unit": "N*m",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "film unwinder"
+  }
+ },
+ "C_test_18": {
+  "CondenserP": {
+   "kind": "pressure_g",
+   "unit": "kgf/cm**2",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "condenser"
+  },
+  "Condenser feed rate act": {
+   "kind": "feedrate",
+   "unit": "inch/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "condenser"
+  },
+  "received_at": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "Condenser rotational speed": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "condenser"
+  },
+  "FT-556A": {
+   "kind": "flow",
+   "unit": "m**3/h",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chilled water loop"
+  },
+  "ChillerCompressorRuntime": {
+   "kind": "acctime",
+   "unit": "hour",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chiller compressor"
+  },
+  "SI-555S": {
+   "kind": "feedrate",
+   "unit": "inch/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "condenser"
+  },
+  "CondenserE [kJ]": {
+   "kind": "energy",
+   "unit": "kJ",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "condenser"
+  },
+  "Condenser pressure": {
+   "kind": "pressure_a",
+   "unit": "kPa",
+   "ref": "absolute",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "condenser"
+  },
+  "chicom_volt": {
+   "kind": "voltage",
+   "unit": "V",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chiller compressor"
+  },
+  "EvaporatorTemp": {
+   "kind": "temperature",
+   "unit": "kelvin",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "evaporator"
+  },
+  "FT-557M": {
+   "kind": "flow",
+   "unit": "m**3/h",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chilled water loop"
+  },
+  "EvaporatorHz": {
+   "kind": "frequency",
+   "unit": "Hz",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "evaporator"
+  }
+ },
+ "C_test_19": {
+  "t_meas": {
+   "kind": "time",
+   "role": "event_time"
+  },
+  "diehea_wt": {
+   "kind": "mass",
+   "unit": "g",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "die head"
+  },
+  "PartSN": {
+   "kind": "id",
+   "scope": "unique",
+   "entity": "part"
+  },
+  "MeltPumpTmp": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "melt pump"
+  },
+  "DieHeadTmp": {
+   "kind": "temperature",
+   "unit": "kelvin",
+   "ref": null,
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 20,
+   "comp": "die head"
+  },
+  "scrdri_flw_avg": {
+   "kind": "flow",
+   "unit": "gallon/minute",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "screw drive motor"
+  },
+  "Die head energy consumption": {
+   "kind": "energy",
+   "unit": "kW*h",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "die head"
+  },
+  "part_no": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "part"
+  },
+  "Screw drive motor volume flow max": {
+   "kind": "flow",
+   "unit": "gallon/minute",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "screw drive motor"
+  },
+  "WT-794": {
+   "kind": "torque",
+   "unit": "N*m",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "die head"
+  },
+  "Die head pressure": {
+   "kind": "pressure_g",
+   "unit": "kgf/cm**2",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "die head"
+  },
+  "load_ts": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "MT-795": {
+   "kind": "humidity",
+   "unit": "percent",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "die head"
+  }
+ },
+ "C_test_20": {
+  "CombustionAirFanP": {
+   "kind": "pressure_a",
+   "unit": "bar",
+   "ref": "absolute",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion air fan"
+  },
+  "IT-596": {
+   "kind": "current",
+   "unit": "mA",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "burner"
+  },
+  "Burner voltage": {
+   "kind": "voltage",
+   "unit": "V",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "burner"
+  },
+  "SI-597": {
+   "kind": "feedrate",
+   "unit": "mm/s",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion chamber"
+  },
+  "exhsta_fr_act": {
+   "kind": "feedrate",
+   "unit": "inch/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "exhaust stack"
+  },
+  "machine_seq": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "machine"
+  },
+  "comair_press": {
+   "kind": "pressure_g",
+   "unit": "psi",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion air fan"
+  },
+  "ts": {
+   "kind": "time",
+   "role": "event_time"
+  },
+  "bur_flw [m³/h]": {
+   "kind": "flow",
+   "unit": "m**3/h",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "burner"
+  },
+  "exhsta_pwr [HP]": {
+   "kind": "power",
+   "unit": "hp",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "exhaust stack"
+  },
+  "ExhaustStackFSp": {
+   "kind": "feedrate",
+   "unit": "inch/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "exhaust stack"
+  },
+  "ts_ingest": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "machine_uid": {
+   "kind": "id",
+   "scope": "global",
+   "entity": "machine"
+  }
+ },
+ "C_test_21": {
+  "ST-557": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "mold"
+  },
+  "mol_trq_avg": {
+   "kind": "torque",
+   "unit": "ft*lbf",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "mold"
+  },
+  "asset_guid": {
+   "kind": "id",
+   "scope": "global",
+   "entity": "asset"
+  },
+  "insert_time": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "TT-555": {
+   "kind": "temperature",
+   "unit": "degR",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "mold"
+  },
+  "ScrewDriveP": {
+   "kind": "power",
+   "unit": "MW",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "screw drive"
+  },
+  "MoldHours": {
+   "kind": "acctime",
+   "unit": "hour",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "mold"
+  },
+  "Mold pressure": {
+   "kind": "pressure_g",
+   "unit": "kPa",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "mold"
+  },
+  "WT-556M": {
+   "kind": "torque",
+   "unit": "ft*lbf",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "mold"
+  },
+  "AssetNumber": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "asset"
+  },
+  "MoldPwr": {
+   "kind": "power",
+   "unit": "kW",
+   "ref": null,
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 100,
+   "comp": "mold"
+  },
+  "HydraulicUnitHz": {
+   "kind": "frequency",
+   "unit": "Hz",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "hydraulic unit"
+  }
+ },
+ "C_test_22": {
+  "Conveyor pressure": {
+   "kind": "pressure_g",
+   "unit": "kPa",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "conveyor"
+  },
+  "asset_uid": {
+   "kind": "id",
+   "scope": "global",
+   "entity": "asset"
+  },
+  "IT-809A": {
+   "kind": "current",
+   "unit": "mA",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "main drive"
+  },
+  "ET-814": {
+   "kind": "voltage",
+   "unit": "V",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "main drive"
+  },
+  "WT-812": {
+   "kind": "torque",
+   "unit": "N*m",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "film unwinder"
+  },
+  "Main drive rotational speed sp": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "main drive"
+  },
+  "KQ-813": {
+   "kind": "acctime",
+   "unit": "s",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "heat sealer"
+  },
+  "filunw_temp [°R]": {
+   "kind": "temperature",
+   "unit": "degR",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "film unwinder"
+  },
+  "ST-808A": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "main drive"
+  },
+  "con_op_time": {
+   "kind": "acctime",
+   "unit": "s",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "conveyor"
+  },
+  "asset_no": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "asset"
+  },
+  "IT-810M": {
+   "kind": "current",
+   "unit": "mA",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "main drive"
+  },
+  "IT-811": {
+   "kind": "current",
+   "unit": "A",
+   "ref": null,
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 20,
+   "comp": "conveyor"
+  }
+ },
+ "C_test_23": {
+  "TT-381": {
+   "kind": "temperature",
+   "unit": "degC",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "condenser"
+  },
+  "con_press [MPa]": {
+   "kind": "pressure_g",
+   "unit": "MPa",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "condenser"
+  },
+  "TT-382S": {
+   "kind": "temperature",
+   "unit": "degC",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "evaporator"
+  },
+  "WT-383": {
+   "kind": "torque",
+   "unit": "N*m",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chilled water loop"
+  },
+  "JT-380": {
+   "kind": "power",
+   "unit": "kW",
+   "ref": null,
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 100,
+   "comp": "chilled water loop"
+  },
+  "EvaporatorTAct": {
+   "kind": "temperature",
+   "unit": "degC",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "evaporator"
+  },
+  "Evaporator position": {
+   "kind": "position",
+   "unit": "mm",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "evaporator"
+  },
+  "Chiller compressor voltage": {
+   "kind": "voltage",
+   "unit": "V",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chiller compressor"
+  },
+  "ChillerCompressorMass": {
+   "kind": "mass",
+   "unit": "lb",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chiller compressor"
+  },
+  "ChillerCompressorPos [inch]": {
+   "kind": "position",
+   "unit": "inch",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chiller compressor"
+  },
+  "Evaporator pressure [MPa]": {
+   "kind": "pressure_g",
+   "unit": "MPa",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "evaporator"
+  }
+ },
+ "C_test_24": {
+  "KQ-204": {
+   "kind": "acctime",
+   "unit": "hour",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "screw drive motor"
+  },
+  "ScrewDriveMotorTmp [°R]": {
+   "kind": "temperature",
+   "unit": "degR",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "screw drive motor"
+  },
+  "ZT-203": {
+   "kind": "position",
+   "unit": "um",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "die head"
+  },
+  "PartNumber": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "part"
+  },
+  "melpum_feed": {
+   "kind": "feedrate",
+   "unit": "mm/s",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "melt pump"
+  },
+  "ScrewDriveMotorI": {
+   "kind": "current",
+   "unit": "A",
+   "ref": null,
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 20,
+   "comp": "screw drive motor"
+  },
+  "DieHeadNSp [r/min]": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "die head"
+  },
+  "diehea_feed": {
+   "kind": "feedrate",
+   "unit": "inch/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "die head"
+  },
+  "DieHeadTemp": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "die head"
+  },
+  "PT-205": {
+   "kind": "pressure_g",
+   "unit": "kPa",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "die head"
+  },
+  "Die head rotational speed act": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "die head"
+  }
+ },
+ "C_test_25": {
+  "CombustionAirFanTempMax": {
+   "kind": "temperature",
+   "unit": "kelvin",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion air fan"
+  },
+  "exhsta_power": {
+   "kind": "power",
+   "unit": "hp",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "exhaust stack"
+  },
+  "CombustionChamberTrq": {
+   "kind": "torque",
+   "unit": "kN*m",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion chamber"
+  },
+  "comair_rpm_act": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "combustion air fan"
+  },
+  "JT-831": {
+   "kind": "power",
+   "unit": "W",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "burner"
+  },
+  "asset_no": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "asset"
+  },
+  "comair_flw": {
+   "kind": "flow",
+   "unit": "L/min",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion air fan"
+  },
+  "Combustion air fan temperature avg": {
+   "kind": "temperature",
+   "unit": "kelvin",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion air fan"
+  },
+  "CombustionAirFanPA": {
+   "kind": "pressure_a",
+   "unit": "kPa",
+   "ref": "absolute",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion air fan"
+  },
+  "PT-832": {
+   "kind": "pressure_g",
+   "unit": "psi",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion air fan"
+  },
+  "asset_uid": {
+   "kind": "id",
+   "scope": "global",
+   "entity": "asset"
+  },
+  "Combustion air fan rotational speed sp": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "combustion air fan"
+  }
+ },
+ "C_test_26": {
+  "ST-274": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "barrel"
+  },
+  "ts_ingest": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "HydraulicUnitPos": {
+   "kind": "position",
+   "unit": "cm",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "hydraulic unit"
+  },
+  "WT-271": {
+   "kind": "torque",
+   "unit": "N*m",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "barrel"
+  },
+  "MachineNumber": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "machine"
+  },
+  "BarrelF": {
+   "kind": "feedrate",
+   "unit": "mm/s",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "barrel"
+  },
+  "WT-273": {
+   "kind": "mass",
+   "unit": "lb",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "screw drive"
+  },
+  "hyduni_temp_sp [C]": {
+   "kind": "temperature",
+   "unit": "degC",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "hydraulic unit"
+  },
+  "IT-270": {
+   "kind": "current",
+   "unit": "A",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "hydraulic unit"
+  },
+  "machine_uid": {
+   "kind": "id",
+   "scope": "global",
+   "entity": "machine"
+  },
+  "Barrel pressure [PSI]": {
+   "kind": "pressure_g",
+   "unit": "psi",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "barrel"
+  },
+  "hyduni_t_act": {
+   "kind": "temperature",
+   "unit": "degC",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "hydraulic unit"
+  },
+  "ET-269": {
+   "kind": "voltage",
+   "unit": "V",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "hydraulic unit"
+  },
+  "Screw drive feed rate": {
+   "kind": "feedrate",
+   "unit": "m/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "screw drive"
+  }
+ },
+ "C_test_27": {
+  "AssetNumber": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "asset"
+  },
+  "ST-392A": {
+   "kind": "rotary",
+   "unit": "revolution/second",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "main drive"
+  },
+  "WI-395": {
+   "kind": "load",
+   "unit": "percent",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "film unwinder"
+  },
+  "WT-394": {
+   "kind": "torque",
+   "unit": "N*m",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "heat sealer"
+  },
+  "MT-391": {
+   "kind": "humidity",
+   "unit": "percent",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "film unwinder"
+  },
+  "maidri_speed_sp": {
+   "kind": "rotary",
+   "unit": "revolution/second",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "main drive"
+  },
+  "con_p": {
+   "kind": "power",
+   "unit": "MW",
+   "ref": null,
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 100,
+   "comp": "conveyor"
+  },
+  "heasea_freq": {
+   "kind": "frequency",
+   "unit": "Hz",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "heat sealer"
+  },
+  "insert_time": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "PT-393": {
+   "kind": "pressure_g",
+   "unit": "kPa",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "main drive"
+  },
+  "ts": {
+   "kind": "time",
+   "role": "event_time"
+  }
+ },
+ "C_test_28": {
+  "chiwat_trq_avg": {
+   "kind": "torque",
+   "unit": "N*m",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chilled water loop"
+  },
+  "t_meas": {
+   "kind": "time",
+   "role": "event_time"
+  },
+  "ChilledWaterLoopI [amps]": {
+   "kind": "current",
+   "unit": "A",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chilled water loop"
+  },
+  "Chilled water loop temperature": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chilled water loop"
+  },
+  "JQ-236": {
+   "kind": "energy",
+   "unit": "MW*h",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "evaporator"
+  },
+  "ChilledWaterLoopRpm": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chilled water loop"
+  },
+  "Chilled water loop torque max [N-m]": {
+   "kind": "torque",
+   "unit": "N*m",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chilled water loop"
+  },
+  "Chiller compressor operating time": {
+   "kind": "acctime",
+   "unit": "minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chiller compressor"
+  },
+  "insert_time": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "EvaporatorP": {
+   "kind": "pressure_g",
+   "unit": "kPa",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "evaporator"
+  },
+  "EvaporatorFeedAct": {
+   "kind": "feedrate",
+   "unit": "inch/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "evaporator"
+  },
+  "chicom_tmp": {
+   "kind": "temperature",
+   "unit": "degC",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chiller compressor"
+  },
+  "ChillerCompressorF": {
+   "kind": "feedrate",
+   "unit": "inch/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chiller compressor"
+  },
+  "Evaporator feed rate sp": {
+   "kind": "feedrate",
+   "unit": "inch/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "evaporator"
+  }
+ },
+ "C_test_29": {
+  "SY-400": {
+   "kind": "frequency",
+   "unit": "Hz",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "die head"
+  },
+  "Melt pump rotational speed": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "melt pump"
+  },
+  "Melt pump frequency [cps]": {
+   "kind": "frequency",
+   "unit": "Hz",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "melt pump"
+  },
+  "ts_ingest": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "ST-399": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "extruder barrel zone 1"
+  },
+  "JT-402": {
+   "kind": "power",
+   "unit": "kW",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "die head"
+  },
+  "machine_seq": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "machine"
+  },
+  "timestamp": {
+   "kind": "time",
+   "role": "event_time"
+  },
+  "ST-396A": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "die head"
+  },
+  "TT-397": {
+   "kind": "temperature",
+   "unit": "degR",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "die head"
+  },
+  "JQ-401": {
+   "kind": "energy",
+   "unit": "kJ",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "extruder barrel zone 1"
+  },
+  "MeltPumpFlw": {
+   "kind": "flow",
+   "unit": "m**3/h",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "melt pump"
+  },
+  "Die head rotational speed sp": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "die head"
+  },
+  "melpum_ld": {
+   "kind": "load",
+   "unit": "percent",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "melt pump"
+  },
+  "SI-398": {
+   "kind": "feedrate",
+   "unit": "m/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "die head"
+  },
+  "MachineUUID": {
+   "kind": "id",
+   "scope": "global",
+   "entity": "machine"
+  }
+ },
+ "C_test_30": {
+  "CombustionChamberFrAct": {
+   "kind": "feedrate",
+   "unit": "inch/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "combustion chamber"
+  },
+  "MachineNumber": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "machine"
+  },
+  "ts_ingest": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "JQ-551": {
+   "kind": "energy",
+   "unit": "kJ",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion chamber"
+  },
+  "Combustion chamber temperature [°R]": {
+   "kind": "temperature",
+   "unit": "degR",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion chamber"
+  },
+  "Burner power max": {
+   "kind": "power",
+   "unit": "MW",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "burner"
+  },
+  "JT-550A": {
+   "kind": "power",
+   "unit": "MW",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "burner"
+  },
+  "JT-553": {
+   "kind": "power",
+   "unit": "kW",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion air fan"
+  },
+  "Combustion chamber feed rate sp [ipm]": {
+   "kind": "feedrate",
+   "unit": "inch/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "combustion chamber"
+  },
+  "Burner power": {
+   "kind": "power",
+   "unit": "hp",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "burner"
+  },
+  "machine_uid": {
+   "kind": "id",
+   "scope": "global",
+   "entity": "machine"
+  },
+  "JT-552": {
+   "kind": "power",
+   "unit": "MW",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion chamber"
+  },
+  "TT-549": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion air fan"
+  },
+  "Exhaust stack relative humidity [%RH]": {
+   "kind": "humidity",
+   "unit": "percent",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "exhaust stack"
+  }
+ },
+ "C_test_31": {
+  "HydraulicUnitPwr": {
+   "kind": "power",
+   "unit": "W",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "hydraulic unit"
+  },
+  "ZT-417": {
+   "kind": "position",
+   "unit": "cm",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "barrel"
+  },
+  "load_ts": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "TT-420": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "hydraulic unit"
+  },
+  "JT-421": {
+   "kind": "power",
+   "unit": "kW",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "screw drive"
+  },
+  "Mold torque max": {
+   "kind": "torque",
+   "unit": "N*m",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "mold"
+  },
+  "FT-422": {
+   "kind": "flow",
+   "unit": "m**3/h",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "mold"
+  },
+  "WT-418": {
+   "kind": "torque",
+   "unit": "N*m",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "hydraulic unit"
+  },
+  "WT-419A": {
+   "kind": "torque",
+   "unit": "N*m",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "mold"
+  },
+  "AssetNumber": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "asset"
+  }
+ },
+ "C_test_32": {
+  "KQ-574": {
+   "kind": "acctime",
+   "unit": "hour",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "film unwinder"
+  },
+  "filunw_fr_act": {
+   "kind": "feedrate",
+   "unit": "inch/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "film unwinder"
+  },
+  "ZT-572": {
+   "kind": "position",
+   "unit": "inch",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "heat sealer"
+  },
+  "con_pos": {
+   "kind": "position",
+   "unit": "um",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "conveyor"
+  },
+  "FT-569": {
+   "kind": "flow",
+   "unit": "L/min",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "main drive"
+  },
+  "JT-570": {
+   "kind": "power",
+   "unit": "kW",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "film unwinder"
+  },
+  "filunw_fr_sp": {
+   "kind": "feedrate",
+   "unit": "inch/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "film unwinder"
+  },
+  "asset_seq": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "asset"
+  },
+  "JT-571": {
+   "kind": "power",
+   "unit": "hp",
+   "ref": null,
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 100,
+   "comp": "conveyor"
+  },
+  "con_tmp [degrees Fahrenheit]": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "conveyor"
+  },
+  "asset_uid": {
+   "kind": "id",
+   "scope": "global",
+   "entity": "asset"
+  },
+  "MT-573": {
+   "kind": "humidity",
+   "unit": "percent",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "heat sealer"
+  }
+ },
+ "C_test_33": {
+  "PT-358": {
+   "kind": "pressure_g",
+   "unit": "psi",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "evaporator"
+  },
+  "FT-357": {
+   "kind": "massflow",
+   "unit": "kg/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "evaporator"
+  },
+  "FT-355": {
+   "kind": "flow",
+   "unit": "gallon/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chiller compressor"
+  },
+  "chicom_tmp": {
+   "kind": "temperature",
+   "unit": "degC",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chiller compressor"
+  },
+  "IT-356": {
+   "kind": "current",
+   "unit": "mA",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "condenser"
+  },
+  "con_f [m/min]": {
+   "kind": "feedrate",
+   "unit": "m/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "condenser"
+  },
+  "chicom_p [MW]": {
+   "kind": "power",
+   "unit": "MW",
+   "ref": null,
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 20,
+   "comp": "chiller compressor"
+  },
+  "load_ts": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "ts": {
+   "kind": "time",
+   "role": "event_time"
+  },
+  "con_t": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "condenser"
+  },
+  "Evaporator volume flow [lpm]": {
+   "kind": "flow",
+   "unit": "L/min",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "evaporator"
+  }
+ },
+ "C_test_34": {
+  "ExtruderBarrelZone1Torque": {
+   "kind": "torque",
+   "unit": "N*m",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "extruder barrel zone 1"
+  },
+  "asset_no": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "asset"
+  },
+  "received_at": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "PT-285G": {
+   "kind": "pressure_g",
+   "unit": "psi",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "screw drive motor"
+  },
+  "MeltPumpNAvg": {
+   "kind": "rotary",
+   "unit": "revolution/second",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "melt pump"
+  },
+  "ST-283M": {
+   "kind": "rotary",
+   "unit": "revolution/second",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "melt pump"
+  },
+  "Screw drive motor rotational speed": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "screw drive motor"
+  },
+  "extbar_current [mA]": {
+   "kind": "current",
+   "unit": "mA",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "extruder barrel zone 1"
+  },
+  "AssetUUID": {
+   "kind": "id",
+   "scope": "global",
+   "entity": "asset"
+  },
+  "DieHeadFlw": {
+   "kind": "flow",
+   "unit": "m**3/h",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "die head"
+  },
+  "scrdri_press": {
+   "kind": "pressure_g",
+   "unit": "psi",
+   "ref": "gauge",
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 100,
+   "comp": "screw drive motor"
+  },
+  "ts": {
+   "kind": "time",
+   "role": "event_time"
+  }
+ },
+ "C_test_35": {
+  "FT-253": {
+   "kind": "flow",
+   "unit": "L/s",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "burner"
+  },
+  "exhsta_q [gpm]": {
+   "kind": "flow",
+   "unit": "gallon/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "exhaust stack"
+  },
+  "CombustionAirFanT": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion air fan"
+  },
+  "exhsta_tmp_max": {
+   "kind": "temperature",
+   "unit": "degC",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "exhaust stack"
+  },
+  "load_ts": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "comcha_u": {
+   "kind": "voltage",
+   "unit": "V",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion chamber"
+  },
+  "Burner position": {
+   "kind": "position",
+   "unit": "inch",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "burner"
+  },
+  "BurnerTorque": {
+   "kind": "torque",
+   "unit": "N*m",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "burner"
+  },
+  "TT-254A": {
+   "kind": "temperature",
+   "unit": "degC",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "exhaust stack"
+  },
+  "Combustion air fan relative humidity": {
+   "kind": "humidity",
+   "unit": "percent",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "combustion air fan"
+  },
+  "JT-252": {
+   "kind": "power",
+   "unit": "hp",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "burner"
+  },
+  "t_meas": {
+   "kind": "time",
+   "role": "event_time"
+  }
+ },
+ "C_test_36": {
+  "SY-794": {
+   "kind": "frequency",
+   "unit": "Hz",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "barrel"
+  },
+  "KQ-795": {
+   "kind": "acctime",
+   "unit": "hour",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "hydraulic unit"
+  },
+  "TT-793": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "mold"
+  },
+  "FT-790A": {
+   "kind": "flow",
+   "unit": "m**3/h",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "hydraulic unit"
+  },
+  "insert_time": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "Screw drive voltage": {
+   "kind": "voltage",
+   "unit": "V",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "screw drive"
+  },
+  "workpiece_seq": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "workpiece"
+  },
+  "Hydraulic unit rotational speed": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "hydraulic unit"
+  },
+  "ST-791A": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "barrel"
+  },
+  "HydraulicUnitQMax": {
+   "kind": "flow",
+   "unit": "m**3/h",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "hydraulic unit"
+  },
+  "ST-792S": {
+   "kind": "rotary",
+   "unit": "revolution/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "barrel"
+  },
+  "timestamp": {
+   "kind": "time",
+   "role": "event_time"
+  },
+  "MoldPower": {
+   "kind": "power",
+   "unit": "hp",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "mold"
+  },
+  "workpiece_id": {
+   "kind": "id",
+   "scope": "unique",
+   "entity": "workpiece"
+  },
+  "BarrelCurr": {
+   "kind": "current",
+   "unit": "A",
+   "ref": null,
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 20,
+   "comp": "barrel"
+  },
+  "Screw drive pressure": {
+   "kind": "pressure_g",
+   "unit": "kPa",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "screw drive"
+  },
+  "ScrewDriveP [mbar]": {
+   "kind": "pressure_a",
+   "unit": "mbar",
+   "ref": "absolute",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "screw drive"
+  }
+ },
+ "C_test_37": {
+  "Conveyor power": {
+   "kind": "power",
+   "unit": "kW",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "conveyor"
+  },
+  "Main drive pressure g": {
+   "kind": "pressure_g",
+   "unit": "kPa",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "main drive"
+  },
+  "FT-796": {
+   "kind": "flow",
+   "unit": "L/min",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "film unwinder"
+  },
+  "JT-795": {
+   "kind": "power",
+   "unit": "MW",
+   "ref": null,
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 50,
+   "comp": "heat sealer"
+  },
+  "WI-797": {
+   "kind": "load",
+   "unit": "percent",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "heat sealer"
+  },
+  "JQ-794": {
+   "kind": "energy",
+   "unit": "kW*h",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "conveyor"
+  },
+  "MainDriveWt [lbs]": {
+   "kind": "mass",
+   "unit": "lb",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "main drive"
+  },
+  "asset_seq": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "asset"
+  },
+  "MainDriveT [F]": {
+   "kind": "temperature",
+   "unit": "degF",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "main drive"
+  },
+  "MainDriveCurrAvg": {
+   "kind": "current",
+   "unit": "mA",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "main drive"
+  },
+  "heasea_hours": {
+   "kind": "acctime",
+   "unit": "hour",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "heat sealer"
+  },
+  "received_at": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "ConveyorP": {
+   "kind": "power",
+   "unit": "MW",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "conveyor"
+  },
+  "Main drive current max": {
+   "kind": "current",
+   "unit": "mA",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "main drive"
+  }
+ },
+ "C_test_38": {
+  "PT-299": {
+   "kind": "pressure_g",
+   "unit": "kPa",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "evaporator"
+  },
+  "machine_no": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "machine"
+  },
+  "Condenser position": {
+   "kind": "position",
+   "unit": "cm",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "condenser"
+  },
+  "Chilled water loop voltage": {
+   "kind": "voltage",
+   "unit": "V",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chilled water loop"
+  },
+  "ts": {
+   "kind": "time",
+   "role": "event_time"
+  },
+  "insert_time": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "JT-300A": {
+   "kind": "power",
+   "unit": "kW",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chilled water loop"
+  },
+  "IT-301": {
+   "kind": "current",
+   "unit": "mA",
+   "ref": null,
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 50,
+   "comp": "evaporator"
+  },
+  "Condenser power": {
+   "kind": "power",
+   "unit": "hp",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "condenser"
+  },
+  "ChilledWaterLoopPowerMax": {
+   "kind": "power",
+   "unit": "kW",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chilled water loop"
+  },
+  "Chilled water loop temperature": {
+   "kind": "temperature",
+   "unit": "degC",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "chilled water loop"
+  },
+  "ChilledWaterLoopTempSp": {
+   "kind": "temperature",
+   "unit": "degC",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "commanded",
+   "array_n": null,
+   "comp": "chilled water loop"
+  },
+  "Chilled water loop temperature act": {
+   "kind": "temperature",
+   "unit": "degC",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": "actual",
+   "array_n": null,
+   "comp": "chilled water loop"
+  },
+  "machine_guid": {
+   "kind": "id",
+   "scope": "global",
+   "entity": "machine"
+  }
+ },
+ "C_test_39": {
+  "WorkpieceNumber": {
+   "kind": "id",
+   "scope": "local",
+   "entity": "workpiece"
+  },
+  "ts_ingest": {
+   "kind": "time",
+   "role": "processing_time"
+  },
+  "sample_time": {
+   "kind": "time",
+   "role": "event_time"
+  },
+  "PT-524": {
+   "kind": "pressure_g",
+   "unit": "psi",
+   "ref": "gauge",
+   "agg": "array",
+   "setpoint": null,
+   "array_n": 20,
+   "comp": "screw drive motor"
+  },
+  "TT-520": {
+   "kind": "temperature",
+   "unit": "kelvin",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "die head"
+  },
+  "WI-525": {
+   "kind": "load",
+   "unit": "percent",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "extruder barrel zone 1"
+  },
+  "ST-521A": {
+   "kind": "rotary",
+   "unit": "revolution/second",
+   "ref": null,
+   "agg": "mean",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "melt pump"
+  },
+  "Die head frequency": {
+   "kind": "frequency",
+   "unit": "Hz",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "die head"
+  },
+  "WorkpieceSN": {
+   "kind": "id",
+   "scope": "unique",
+   "entity": "workpiece"
+  },
+  "ST-522M": {
+   "kind": "rotary",
+   "unit": "revolution/second",
+   "ref": null,
+   "agg": "max",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "melt pump"
+  },
+  "Die head pressure [kgf/cm2]": {
+   "kind": "pressure_g",
+   "unit": "kgf/cm**2",
+   "ref": "gauge",
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "die head"
+  },
+  "SI-523": {
+   "kind": "feedrate",
+   "unit": "m/minute",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "extruder barrel zone 1"
+  },
+  "DieHeadCurrent": {
+   "kind": "current",
+   "unit": "A",
+   "ref": null,
+   "agg": "instantaneous",
+   "setpoint": null,
+   "array_n": null,
+   "comp": "die head"
+  }
+ }
+}

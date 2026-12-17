@@ -1,0 +1,210 @@
+{
+ "pair_id": "C_pilot_03",
+ "dataset": "C",
+ "family": "machine_tool",
+ "split": "pilot",
+ "lexicon": "dev",
+ "source": {
+  "schema_id": "C_pilot_03_source",
+  "role": "source",
+  "family": "machine_tool",
+  "description": "Synthetic machine tool telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "xaxi_power",
+    "datatype": "float",
+    "description": "measured power at the X axis",
+    "sample_values": [
+     48288.94387,
+     26222.25661,
+     18568.33574
+    ]
+   },
+   {
+    "name": "coosys_p",
+    "datatype": "float",
+    "description": "gauge pressure at the coolant system in barg",
+    "sample_values": [
+     3.87216,
+     2.79799,
+     7.65878
+    ]
+   },
+   {
+    "name": "CuttingToolRpmAct",
+    "datatype": "float",
+    "description": "actual rotational speed of the cutting tool in rev/min",
+    "sample_values": [
+     2499.63858,
+     1866.55457,
+     2899.88074
+    ]
+   },
+   {
+    "name": "cuttoo_i",
+    "datatype": "float",
+    "description": "current of the cutting tool",
+    "unit": "A",
+    "sample_values": [
+     38.25914,
+     21.57749,
+     33.38049
+    ]
+   },
+   {
+    "name": "xaxi_trq_max",
+    "datatype": "float",
+    "description": "maximum torque of the X axis over 1 min",
+    "unit": "kN·m",
+    "sample_values": [
+     0.18739,
+     0.17232,
+     0.14859
+    ]
+   },
+   {
+    "name": "machine_seq",
+    "datatype": "integer",
+    "description": "running number of the machine assigned by the line controller",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "spi_tmp",
+    "datatype": "float",
+    "description": "temperature of the spindle",
+    "unit": "°F",
+    "sample_values": [
+     106.99282,
+     104.58991,
+     132.96083
+    ]
+   },
+   {
+    "name": "spi_pres [barg]",
+    "datatype": "float",
+    "description": "spindle pressure relative to atmosphere",
+    "sample_values": [
+     5.68973,
+     7.65109,
+     6.22726
+    ]
+   },
+   {
+    "name": "xaxi_runtime",
+    "datatype": "float",
+    "description": "operating time of the X axis",
+    "unit": "min",
+    "sample_values": [
+     14987.4368,
+     16828.3235,
+     25138.39784
+    ]
+   },
+   {
+    "name": "CuttingToolSpeedSp",
+    "datatype": "float",
+    "description": "cutting tool rotational speed setpoint in rev/min",
+    "sample_values": [
+     2490.0,
+     1870.0,
+     2910.0
+    ]
+   },
+   {
+    "name": "received_at",
+    "datatype": "timestamp",
+    "description": "ingest time of the message",
+    "sample_values": [
+     "2026-03-01T08:00:49",
+     "2026-03-01T08:07:26",
+     "2026-03-01T08:02:11"
+    ]
+   },
+   {
+    "name": "xaxi_trq_avg",
+    "datatype": "float",
+    "description": "average torque of the X axis over 1 min in kN·m",
+    "sample_values": [
+     0.16949,
+     0.16639,
+     0.1409
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_pilot_03_target",
+  "role": "target",
+  "family": "machine_tool",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "Spindle/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: spindle."
+   },
+   {
+    "name": "XAxis/Torque",
+    "category": "SAMPLE",
+    "type": "TORQUE",
+    "unit": "NEWTON_METER",
+    "datatype": "float",
+    "description": "MTConnect TORQUE: turning force exerted on an object or by an object. Component: X axis."
+   },
+   {
+    "name": "MachineTool/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: machine tool."
+   },
+   {
+    "name": "CuttingTool/RotaryVelocity.commanded",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: cutting tool. subType: COMMANDED.",
+    "subtype": "COMMANDED"
+   },
+   {
+    "name": "XAxis/VoltageAc",
+    "category": "SAMPLE",
+    "type": "VOLTAGE_AC",
+    "unit": "VOLT",
+    "datatype": "float",
+    "description": "MTConnect VOLTAGE_AC: electrical potential between two points in an electrical circuit in which the current periodically reverses direction. Component: X axis."
+   },
+   {
+    "name": "CoolantSystem/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: coolant system."
+   },
+   {
+    "name": "XAxis/Wattage",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: X axis."
+   },
+   {
+    "name": "Machine/DeviceUuid",
+    "category": "EVENT",
+    "type": "DEVICE_UUID",
+    "datatype": "string",
+    "description": "MTConnect DEVICE_UUID: identifier of another piece of equipment that is temporarily associated with a component of this piece of equipment to perform a particular function. Component: machine."
+   }
+  ]
+ }
+}

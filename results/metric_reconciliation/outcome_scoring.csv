@@ -1,0 +1,13 @@
+method,outcome,n,on_required_target,on_nonmatch_target,scored_correct,of_which_no_output,no_output_scored_correct
+Direct LLM (B3),REJECT,0,0,0,0,0,0
+Direct LLM (B3),NO_MATCH,460,147,313,313,149,42
+Direct LLM (B3),ABSTAIN,0,0,0,0,0,0
+B8- (no repair),REJECT,757,435,322,322,0,0
+B8- (no repair),NO_MATCH,460,147,313,313,149,42
+B8- (no repair),ABSTAIN,0,0,0,0,0,0
+B8 two-valued,REJECT,435,159,276,276,0,0
+B8 two-valued,NO_MATCH,460,147,313,313,149,42
+B8 two-valued,ABSTAIN,0,0,0,0,0,0
+VISTA v1,REJECT,480,182,298,298,0,0
+VISTA v1,NO_MATCH,460,147,313,313,149,42
+VISTA v1,ABSTAIN,434,410,24,0,0,0

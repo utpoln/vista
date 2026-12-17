@@ -1,0 +1,162 @@
+{
+ "pair_id": "B_ccpp",
+ "dataset": "B",
+ "family": "ccpp",
+ "split": "test",
+ "source": {
+  "schema_id": "B_ccpp_source",
+  "role": "source",
+  "family": "ccpp",
+  "description": "Combined Cycle Power Plant (UCI id 294): 9568 data points collected over 6 years with full load. Features consist of hourly average ambient variables; the averages are taken from various sensors that record the ambient variables every second.",
+  "attributes": [
+   {
+    "name": "AT",
+    "datatype": "float",
+    "unit": "C",
+    "description": "Temperature (T) in the range 1.81°C and 37.11°C",
+    "sample_values": [
+     14.96,
+     25.18,
+     5.11
+    ],
+    "extra": {
+     "column": "AT"
+    }
+   },
+   {
+    "name": "V",
+    "datatype": "float",
+    "unit": "cm Hg",
+    "description": "Exhaust Vacuum (V) in teh range 25.36-81.56 cm Hg",
+    "sample_values": [
+     41.76,
+     62.96,
+     39.4
+    ],
+    "extra": {
+     "column": "V"
+    }
+   },
+   {
+    "name": "AP",
+    "datatype": "float",
+    "unit": "milibar",
+    "description": "Ambient Pressure (AP) in the range 992.89-1033.30 milibar",
+    "sample_values": [
+     1024.07,
+     1020.04,
+     1012.16
+    ],
+    "extra": {
+     "column": "AP"
+    }
+   },
+   {
+    "name": "RH",
+    "datatype": "float",
+    "unit": "%",
+    "description": "Relative Humidity (RH) in the range 25.56% to 100.16%",
+    "sample_values": [
+     73.17,
+     59.08,
+     92.14
+    ],
+    "extra": {
+     "column": "RH"
+    }
+   },
+   {
+    "name": "PE",
+    "datatype": "float",
+    "unit": "MW",
+    "description": "Net hourly electrical energy output (EP) 420.26-495.76 MW",
+    "sample_values": [
+     463.26,
+     444.37,
+     488.56
+    ],
+    "extra": {
+     "column": "PE"
+    }
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "B_ccpp_target",
+  "role": "target",
+  "family": "ccpp",
+  "description": "MTConnect 2.7 device information model (researcher-constructed selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "Environment/Temperature.avg",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: Plant environment (ambient air). Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Environment/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: Plant environment (ambient air)."
+   },
+   {
+    "name": "Environment/PressureAbsolute.avg",
+    "category": "SAMPLE",
+    "type": "PRESSURE_ABSOLUTE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE_ABSOLUTE: force per unit area measured relative to a vacuum. Component: Plant environment (ambient air). Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Environment/Pressure.avg",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: Plant environment (ambient air). Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Environment/HumidityRelative.avg",
+    "category": "SAMPLE",
+    "type": "HUMIDITY_RELATIVE",
+    "unit": "PERCENT",
+    "datatype": "float",
+    "description": "MTConnect HUMIDITY_RELATIVE: amount of water vapor present expressed as a percent to reach saturation at the same temperature. Component: Plant environment (ambient air). Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "SteamTurbine/Pressure.avg",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: Steam turbine exhaust (condenser). Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Generator/Wattage.avg",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: Plant electrical output. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Generator/ElectricalEnergy",
+    "category": "SAMPLE",
+    "type": "ELECTRICAL_ENERGY",
+    "unit": "WATT_SECOND",
+    "datatype": "float",
+    "description": "MTConnect ELECTRICAL_ENERGY: {{block(Wattage)}} used or generated by a component over an interval of time. Component: Plant electrical output."
+   }
+  ]
+ }
+}

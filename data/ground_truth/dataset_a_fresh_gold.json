@@ -1,0 +1,446 @@
+{
+ "F_magellan_amazon_google": {
+  "id": {
+   "sources": [
+    "id"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "title": {
+   "sources": [
+    "title"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "manufacturer": {
+   "sources": [
+    "manufacturer"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "price": {
+   "sources": [
+    "price"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  }
+ },
+ "F_magellan_dblp_scholar": {
+  "id": {
+   "sources": [
+    "id"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "title": {
+   "sources": [
+    "title"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "authors": {
+   "sources": [
+    "authors"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "venue": {
+   "sources": [
+    "venue"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "year": {
+   "sources": [
+    "year"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  }
+ },
+ "F_magellan_fodors_zagats": {
+  "id": {
+   "sources": [
+    "id"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "name": {
+   "sources": [
+    "name"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "addr": {
+   "sources": [
+    "addr"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "city": {
+   "sources": [
+    "city"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "phone": {
+   "sources": [
+    "phone"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "type": {
+   "sources": [
+    "type"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "class": {
+   "sources": [
+    "class"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  }
+ },
+ "F_magellan_itunes_amazon": {
+  "id": {
+   "sources": [
+    "id"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "Song_Name": {
+   "sources": [
+    "Song_Name"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "Artist_Name": {
+   "sources": [
+    "Artist_Name"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "Album_Name": {
+   "sources": [
+    "Album_Name"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "Genre": {
+   "sources": [
+    "Genre"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "Price": {
+   "sources": [
+    "Price"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "CopyRight": {
+   "sources": [
+    "CopyRight"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "Time": {
+   "sources": [
+    "Time"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "Released": {
+   "sources": [
+    "Released"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  }
+ },
+ "F_magellan_walmart_amazon": {
+  "id": {
+   "sources": [
+    "id"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "title": {
+   "sources": [
+    "title"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "category": {
+   "sources": [
+    "category"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "brand": {
+   "sources": [
+    "brand"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "modelno": {
+   "sources": [
+    "modelno"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  },
+  "price": {
+   "sources": [
+    "price"
+   ],
+   "src_unit": null,
+   "reduce": null,
+   "status": "documented",
+   "tags": [
+    "valentine"
+   ],
+   "rationale": "Valentine reference mapping",
+   "ops": null,
+   "target_unit": null
+  }
+ }
+}

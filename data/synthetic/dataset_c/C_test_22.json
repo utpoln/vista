@@ -1,0 +1,238 @@
+{
+ "pair_id": "C_test_22",
+ "dataset": "C",
+ "family": "packaging_line",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_22_source",
+  "role": "source",
+  "family": "packaging_line",
+  "description": "Synthetic packaging line telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "Conveyor pressure",
+    "datatype": "float",
+    "description": "gage pressure, conveyor",
+    "unit": "kPa(g)",
+    "sample_values": [
+     749.15558,
+     328.94257,
+     727.20051
+    ]
+   },
+   {
+    "name": "asset_uid",
+    "datatype": "string",
+    "description": "globally unique identifier (GUID) of the asset",
+    "sample_values": [
+     "2eb0f809-086f-43f8-a315-1bf38d08136c",
+     "6bbbc5c4-73a4-413b-a14f-cc62778a86be",
+     "dbe86c62-d496-414b-a853-440d08b9c894"
+    ]
+   },
+   {
+    "name": "IT-809A",
+    "datatype": "float",
+    "description": "mean current at main drive across the logging interval in mA",
+    "sample_values": [
+     26239.91451,
+     13406.14002,
+     3803.76888
+    ]
+   },
+   {
+    "name": "ET-814",
+    "datatype": "float",
+    "description": "voltage, main drive in volts",
+    "sample_values": [
+     412.60582,
+     380.45096,
+     386.4714
+    ]
+   },
+   {
+    "name": "WT-812",
+    "datatype": "float",
+    "description": "torque sensed at film unwinder",
+    "sample_values": [
+     146.70431,
+     37.0649,
+     199.82952
+    ]
+   },
+   {
+    "name": "Main drive rotational speed sp",
+    "datatype": "float",
+    "description": "requested rotational speed, main drive",
+    "unit": "r/min",
+    "sample_values": [
+     2420.0,
+     2670.0,
+     2380.0
+    ]
+   },
+   {
+    "name": "KQ-813",
+    "datatype": "float",
+    "description": "heat sealer: operating time reading",
+    "unit": "sec",
+    "sample_values": [
+     2145246.78213,
+     2267512.93502,
+     439658.45439
+    ]
+   },
+   {
+    "name": "filunw_temp [°R]",
+    "datatype": "float",
+    "description": "temperature sensed at film unwinder",
+    "sample_values": [
+     618.88435,
+     604.09026,
+     589.25847
+    ]
+   },
+   {
+    "name": "ST-808A",
+    "datatype": "float",
+    "description": "physical rotational speed of main drive in r/min",
+    "sample_values": [
+     2391.14405,
+     2703.25006,
+     2385.13592
+    ]
+   },
+   {
+    "name": "con_op_time",
+    "datatype": "float",
+    "description": "operating time sensed at conveyor",
+    "unit": "sec",
+    "sample_values": [
+     3263457.30683,
+     889645.83949,
+     1759282.87445
+    ]
+   },
+   {
+    "name": "asset_no",
+    "datatype": "integer",
+    "description": "sequence counter of the asset, resets every shift",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "IT-810M",
+    "datatype": "float",
+    "description": "main drive current (1-minute max) in mA",
+    "sample_values": [
+     28903.72435,
+     14018.37122,
+     4185.88493
+    ]
+   },
+   {
+    "name": "IT-811",
+    "datatype": "float",
+    "description": "20-point current trace per cycle at conveyor",
+    "structure": "array[20]",
+    "unit": "amps",
+    "sample_values": [
+     [
+      20.19581,
+      20.25551,
+      20.73162,
+      20.85611,
+      20.89869,
+      20.92007
+     ],
+     [
+      19.74824,
+      19.66078,
+      20.15589,
+      20.17571,
+      20.18958,
+      20.35073
+     ]
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_22_target",
+  "role": "target",
+  "family": "packaging_line",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "FilmUnwinder/Torque",
+    "category": "SAMPLE",
+    "type": "TORQUE",
+    "unit": "NEWTON_METER",
+    "datatype": "float",
+    "description": "MTConnect TORQUE: turning force exerted on an object or by an object. Component: film unwinder."
+   },
+   {
+    "name": "MainDrive/AmperageAc.average",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: main drive. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Conveyor/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: conveyor."
+   },
+   {
+    "name": "Conveyor/AmperageAc.average",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: conveyor. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Asset/DeviceUuid",
+    "category": "EVENT",
+    "type": "DEVICE_UUID",
+    "datatype": "string",
+    "description": "MTConnect DEVICE_UUID: identifier of another piece of equipment that is temporarily associated with a component of this piece of equipment to perform a particular function. Component: asset."
+   },
+   {
+    "name": "FilmUnwinder/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: film unwinder."
+   },
+   {
+    "name": "MainDrive/RotaryVelocity.actual",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: main drive. subType: ACTUAL.",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "FilmUnwinder/Wattage",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: film unwinder."
+   }
+  ]
+ }
+}

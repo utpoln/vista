@@ -1,0 +1,13 @@
+# Exact versions used for the reported results (Python 3.12.6). Minimum versions are in pyproject.toml.
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+Pint==0.26.2
+RapidFuzz==3.14.7
+PyYAML==6.0.5
+requests==2.34.2
+matplotlib==3.11.2
+statsmodels==0.15.0
+pytest==9.2.0
+# optional: baselines (Valentine/Cupid)
+# valentine==1.1.1

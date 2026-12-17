@@ -1,0 +1,237 @@
+{
+ "pair_id": "C_test_13",
+ "dataset": "C",
+ "family": "chiller",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_13_source",
+  "role": "source",
+  "family": "chiller",
+  "description": "Synthetic chiller telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "TT-788",
+    "datatype": "float",
+    "description": "temperature, evaporator",
+    "unit": "degrees Fahrenheit",
+    "sample_values": [
+     120.2521,
+     103.26756,
+     72.84081
+    ]
+   },
+   {
+    "name": "EvaporatorFreq",
+    "datatype": "float",
+    "description": "evaporator: frequency reading",
+    "unit": "cps",
+    "sample_values": [
+     53.1961,
+     46.37014,
+     51.29119
+    ]
+   },
+   {
+    "name": "TT-793A",
+    "datatype": "float",
+    "description": "evaporator temperature (1-minute averaged) in Celsius",
+    "sample_values": [
+     49.02894,
+     39.59309,
+     22.68934
+    ]
+   },
+   {
+    "name": "PT-791G",
+    "datatype": "float",
+    "description": "gage pressure, condenser",
+    "unit": "kgf/cm2",
+    "sample_values": [
+     3.65955,
+     4.44515,
+     7.69824
+    ]
+   },
+   {
+    "name": "ChilledWaterLoopTemp",
+    "datatype": "float",
+    "description": "chilled water loop: temperature reading",
+    "unit": "deg F",
+    "sample_values": [
+     130.09575,
+     152.71192,
+     110.33462
+    ]
+   },
+   {
+    "name": "TT-789A",
+    "datatype": "float",
+    "description": "physical temperature of condenser",
+    "unit": "deg F",
+    "sample_values": [
+     144.3311,
+     173.19432,
+     146.03993
+    ]
+   },
+   {
+    "name": "ChilledWaterLoopH",
+    "datatype": "float",
+    "description": "relative humidity, chilled water loop",
+    "unit": "% r.h.",
+    "sample_values": [
+     39.47129,
+     72.76215,
+     34.31958
+    ]
+   },
+   {
+    "name": "workpiece_id",
+    "datatype": "string",
+    "description": "serial no. of the workpiece",
+    "sample_values": [
+     "SN-_13-91673",
+     "SN-_13-59066",
+     "SN-_13-24950"
+    ]
+   },
+   {
+    "name": "Evaporator temperature max",
+    "datatype": "float",
+    "description": "evaporator temperature (1-minute max)",
+    "unit": "Celsius",
+    "sample_values": [
+     54.13999,
+     42.38626,
+     24.21366
+    ]
+   },
+   {
+    "name": "EvaporatorH [%RH]",
+    "datatype": "float",
+    "description": "relative humidity sensed at evaporator",
+    "sample_values": [
+     63.97542,
+     63.34763,
+     22.87565
+    ]
+   },
+   {
+    "name": "eva_pres",
+    "datatype": "float",
+    "description": "gage pressure, evaporator",
+    "unit": "MPa",
+    "sample_values": [
+     0.72808,
+     0.5713,
+     0.61688
+    ]
+   },
+   {
+    "name": "TT-790S",
+    "datatype": "float",
+    "description": "requested temperature, condenser in deg F",
+    "sample_values": [
+     143.6,
+     172.4,
+     145.4
+    ]
+   },
+   {
+    "name": "PT-792",
+    "datatype": "float",
+    "description": "condenser absolute pressure reading",
+    "unit": "mbar",
+    "sample_values": [
+     4602.03874,
+     5372.45697,
+     8562.64742
+    ]
+   },
+   {
+    "name": "workpiece_seq",
+    "datatype": "integer",
+    "description": "sequence counter of the workpiece, resets every shift",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_13_target",
+  "role": "target",
+  "family": "chiller",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "ChilledWaterLoop/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: chilled water loop."
+   },
+   {
+    "name": "Evaporator/Frequency",
+    "category": "SAMPLE",
+    "type": "FREQUENCY",
+    "unit": "HERTZ",
+    "datatype": "float",
+    "description": "MTConnect FREQUENCY: number of occurrences of a repeating event per unit time. Component: evaporator."
+   },
+   {
+    "name": "Condenser/Temperature.actual",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: condenser. subType: ACTUAL.",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "Condenser/PressureAbsolute",
+    "category": "SAMPLE",
+    "type": "PRESSURE_ABSOLUTE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE_ABSOLUTE: force per unit area measured relative to a vacuum. Component: condenser."
+   },
+   {
+    "name": "Workpiece/PartUniqueId",
+    "category": "EVENT",
+    "type": "PART_UNIQUE_ID",
+    "datatype": "string",
+    "description": "MTConnect PART_UNIQUE_ID: identifier given to a distinguishable, individual part. Component: workpiece."
+   },
+   {
+    "name": "Evaporator/Temperature.maximum",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: evaporator. Statistic: MAXIMUM over the reporting interval.",
+    "statistic": "MAXIMUM"
+   },
+   {
+    "name": "Evaporator/Position",
+    "category": "SAMPLE",
+    "type": "POSITION",
+    "unit": "MILLIMETER",
+    "datatype": "float",
+    "description": "MTConnect POSITION: point along an axis in a {{term(cartesian coordinate system)}}. Component: evaporator."
+   },
+   {
+    "name": "Evaporator/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: evaporator."
+   }
+  ]
+ }
+}

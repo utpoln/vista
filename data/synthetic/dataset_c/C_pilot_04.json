@@ -1,0 +1,255 @@
+{
+ "pair_id": "C_pilot_04",
+ "dataset": "C",
+ "family": "compressor",
+ "split": "pilot",
+ "lexicon": "dev",
+ "source": {
+  "schema_id": "C_pilot_04_source",
+  "role": "source",
+  "family": "compressor",
+  "description": "Synthetic compressor telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "AirReceiverP",
+    "datatype": "float",
+    "description": "air receiver power",
+    "unit": "W",
+    "sample_values": [
+     38056.98829,
+     5775.06912,
+     34673.01854
+    ]
+   },
+   {
+    "name": "Compressor pressure",
+    "datatype": "float",
+    "description": "compressor pressure waveform: 100 samples per record (gauge)",
+    "structure": "array[100]",
+    "unit": "bar",
+    "sample_values": [
+     [
+      2.30016,
+      2.37153,
+      2.39229,
+      2.3786,
+      2.40803,
+      2.41564
+     ],
+     [
+      2.63639,
+      2.65284,
+      2.70251,
+      2.66143,
+      2.67777,
+      2.64993
+     ]
+    ]
+   },
+   {
+    "name": "sample_time",
+    "datatype": "timestamp",
+    "description": "sample acquisition time",
+    "sample_values": [
+     "2026-03-01T08:00:03",
+     "2026-03-01T08:01:02",
+     "2026-03-01T08:02:03"
+    ]
+   },
+   {
+    "name": "Air receiver torque [Nm]",
+    "datatype": "float",
+    "description": "torque of the air receiver",
+    "sample_values": [
+     115.39856,
+     144.17659,
+     21.46889
+    ]
+   },
+   {
+    "name": "MachineUUID",
+    "datatype": "string",
+    "description": "UUID of the machine",
+    "sample_values": [
+     "0d76a483-8573-4618-a155-9f8851e0677f",
+     "56c6451a-d9a4-4dd4-a536-003826d4354b",
+     "1ff3470d-1110-4151-a054-941cb0893b03"
+    ]
+   },
+   {
+    "name": "DriveMotorE [MJ]",
+    "datatype": "float",
+    "description": "measured energy consumption at the drive motor",
+    "sample_values": [
+     61.63058,
+     48.77924,
+     62.94191
+    ]
+   },
+   {
+    "name": "AirReceiverTSp [K]",
+    "datatype": "float",
+    "description": "air receiver temperature setpoint",
+    "sample_values": [
+     318.15,
+     315.15,
+     344.15
+    ]
+   },
+   {
+    "name": "com_flw_max",
+    "datatype": "float",
+    "description": "compressor volume flow, peak value per minute",
+    "unit": "m3/h",
+    "sample_values": [
+     67.68411,
+     53.15633,
+     35.85555
+    ]
+   },
+   {
+    "name": "machine_no",
+    "datatype": "integer",
+    "description": "row index",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "received_at",
+    "datatype": "timestamp",
+    "description": "time the record was inserted into the database",
+    "sample_values": [
+     "2026-03-01T08:01:58",
+     "2026-03-01T08:02:52",
+     "2026-03-01T08:05:36"
+    ]
+   },
+   {
+    "name": "dry_speed",
+    "datatype": "float",
+    "description": "measured rotational speed at the dryer",
+    "unit": "rpm",
+    "sample_values": [
+     1764.4852,
+     1635.50119,
+     2986.581
+    ]
+   },
+   {
+    "name": "Air receiver volume flow",
+    "datatype": "float",
+    "description": "measured volume flow at the air receiver",
+    "sample_values": [
+     994.00661,
+     385.29053,
+     434.74244
+    ]
+   },
+   {
+    "name": "Compressor volume flow avg [m3/h]",
+    "datatype": "float",
+    "description": "average volume flow of the compressor over 1 min",
+    "sample_values": [
+     61.70303,
+     48.48988,
+     33.33412
+    ]
+   },
+   {
+    "name": "Air receiver temperature act",
+    "datatype": "float",
+    "description": "measured temperature of the air receiver",
+    "unit": "K",
+    "sample_values": [
+     317.87308,
+     314.75513,
+     344.00675
+    ]
+   },
+   {
+    "name": "DryerT [K]",
+    "datatype": "float",
+    "description": "dryer temperature",
+    "sample_values": [
+     319.69932,
+     316.29816,
+     325.31095
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_pilot_04_target",
+  "role": "target",
+  "family": "compressor",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "Machine/DeviceUuid",
+    "category": "EVENT",
+    "type": "DEVICE_UUID",
+    "datatype": "string",
+    "description": "MTConnect DEVICE_UUID: identifier of another piece of equipment that is temporarily associated with a component of this piece of equipment to perform a particular function. Component: machine."
+   },
+   {
+    "name": "AirReceiver/Torque",
+    "category": "SAMPLE",
+    "type": "TORQUE",
+    "unit": "NEWTON_METER",
+    "datatype": "float",
+    "description": "MTConnect TORQUE: turning force exerted on an object or by an object. Component: air receiver."
+   },
+   {
+    "name": "Dryer/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: dryer."
+   },
+   {
+    "name": "Compressor/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: compressor."
+   },
+   {
+    "name": "AirReceiver/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: air receiver."
+   },
+   {
+    "name": "Compressor/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: compressor."
+   },
+   {
+    "name": "AirReceiver/Temperature.commanded",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: air receiver. subType: COMMANDED.",
+    "subtype": "COMMANDED"
+   },
+   {
+    "name": "Compressor/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: compressor."
+   }
+  ]
+ }
+}

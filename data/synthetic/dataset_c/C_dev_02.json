@@ -1,0 +1,283 @@
+{
+ "pair_id": "C_dev_02",
+ "dataset": "C",
+ "family": "pump_station",
+ "split": "dev",
+ "lexicon": "dev",
+ "source": {
+  "schema_id": "C_dev_02_source",
+  "role": "source",
+  "family": "pump_station",
+  "description": "Synthetic pump station telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "Suction line feed rate sp",
+    "datatype": "float",
+    "description": "suction line feed rate setpoint in mm/s",
+    "sample_values": [
+     17.0,
+     39.0,
+     27.0
+    ]
+   },
+   {
+    "name": "PumpMotorHum",
+    "datatype": "float",
+    "description": "pump motor relative humidity",
+    "unit": "%",
+    "sample_values": [
+     30.55546,
+     77.64695,
+     42.34004
+    ]
+   },
+   {
+    "name": "suclin_press_g",
+    "datatype": "float",
+    "description": "suction line pressure relative to atmosphere",
+    "unit": "psig",
+    "sample_values": [
+     55.95141,
+     30.85771,
+     54.56808
+    ]
+   },
+   {
+    "name": "suclin_torque_avg",
+    "datatype": "float",
+    "description": "average torque of the suction line over 1 min",
+    "unit": "Nm",
+    "sample_values": [
+     141.96149,
+     86.92106,
+     112.49638
+    ]
+   },
+   {
+    "name": "machine_seq",
+    "datatype": "integer",
+    "description": "running number of the machine assigned by the line controller",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "MachineUUID",
+    "datatype": "string",
+    "description": "UUID of the machine",
+    "sample_values": [
+     "f47a1daf-b85c-4610-aca4-a42464d4dd4a",
+     "8a1c6008-0ea0-45e1-ab79-a39dbea16b61",
+     "11708282-f390-4263-a9d6-9026fa724151"
+    ]
+   },
+   {
+    "name": "Pump mass flow",
+    "datatype": "float",
+    "description": "mass flow of the pump",
+    "unit": "kg/h",
+    "sample_values": [
+     5606.33882,
+     3094.27884,
+     641.91826
+    ]
+   },
+   {
+    "name": "received_at",
+    "datatype": "timestamp",
+    "description": "time the record was inserted into the database",
+    "sample_values": [
+     "2026-03-01T08:07:35",
+     "2026-03-01T08:04:18",
+     "2026-03-01T08:09:54"
+    ]
+   },
+   {
+    "name": "dislin_load",
+    "datatype": "float",
+    "description": "load of the discharge line",
+    "unit": "%",
+    "sample_values": [
+     14.86663,
+     46.44117,
+     67.25431
+    ]
+   },
+   {
+    "name": "ts",
+    "datatype": "timestamp",
+    "description": "sample acquisition time",
+    "sample_values": [
+     "2026-03-01T08:00:00",
+     "2026-03-01T08:01:01",
+     "2026-03-01T08:02:00"
+    ]
+   },
+   {
+    "name": "SuctionLineTrqMax",
+    "datatype": "float",
+    "description": "maximum torque of the suction line over 1 min",
+    "unit": "Nm",
+    "sample_values": [
+     158.39839,
+     91.76184,
+     118.75264
+    ]
+   },
+   {
+    "name": "pummot_temp",
+    "datatype": "float",
+    "description": "pump motor temperature",
+    "unit": "K",
+    "sample_values": [
+     345.02431,
+     298.63796,
+     354.06512
+    ]
+   },
+   {
+    "name": "PumpP [psig]",
+    "datatype": "float",
+    "description": "gauge pressure at the pump",
+    "sample_values": [
+     76.71629,
+     69.22948,
+     56.14375
+    ]
+   },
+   {
+    "name": "suclin_pabs_a",
+    "datatype": "float",
+    "description": "suction line pressure relative to vacuum",
+    "unit": "bara",
+    "sample_values": [
+     4.87096,
+     3.14081,
+     4.77559
+    ]
+   },
+   {
+    "name": "SuctionLineFAct",
+    "datatype": "float",
+    "description": "actual feed rate of the suction line",
+    "unit": "mm/s",
+    "sample_values": [
+     17.04951,
+     39.15848,
+     26.40041
+    ]
+   },
+   {
+    "name": "suclin_power",
+    "datatype": "float",
+    "description": "measured power at the suction line",
+    "unit": "W",
+    "sample_values": [
+     3220.25378,
+     44909.13366,
+     22464.90678
+    ]
+   },
+   {
+    "name": "Pump motor power",
+    "datatype": "float",
+    "description": "pump motor power waveform: 50 samples per record",
+    "structure": "array[50]",
+    "unit": "hp",
+    "sample_values": [
+     [
+      27.18546,
+      27.211,
+      26.79167,
+      27.25837,
+      27.43252,
+      27.45296
+     ],
+     [
+      24.15599,
+      24.09143,
+      24.30872,
+      24.62854,
+      24.9906,
+      25.08894
+     ]
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_dev_02_target",
+  "role": "target",
+  "family": "pump_station",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "Pump/Mass",
+    "category": "SAMPLE",
+    "type": "MASS",
+    "unit": "KILOGRAM",
+    "datatype": "float",
+    "description": "MTConnect MASS: mass of an object(s) or an amount of material. Component: pump."
+   },
+   {
+    "name": "SuctionLine/PressureAbsolute",
+    "category": "SAMPLE",
+    "type": "PRESSURE_ABSOLUTE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE_ABSOLUTE: force per unit area measured relative to a vacuum. Component: suction line."
+   },
+   {
+    "name": "SuctionLine/Torque.average",
+    "category": "SAMPLE",
+    "type": "TORQUE",
+    "unit": "NEWTON_METER",
+    "datatype": "float",
+    "description": "MTConnect TORQUE: turning force exerted on an object or by an object. Component: suction line. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "PumpStation/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: pump station."
+   },
+   {
+    "name": "PumpMotor/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: pump motor."
+   },
+   {
+    "name": "Machine/DeviceUuid",
+    "category": "EVENT",
+    "type": "DEVICE_UUID",
+    "datatype": "string",
+    "description": "MTConnect DEVICE_UUID: identifier of another piece of equipment that is temporarily associated with a component of this piece of equipment to perform a particular function. Component: machine."
+   },
+   {
+    "name": "PumpMotor/Wattage.average",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: pump motor. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "SuctionLine/PathFeedrate.actual",
+    "category": "SAMPLE",
+    "type": "PATH_FEEDRATE",
+    "unit": "MILLIMETER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect PATH_FEEDRATE: feedrate for the axes, or a single axis, associated with a {{block(Path)}} component. Component: suction line. subType: ACTUAL.",
+    "subtype": "ACTUAL"
+   }
+  ]
+ }
+}

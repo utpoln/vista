@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vista-validator"
+version = "1.0.0"
+description = "VISTA: constraint-guided three-valued semantic validation of LLM-generated schema mappings (research implementation, VISTA v2)"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Kallol Naha", email = "naha7197@vandals.uidaho.edu"}]
+# Licence: pending (see LICENSING_STATUS.md). No licence is granted yet.
+dependencies = ["numpy>=1.24", "pandas>=2.0", "scipy>=1.10", "pint>=0.23", "rapidfuzz>=3.0", "pyyaml>=6.0", "requests>=2.28", "matplotlib>=3.7", "statsmodels>=0.14"]
+
+[project.urls]
+Repository = "https://github.com/utpoln/vista"
+
+[project.optional-dependencies]
+baselines = ["valentine>=0.2"]
+dev = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

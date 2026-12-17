@@ -1,0 +1,238 @@
+{
+ "pair_id": "C_dev_04",
+ "dataset": "C",
+ "family": "compressor",
+ "split": "dev",
+ "lexicon": "dev",
+ "source": {
+  "schema_id": "C_dev_04_source",
+  "role": "source",
+  "family": "compressor",
+  "description": "Synthetic compressor telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "com_freq",
+    "datatype": "float",
+    "description": "compressor frequency in Hz",
+    "sample_values": [
+     54.8473,
+     50.71081,
+     45.06622
+    ]
+   },
+   {
+    "name": "Air receiver relative humidity",
+    "datatype": "float",
+    "description": "air receiver relative humidity",
+    "unit": "%",
+    "sample_values": [
+     53.60275,
+     51.817,
+     32.70258
+    ]
+   },
+   {
+    "name": "airrec_n_act",
+    "datatype": "float",
+    "description": "measured rotational speed of the air receiver",
+    "unit": "rev/min",
+    "sample_values": [
+     705.29993,
+     2595.09071,
+     1647.70211
+    ]
+   },
+   {
+    "name": "Compressor pressure",
+    "datatype": "float",
+    "description": "absolute pressure at the compressor",
+    "unit": "psia",
+    "sample_values": [
+     85.85782,
+     80.4927,
+     83.0434
+    ]
+   },
+   {
+    "name": "drimot_hours",
+    "datatype": "float",
+    "description": "drive motor operating time",
+    "unit": "h",
+    "sample_values": [
+     837.51384,
+     381.15783,
+     411.50644
+    ]
+   },
+   {
+    "name": "DryerX",
+    "datatype": "float",
+    "description": "dryer position",
+    "unit": "in",
+    "sample_values": [
+     6.65386,
+     1.53151,
+     3.52454
+    ]
+   },
+   {
+    "name": "AirReceiverM",
+    "datatype": "float",
+    "description": "torque of the air receiver",
+    "sample_values": [
+     0.1904,
+     0.17542,
+     0.13477
+    ]
+   },
+   {
+    "name": "com_pres",
+    "datatype": "float",
+    "description": "compressor pressure relative to atmosphere in psig",
+    "sample_values": [
+     71.16187,
+     65.79675,
+     68.34745
+    ]
+   },
+   {
+    "name": "DryerPress",
+    "datatype": "float",
+    "description": "dryer pressure relative to atmosphere in barg",
+    "sample_values": [
+     7.08148,
+     2.19139,
+     4.84557
+    ]
+   },
+   {
+    "name": "Air receiver rotational speed sp",
+    "datatype": "float",
+    "description": "commanded rotational speed of the air receiver",
+    "unit": "rev/min",
+    "sample_values": [
+     700.0,
+     2560.0,
+     1660.0
+    ]
+   },
+   {
+    "name": "DryerP",
+    "datatype": "float",
+    "description": "dryer power waveform: 20 samples per record",
+    "structure": "array[20]",
+    "unit": "kW",
+    "sample_values": [
+     [
+      8.15733,
+      8.16365,
+      8.3929,
+      8.47183,
+      8.5315,
+      8.52304
+     ],
+     [
+      43.19426,
+      44.10089,
+      45.84281,
+      45.80429,
+      45.97169,
+      45.45626
+     ]
+    ]
+   },
+   {
+    "name": "workpiece_seq",
+    "datatype": "integer",
+    "description": "running number of the workpiece assigned by the line controller",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "airrec_l [%]",
+    "datatype": "float",
+    "description": "load of the air receiver",
+    "sample_values": [
+     43.67638,
+     17.54705,
+     20.17431
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_dev_04_target",
+  "role": "target",
+  "family": "compressor",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "Compressor/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: compressor."
+   },
+   {
+    "name": "Compressor/RotaryVelocity",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: compressor."
+   },
+   {
+    "name": "Dryer/Wattage",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: dryer."
+   },
+   {
+    "name": "AirReceiver/RotaryVelocity.actual",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: air receiver. subType: ACTUAL.",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "AirReceiver/Torque",
+    "category": "SAMPLE",
+    "type": "TORQUE",
+    "unit": "NEWTON_METER",
+    "datatype": "float",
+    "description": "MTConnect TORQUE: turning force exerted on an object or by an object. Component: air receiver."
+   },
+   {
+    "name": "AirReceiver/Load",
+    "category": "SAMPLE",
+    "type": "LOAD",
+    "unit": "PERCENT",
+    "datatype": "float",
+    "description": "MTConnect LOAD: actual versus the standard rating of a piece of equipment. Component: air receiver."
+   },
+   {
+    "name": "Workpiece/PartUniqueId",
+    "category": "EVENT",
+    "type": "PART_UNIQUE_ID",
+    "datatype": "string",
+    "description": "MTConnect PART_UNIQUE_ID: identifier given to a distinguishable, individual part. Component: workpiece."
+   },
+   {
+    "name": "Dryer/Position",
+    "category": "SAMPLE",
+    "type": "POSITION",
+    "unit": "MILLIMETER",
+    "datatype": "float",
+    "description": "MTConnect POSITION: point along an axis in a {{term(cartesian coordinate system)}}. Component: dryer."
+   }
+  ]
+ }
+}

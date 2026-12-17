@@ -1,0 +1,261 @@
+{
+ "pair_id": "I_02",
+ "dataset": "I",
+ "family": "boiler_feed_pump",
+ "split": "fresh",
+ "lexicon": "public-documentation",
+ "provenance": {
+  "dataset": "Centrifugal Pump Dataset (CIRA)",
+  "url": "https://doi.org/10.5281/zenodo.15301820",
+  "file": "A_2024-04-10.csv",
+  "licence": "CC-BY-4.0",
+  "documentation": "README.md (column table)"
+ },
+ "source": {
+  "schema_id": "I_02_source",
+  "role": "source",
+  "family": "boiler_feed_pump",
+  "description": "Centrifugal pump A supplying demineralized water to the boilers of a heating plant (CIRA), file A_2024-04-10.csv. Documentation (README, verbatim, prefix X = pump label): ### Column Descriptions | **Column Name** | **Description** | **Unit of Measure** | |",
+  "attributes": [
+   {
+    "name": "Timestamp",
+    "description": "Temporal timestamp indicating when the measurement was taken (format: `YYYY-MM-DD hh:mm:ss`)",
+    "sample_values": [
+     "2024-04-10T12:00:00Z",
+     "2024-04-10T12:00:05Z",
+     "2024-04-10T12:00:10Z"
+    ],
+    "datatype": "timestamp"
+   },
+   {
+    "name": "A_ACR_Mot.PV",
+    "description": "Displacement measured by the motor accelerometer",
+    "unit": "m/s",
+    "sample_values": [
+     0.0011838007485494018,
+     0.0011838007485494018,
+     0.0011838007485494018
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "A_ACR_Mot.SV",
+    "description": "Peak value measured by the motor accelerometer",
+    "unit": "m/s²",
+    "sample_values": [
+     0.42675304412841797,
+     0.42675304412841797,
+     0.42675304412841797
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "A_ACR_Mot.TV",
+    "description": "Contact temperature of the motor accelerometer",
+    "unit": "°C",
+    "sample_values": [
+     17.9765625,
+     17.9765625,
+     17.9765625
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "A_ACR_Pmp.PV",
+    "description": "Displacement measured by the pump accelerometer",
+    "unit": "m/s",
+    "sample_values": [
+     0.00046434879186563194,
+     0.00046434879186563194,
+     0.00046434879186563194
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "A_ACR_Pmp.SV",
+    "description": "Peak value measured by the pump accelerometer",
+    "unit": "m/s²",
+    "sample_values": [
+     0.6072945594787598,
+     0.6072945594787598,
+     0.6072945594787598
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "A_ACR_Pmp.TV",
+    "description": "Contact temperature of the pump accelerometer",
+    "unit": "°C",
+    "sample_values": [
+     18.21875,
+     18.21875,
+     18.21875
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "A_Pres.PV",
+    "sample_values": [
+     0.4514935612678528,
+     0.4514935612678528,
+     0.4514935612678528
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "A_Temp.PV",
+    "sample_values": [
+     18.06170654296875,
+     18.06170654296875,
+     18.06170654296875
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "Barometer",
+    "description": "Atmospheric pressure",
+    "unit": "mbar",
+    "sample_values": [
+     1018.0532646179199,
+     1018.0532646179199,
+     1018.0532646179199
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "Temperature",
+    "description": "Ambient temperature",
+    "unit": "°C",
+    "sample_values": [
+     20.47815704345703,
+     20.47815704345703,
+     20.47815704345703
+    ],
+    "datatype": "float"
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "I_02_target",
+  "role": "target",
+  "family": "boiler_feed_pump",
+  "description": "MTConnect 2.7 device information model (selection of standard DataItem types by the dataset builder).",
+  "attributes": [
+   {
+    "name": "Pump/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: centrifugal pump outlet."
+   },
+   {
+    "name": "Pump/PressureAbsolute",
+    "category": "SAMPLE",
+    "type": "PRESSURE_ABSOLUTE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE_ABSOLUTE: force per unit area measured relative to a vacuum. Component: centrifugal pump outlet."
+   },
+   {
+    "name": "Environment/PressureAbsolute",
+    "category": "SAMPLE",
+    "type": "PRESSURE_ABSOLUTE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE_ABSOLUTE: force per unit area measured relative to a vacuum. Component: plant room environment."
+   },
+   {
+    "name": "Environment/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: plant room environment."
+   },
+   {
+    "name": "Motor/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: pump drive motor casing."
+   },
+   {
+    "name": "Pump/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: pump casing at the accelerometer mounting."
+   },
+   {
+    "name": "Motor/Velocity",
+    "category": "SAMPLE",
+    "type": "VELOCITY",
+    "unit": "MILLIMETER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect VELOCITY: rate of change of position of a {{block(Component)}}. Component: pump drive motor (vibration)."
+   },
+   {
+    "name": "Motor/Displacement",
+    "category": "SAMPLE",
+    "type": "DISPLACEMENT",
+    "unit": "MILLIMETER",
+    "datatype": "float",
+    "description": "MTConnect DISPLACEMENT: change in position of an object. Component: pump drive motor (vibration)."
+   },
+   {
+    "name": "Motor/Acceleration.max",
+    "category": "SAMPLE",
+    "type": "ACCELERATION",
+    "unit": "MILLIMETER/SECOND^2",
+    "datatype": "float",
+    "description": "MTConnect ACCELERATION: positive rate of change of velocity. Component: pump drive motor (vibration).",
+    "statistic": "MAXIMUM"
+   },
+   {
+    "name": "Pump/Velocity",
+    "category": "SAMPLE",
+    "type": "VELOCITY",
+    "unit": "MILLIMETER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect VELOCITY: rate of change of position of a {{block(Component)}}. Component: centrifugal pump (vibration)."
+   },
+   {
+    "name": "Pump/Acceleration.max",
+    "category": "SAMPLE",
+    "type": "ACCELERATION",
+    "unit": "MILLIMETER/SECOND^2",
+    "datatype": "float",
+    "description": "MTConnect ACCELERATION: positive rate of change of velocity. Component: centrifugal pump (vibration).",
+    "statistic": "MAXIMUM"
+   },
+   {
+    "name": "Pump/Acceleration.rms",
+    "category": "SAMPLE",
+    "type": "ACCELERATION",
+    "unit": "MILLIMETER/SECOND^2",
+    "datatype": "float",
+    "description": "MTConnect ACCELERATION: positive rate of change of velocity. Component: centrifugal pump (vibration).",
+    "statistic": "ROOT_MEAN_SQUARE"
+   },
+   {
+    "name": "Pump/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: centrifugal pump discharge."
+   },
+   {
+    "name": "Motor/AmperageAC",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: pump drive motor."
+   }
+  ]
+ }
+}

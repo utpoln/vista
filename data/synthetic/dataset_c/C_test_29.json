@@ -1,0 +1,252 @@
+{
+ "pair_id": "C_test_29",
+ "dataset": "C",
+ "family": "extruder",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_29_source",
+  "role": "source",
+  "family": "extruder",
+  "description": "Synthetic extruder telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "SY-400",
+    "datatype": "float",
+    "description": "frequency sensed at die head in cps",
+    "sample_values": [
+     48.16635,
+     47.46746,
+     51.51816
+    ]
+   },
+   {
+    "name": "Melt pump rotational speed",
+    "datatype": "float",
+    "description": "rotational speed sensed at melt pump",
+    "unit": "RPM",
+    "sample_values": [
+     983.7182,
+     1555.60678,
+     647.74788
+    ]
+   },
+   {
+    "name": "Melt pump frequency [cps]",
+    "datatype": "float",
+    "description": "frequency sensed at melt pump",
+    "sample_values": [
+     53.47736,
+     49.37665,
+     52.08863
+    ]
+   },
+   {
+    "name": "ts_ingest",
+    "datatype": "timestamp",
+    "description": "time the historian received the value",
+    "sample_values": [
+     "2026-03-01T08:06:42",
+     "2026-03-01T08:05:59",
+     "2026-03-01T08:04:20"
+    ]
+   },
+   {
+    "name": "ST-399",
+    "datatype": "float",
+    "description": "extruder barrel zone 1: rotational speed reading",
+    "unit": "r/min",
+    "sample_values": [
+     1329.92243,
+     2804.18052,
+     2605.57805
+    ]
+   },
+   {
+    "name": "JT-402",
+    "datatype": "float",
+    "description": "die head: power reading",
+    "unit": "KW",
+    "sample_values": [
+     32.61567,
+     28.7615,
+     1.57023
+    ]
+   },
+   {
+    "name": "machine_seq",
+    "datatype": "integer",
+    "description": "sequence counter of the machine, resets every shift",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "timestamp",
+    "datatype": "timestamp",
+    "description": "observation time reported by the PLC",
+    "sample_values": [
+     "2026-03-01T08:00:00",
+     "2026-03-01T08:01:02",
+     "2026-03-01T08:02:02"
+    ]
+   },
+   {
+    "name": "ST-396A",
+    "datatype": "float",
+    "description": "physical rotational speed of die head",
+    "unit": "RPM",
+    "sample_values": [
+     2818.81905,
+     2098.00882,
+     1008.1165
+    ]
+   },
+   {
+    "name": "TT-397",
+    "datatype": "float",
+    "description": "temperature sensed at die head",
+    "unit": "°R",
+    "sample_values": [
+     589.31231,
+     547.83318,
+     566.23419
+    ]
+   },
+   {
+    "name": "JQ-401",
+    "datatype": "float",
+    "description": "energy consumption, extruder barrel zone 1 in kJ",
+    "sample_values": [
+     28251.66943,
+     81964.74668,
+     26461.7141
+    ]
+   },
+   {
+    "name": "MeltPumpFlw",
+    "datatype": "float",
+    "description": "melt pump: volume flow reading",
+    "sample_values": [
+     23.26639,
+     11.89893,
+     5.5038
+    ]
+   },
+   {
+    "name": "Die head rotational speed sp",
+    "datatype": "float",
+    "description": "die head rotational speed demand in RPM",
+    "sample_values": [
+     2850.0,
+     2070.0,
+     1010.0
+    ]
+   },
+   {
+    "name": "melpum_ld",
+    "datatype": "float",
+    "description": "load sensed at melt pump in pct",
+    "sample_values": [
+     29.27372,
+     17.62772,
+     51.6967
+    ]
+   },
+   {
+    "name": "SI-398",
+    "datatype": "float",
+    "description": "feed rate sensed at die head",
+    "unit": "m/min",
+    "sample_values": [
+     0.89628,
+     1.58014,
+     2.03642
+    ]
+   },
+   {
+    "name": "MachineUUID",
+    "datatype": "string",
+    "description": "globally unique identifier (GUID) of the machine",
+    "sample_values": [
+     "02aba1c4-be5a-4d37-ab1d-7fbdcc480867",
+     "d2aa9ea0-92c6-4651-a840-38b7b5ff4a71",
+     "6b0fa87d-4d43-43d6-acf2-eaa914dabdd7"
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_29_target",
+  "role": "target",
+  "family": "extruder",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "Extruder/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: extruder."
+   },
+   {
+    "name": "DieHead/RotaryVelocity.actual",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: die head. subType: ACTUAL.",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "DieHead/PathFeedrate",
+    "category": "SAMPLE",
+    "type": "PATH_FEEDRATE",
+    "unit": "MILLIMETER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect PATH_FEEDRATE: feedrate for the axes, or a single axis, associated with a {{block(Path)}} component. Component: die head."
+   },
+   {
+    "name": "ExtruderBarrelZone1/RotaryVelocity",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: extruder barrel zone 1."
+   },
+   {
+    "name": "DieHead/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: die head."
+   },
+   {
+    "name": "MeltPump/RotaryVelocity",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: melt pump."
+   },
+   {
+    "name": "Machine/DeviceUuid",
+    "category": "EVENT",
+    "type": "DEVICE_UUID",
+    "datatype": "string",
+    "description": "MTConnect DEVICE_UUID: identifier of another piece of equipment that is temporarily associated with a component of this piece of equipment to perform a particular function. Component: machine."
+   },
+   {
+    "name": "MeltPump/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: melt pump."
+   }
+  ]
+ }
+}

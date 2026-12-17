@@ -1,0 +1,271 @@
+{
+ "pair_id": "C_test_16",
+ "dataset": "C",
+ "family": "injection_molding",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_16_source",
+  "role": "source",
+  "family": "injection_molding",
+  "description": "Synthetic injection molding telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "mol_pos",
+    "datatype": "float",
+    "description": "mold: position reading in cm",
+    "sample_values": [
+     13.5578,
+     43.25897,
+     45.4827
+    ]
+   },
+   {
+    "name": "WT-658M",
+    "datatype": "float",
+    "description": "screw drive torque (1-minute max)",
+    "unit": "ft-lb",
+    "sample_values": [
+     117.41674,
+     26.65731,
+     130.55803
+    ]
+   },
+   {
+    "name": "WT-657A",
+    "datatype": "float",
+    "description": "screw drive torque (1-minute averaged) in ft-lb",
+    "sample_values": [
+     113.33832,
+     24.50181,
+     126.43659
+    ]
+   },
+   {
+    "name": "MoldTorque",
+    "datatype": "float",
+    "description": "torque, mold",
+    "unit": "kNm",
+    "sample_values": [
+     0.14659,
+     0.06042,
+     0.11639
+    ]
+   },
+   {
+    "name": "ScrewDriveFeedAct",
+    "datatype": "float",
+    "description": "screw drive feed rate, actual",
+    "unit": "m/min",
+    "sample_values": [
+     0.27773,
+     1.75884,
+     2.50108
+    ]
+   },
+   {
+    "name": "ET-662",
+    "datatype": "float",
+    "description": "barrel: voltage reading in volts",
+    "sample_values": [
+     396.81554,
+     415.69774,
+     404.15016
+    ]
+   },
+   {
+    "name": "load_ts",
+    "datatype": "timestamp",
+    "description": "server-side processing timestamp (ETL load)",
+    "sample_values": [
+     "2026-03-01T08:08:10",
+     "2026-03-01T08:08:44",
+     "2026-03-01T08:08:42"
+    ]
+   },
+   {
+    "name": "Screw drive feed rate sp",
+    "datatype": "float",
+    "description": "screw drive feed rate demand",
+    "unit": "m/min",
+    "sample_values": [
+     0.3,
+     1.74,
+     2.46
+    ]
+   },
+   {
+    "name": "mol_f",
+    "datatype": "float",
+    "description": "feed rate sensed at mold",
+    "unit": "m/min",
+    "sample_values": [
+     1.13086,
+     0.91454,
+     1.62284
+    ]
+   },
+   {
+    "name": "Mold volume flow",
+    "datatype": "float",
+    "description": "volume flow, mold",
+    "unit": "gpm",
+    "sample_values": [
+     112.46401,
+     186.47658,
+     126.22898
+    ]
+   },
+   {
+    "name": "HydraulicUnitI",
+    "datatype": "float",
+    "description": "current sensed at hydraulic unit in amps",
+    "sample_values": [
+     15.22798,
+     2.5566,
+     5.63456
+    ]
+   },
+   {
+    "name": "Barrel temperature [deg F]",
+    "datatype": "float",
+    "description": "50-point temperature trace per cycle at barrel",
+    "structure": "array[50]",
+    "sample_values": [
+     [
+      155.89239,
+      157.59167,
+      159.1674,
+      161.50081,
+      157.02015,
+      160.47158
+     ],
+     [
+      127.551,
+      130.52601,
+      129.1437,
+      132.9317,
+      130.82636,
+      132.32615
+     ]
+    ]
+   },
+   {
+    "name": "WT-660",
+    "datatype": "float",
+    "description": "torque, barrel",
+    "sample_values": [
+     71.07492,
+     10.55636,
+     54.24706
+    ]
+   },
+   {
+    "name": "IT-661",
+    "datatype": "float",
+    "description": "mold: current reading",
+    "unit": "mA",
+    "sample_values": [
+     9124.94655,
+     36981.83604,
+     37151.50968
+    ]
+   },
+   {
+    "name": "PT-659",
+    "datatype": "float",
+    "description": "barrel pressure above ambient",
+    "unit": "PSI",
+    "sample_values": [
+     100.8813,
+     65.40979,
+     97.22366
+    ]
+   },
+   {
+    "name": "bar_pabs [bar(a)]",
+    "datatype": "float",
+    "description": "barrel absolute pressure reading",
+    "sample_values": [
+     7.96877,
+     5.5231,
+     7.71659
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_16_target",
+  "role": "target",
+  "family": "injection_molding",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "ScrewDrive/Torque.average",
+    "category": "SAMPLE",
+    "type": "TORQUE",
+    "unit": "NEWTON_METER",
+    "datatype": "float",
+    "description": "MTConnect TORQUE: turning force exerted on an object or by an object. Component: screw drive. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Barrel/PressureAbsolute",
+    "category": "SAMPLE",
+    "type": "PRESSURE_ABSOLUTE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE_ABSOLUTE: force per unit area measured relative to a vacuum. Component: barrel."
+   },
+   {
+    "name": "ScrewDrive/PathFeedrate.actual",
+    "category": "SAMPLE",
+    "type": "PATH_FEEDRATE",
+    "unit": "MILLIMETER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect PATH_FEEDRATE: feedrate for the axes, or a single axis, associated with a {{block(Path)}} component. Component: screw drive. subType: ACTUAL.",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "Mold/PathFeedrate",
+    "category": "SAMPLE",
+    "type": "PATH_FEEDRATE",
+    "unit": "MILLIMETER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect PATH_FEEDRATE: feedrate for the axes, or a single axis, associated with a {{block(Path)}} component. Component: mold."
+   },
+   {
+    "name": "Barrel/Temperature.average",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: barrel. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Mold/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: mold."
+   },
+   {
+    "name": "InjectionMolding/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: injection molding."
+   },
+   {
+    "name": "Barrel/Torque",
+    "category": "SAMPLE",
+    "type": "TORQUE",
+    "unit": "NEWTON_METER",
+    "datatype": "float",
+    "description": "MTConnect TORQUE: turning force exerted on an object or by an object. Component: barrel."
+   }
+  ]
+ }
+}

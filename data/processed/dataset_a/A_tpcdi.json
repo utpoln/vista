@@ -1,0 +1,418 @@
+{
+ "pair_id": "A_tpcdi",
+ "dataset": "A",
+ "family": "tpcdi",
+ "split": "test",
+ "source": {
+  "schema_id": "A_tpcdi_source",
+  "role": "source",
+  "family": "tpcdi",
+  "description": null,
+  "attributes": [
+   {
+    "name": "AgencyID",
+    "datatype": "string",
+    "sample_values": [
+     "PEL0",
+     "LED1",
+     "lat2"
+    ]
+   },
+   {
+    "name": "LastName",
+    "datatype": "string",
+    "sample_values": [
+     "PELLAND",
+     "LEDUC",
+     "latif"
+    ]
+   },
+   {
+    "name": "FirstName",
+    "datatype": "string",
+    "sample_values": [
+     "Netti",
+     "TRUDY",
+     "ireland"
+    ]
+   },
+   {
+    "name": "MiddleInitial",
+    "datatype": "string",
+    "sample_values": [
+     "M",
+     "Z",
+     "R"
+    ]
+   },
+   {
+    "name": "Gender",
+    "datatype": "string",
+    "sample_values": [
+     "f",
+     "F",
+     "f"
+    ]
+   },
+   {
+    "name": "AddressLine1",
+    "datatype": "string",
+    "sample_values": [
+     "21847 olympia street",
+     "245 congress court",
+     "6517 frailing west"
+    ]
+   },
+   {
+    "name": "AddressLine2",
+    "datatype": "string",
+    "sample_values": [
+     "APT. 624",
+     "Apt. 619",
+     "Apt. 290"
+    ]
+   },
+   {
+    "name": "PostalCode",
+    "datatype": "string",
+    "sample_values": [
+     "T6b 1i1",
+     "77281",
+     "91355"
+    ]
+   },
+   {
+    "name": "City",
+    "datatype": "string",
+    "sample_values": [
+     "Fairbanks",
+     "Quebec",
+     "Henderson"
+    ]
+   },
+   {
+    "name": "State",
+    "datatype": "string",
+    "sample_values": [
+     "MA",
+     "PA",
+     "Alberta"
+    ]
+   },
+   {
+    "name": "Country",
+    "datatype": "string",
+    "sample_values": [
+     "United States of America",
+     "United States of America",
+     "United States of America"
+    ]
+   },
+   {
+    "name": "Phone",
+    "datatype": "string",
+    "sample_values": [
+     "1-712-522-6088",
+     "1-626-426-4298",
+     "1-524-787-8784"
+    ]
+   },
+   {
+    "name": "Income",
+    "datatype": "float",
+    "sample_values": [
+     368776.0,
+     177967.0,
+     321772.0
+    ]
+   },
+   {
+    "name": "NumberCars",
+    "datatype": "float",
+    "sample_values": [
+     5.0,
+     2.0,
+     2.0
+    ]
+   },
+   {
+    "name": "NumberChildren",
+    "datatype": "float",
+    "sample_values": [
+     3.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "name": "MaritalStatus",
+    "datatype": "string",
+    "sample_values": [
+     "W",
+     "U",
+     "S"
+    ]
+   },
+   {
+    "name": "Age",
+    "datatype": "float",
+    "sample_values": [
+     20.0,
+     3.0,
+     77.0
+    ]
+   },
+   {
+    "name": "CreditRating",
+    "datatype": "float",
+    "sample_values": [
+     760.0,
+     555.0,
+     566.0
+    ]
+   },
+   {
+    "name": "OwnOrRentFlag",
+    "datatype": "string",
+    "sample_values": [
+     "O",
+     "U",
+     "O"
+    ]
+   },
+   {
+    "name": "Employer",
+    "datatype": "string",
+    "sample_values": [
+     "Brink's",
+     "Air Products & Chemicals",
+     "Oshkosh"
+    ]
+   },
+   {
+    "name": "NumberCreditCards",
+    "datatype": "float",
+    "sample_values": [
+     6.0,
+     6.0,
+     3.0
+    ]
+   },
+   {
+    "name": "NetWorth",
+    "datatype": "float",
+    "sample_values": [
+     1058868.0,
+     1988185.0,
+     3673128.0
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "A_tpcdi_target",
+  "role": "target",
+  "family": "tpcdi",
+  "description": null,
+  "attributes": [
+   {
+    "name": "gncd",
+    "datatype": "string",
+    "sample_values": [
+     "Iok7501",
+     "tia7502",
+     "AOI7503"
+    ]
+   },
+   {
+    "name": "lstnm",
+    "datatype": "string",
+    "sample_values": [
+     "Iokwiqojocjanndatkdzgymym",
+     "tiabxgseasiibxakctfzhfwotp",
+     "AOIWIWTIHIXOJ"
+    ]
+   },
+   {
+    "name": "frstnm",
+    "datatype": "string",
+    "sample_values": [
+     "wbwsqgtaa",
+     "QGJWCPAPZMWHYHZTNOYSSOQBI",
+     "BHGXDDPUMBESLQMNEPREPTZNNKM"
+    ]
+   },
+   {
+    "name": "mddlntl",
+    "datatype": "string",
+    "sample_values": [
+     "n",
+     "u",
+     "F"
+    ]
+   },
+   {
+    "name": "gndr",
+    "datatype": "string",
+    "sample_values": [
+     "M",
+     "m",
+     "F"
+    ]
+   },
+   {
+    "name": "ddrssln1",
+    "datatype": "string",
+    "sample_values": [
+     "jsurlejkapodmkaccruslfkcqmbcquahsyweopxdxknl",
+     "Ggptcoorkpeeigqzevhwhjdxdfbrmidyxsugikhgmuvvpcptuphjlgmipvhr",
+     "Gpcvjzlwouagawronludakqiuhbrbpbkkltrnlkoezgwcawpayfsnejpkmis"
+    ]
+   },
+   {
+    "name": "ddrssln2",
+    "datatype": "string",
+    "sample_values": [
+     "GKOIKEZZMQTPQUQZLSAUUMVBDPAXTWNWSXTYJYQ",
+     "ocmgcvnexhqhgoyrwpkgaopthdvandlzaaleqccjpjkbirtcqvorobgskhtl",
+     "Cdrxeolwrrxmwmhgexvcstvzz"
+    ]
+   },
+   {
+    "name": "pstlcd",
+    "datatype": "string",
+    "sample_values": [
+     "Guudshirvcu",
+     "wyggjewbe",
+     "YMZRQICUTHT"
+    ]
+   },
+   {
+    "name": "ct",
+    "datatype": "string",
+    "sample_values": [
+     "Baltimore",
+     "Kitchener",
+     "Saint John"
+    ]
+   },
+   {
+    "name": "stt",
+    "datatype": "string",
+    "sample_values": [
+     "MO",
+     "TX",
+     "CT"
+    ]
+   },
+   {
+    "name": "cntr",
+    "datatype": "string",
+    "sample_values": [
+     "United States of America",
+     "Canada",
+     "United States of America"
+    ]
+   },
+   {
+    "name": "phn",
+    "datatype": "string",
+    "sample_values": [
+     "1-637-119-9996",
+     "1-560-405-0048",
+     "1-261-306-5079"
+    ]
+   },
+   {
+    "name": "ncm",
+    "datatype": "float",
+    "sample_values": [
+     94490.0,
+     7037.0,
+     419269.0
+    ]
+   },
+   {
+    "name": "nmbrcrs",
+    "datatype": "float",
+    "sample_values": [
+     3.0,
+     4.0,
+     1.0
+    ]
+   },
+   {
+    "name": "nmbrchldrn",
+    "datatype": "float",
+    "sample_values": [
+     4.0,
+     5.0,
+     5.0
+    ]
+   },
+   {
+    "name": "mrtlstts",
+    "datatype": "string",
+    "sample_values": [
+     "U",
+     "S",
+     "M"
+    ]
+   },
+   {
+    "name": "g",
+    "datatype": "float",
+    "sample_values": [
+     7.0,
+     48.0,
+     14.0
+    ]
+   },
+   {
+    "name": "crdtrtng",
+    "datatype": "float",
+    "sample_values": [
+     580.0,
+     683.0,
+     411.0
+    ]
+   },
+   {
+    "name": "wnrrntflg",
+    "datatype": "string",
+    "sample_values": [
+     "U",
+     "R",
+     "O"
+    ]
+   },
+   {
+    "name": "mplr",
+    "datatype": "string",
+    "sample_values": [
+     "FM Global",
+     "MGIC Investment",
+     "Ross Stores"
+    ]
+   },
+   {
+    "name": "nmbrcrdtcrds",
+    "datatype": "float",
+    "sample_values": [
+     2.0,
+     2.0,
+     9.0
+    ]
+   },
+   {
+    "name": "ntwrth",
+    "datatype": "float",
+    "sample_values": [
+     321776.0,
+     2292324.0,
+     969707.0
+    ]
+   }
+  ]
+ }
+}

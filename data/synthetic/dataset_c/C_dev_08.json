@@ -1,0 +1,201 @@
+{
+ "pair_id": "C_dev_08",
+ "dataset": "C",
+ "family": "pump_station",
+ "split": "dev",
+ "lexicon": "dev",
+ "source": {
+  "schema_id": "C_dev_08_source",
+  "role": "source",
+  "family": "pump_station",
+  "description": "Synthetic pump station telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "Suction line temperature",
+    "datatype": "float",
+    "description": "suction line temperature in °F",
+    "sample_values": [
+     143.22445,
+     91.49667,
+     168.36254
+    ]
+   },
+   {
+    "name": "Discharge line current",
+    "datatype": "float",
+    "description": "measured current at the discharge line in A",
+    "sample_values": [
+     17.90473,
+     32.5839,
+     29.1342
+    ]
+   },
+   {
+    "name": "Pump position",
+    "datatype": "float",
+    "description": "pump position",
+    "unit": "in",
+    "sample_values": [
+     3.86366,
+     13.03095,
+     17.13919
+    ]
+   },
+   {
+    "name": "PumpMotorNMax [rpm]",
+    "datatype": "float",
+    "description": "maximum rotational speed of the pump motor over 1 min",
+    "sample_values": [
+     1133.37863,
+     3053.04986,
+     1332.42657
+    ]
+   },
+   {
+    "name": "pum_temp",
+    "datatype": "float",
+    "description": "measured temperature at the pump",
+    "unit": "°C",
+    "sample_values": [
+     32.46552,
+     42.72291,
+     34.74543
+    ]
+   },
+   {
+    "name": "PumpMotorT",
+    "datatype": "float",
+    "description": "pump motor temperature",
+    "sample_values": [
+     36.01536,
+     43.16787,
+     80.13718
+    ]
+   },
+   {
+    "name": "part_id",
+    "datatype": "string",
+    "description": "serial number of the part",
+    "sample_values": [
+     "SN-_08-41141",
+     "SN-_08-89852",
+     "SN-_08-50228"
+    ]
+   },
+   {
+    "name": "part_seq",
+    "datatype": "integer",
+    "description": "running number of the part assigned by the line controller",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "Pump motor mass flow [kg/s]",
+    "datatype": "float",
+    "description": "pump motor mass flow",
+    "sample_values": [
+     1.4038,
+     0.68426,
+     1.16287
+    ]
+   },
+   {
+    "name": "Pump motor rotational speed avg",
+    "datatype": "float",
+    "description": "average rotational speed of the pump motor over 1 min",
+    "unit": "rpm",
+    "sample_values": [
+     1082.93095,
+     2873.95295,
+     1222.37722
+    ]
+   },
+   {
+    "name": "dislin_press",
+    "datatype": "float",
+    "description": "discharge line pressure relative to atmosphere",
+    "unit": "barg",
+    "sample_values": [
+     2.8897,
+     5.36157,
+     2.6855
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_dev_08_target",
+  "role": "target",
+  "family": "pump_station",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "Part/PartUniqueId",
+    "category": "EVENT",
+    "type": "PART_UNIQUE_ID",
+    "datatype": "string",
+    "description": "MTConnect PART_UNIQUE_ID: identifier given to a distinguishable, individual part. Component: part."
+   },
+   {
+    "name": "SuctionLine/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: suction line."
+   },
+   {
+    "name": "PumpMotor/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: pump motor."
+   },
+   {
+    "name": "SuctionLine/AmperageAc",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: suction line."
+   },
+   {
+    "name": "PumpMotor/RotaryVelocity.average",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: pump motor. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "Pump/Position",
+    "category": "SAMPLE",
+    "type": "POSITION",
+    "unit": "MILLIMETER",
+    "datatype": "float",
+    "description": "MTConnect POSITION: point along an axis in a {{term(cartesian coordinate system)}}. Component: pump."
+   },
+   {
+    "name": "PumpMotor/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: pump motor."
+   },
+   {
+    "name": "DischargeLine/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: discharge line."
+   }
+  ]
+ }
+}

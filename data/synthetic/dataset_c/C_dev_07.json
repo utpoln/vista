@@ -1,0 +1,248 @@
+{
+ "pair_id": "C_dev_07",
+ "dataset": "C",
+ "family": "compressor",
+ "split": "dev",
+ "lexicon": "dev",
+ "source": {
+  "schema_id": "C_dev_07_source",
+  "role": "source",
+  "family": "compressor",
+  "description": "Synthetic compressor telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "CompressorSpeed",
+    "datatype": "float",
+    "description": "rotational speed of the compressor",
+    "unit": "rpm",
+    "sample_values": [
+     2285.51449,
+     2089.83233,
+     2574.78222
+    ]
+   },
+   {
+    "name": "Drive motor load [%]",
+    "datatype": "float",
+    "description": "load of the drive motor",
+    "sample_values": [
+     47.9608,
+     17.41777,
+     30.87975
+    ]
+   },
+   {
+    "name": "CompressorQ",
+    "datatype": "float",
+    "description": "measured volume flow at the compressor in l/s",
+    "sample_values": [
+     11.38988,
+     13.98988,
+     10.03995
+    ]
+   },
+   {
+    "name": "CompressorFrAct",
+    "datatype": "float",
+    "description": "actual feed rate of the compressor",
+    "unit": "in/s",
+    "sample_values": [
+     0.72155,
+     1.8097,
+     1.02006
+    ]
+   },
+   {
+    "name": "insert_time",
+    "datatype": "timestamp",
+    "description": "time the record was inserted into the database",
+    "sample_values": [
+     "2026-03-01T08:01:43",
+     "2026-03-01T08:01:34",
+     "2026-03-01T08:08:57"
+    ]
+   },
+   {
+    "name": "machine_no",
+    "datatype": "integer",
+    "description": "running number of the machine assigned by the line controller",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "DryerWt",
+    "datatype": "float",
+    "description": "measured mass at the dryer",
+    "unit": "lb",
+    "sample_values": [
+     48.43258,
+     148.36674,
+     43.38621
+    ]
+   },
+   {
+    "name": "Dryer current avg",
+    "datatype": "float",
+    "description": "dryer current, mean value per minute",
+    "unit": "mA",
+    "sample_values": [
+     27282.40377,
+     4352.05592,
+     13659.74904
+    ]
+   },
+   {
+    "name": "Air receiver temperature",
+    "datatype": "float",
+    "description": "measured temperature at the air receiver",
+    "unit": "°F",
+    "sample_values": [
+     140.37073,
+     96.36476,
+     116.99449
+    ]
+   },
+   {
+    "name": "DriveMotorTemp",
+    "datatype": "float",
+    "description": "drive motor temperature waveform: 100 samples per record in °C",
+    "structure": "array[100]",
+    "sample_values": [
+     [
+      41.54238,
+      41.62138,
+      40.86115,
+      41.28894,
+      42.12807,
+      42.53888
+     ],
+     [
+      57.10174,
+      56.98568,
+      57.67069,
+      57.22966,
+      58.71594,
+      57.81852
+     ]
+    ]
+   },
+   {
+    "name": "Dryer current max",
+    "datatype": "float",
+    "description": "dryer current, peak value per minute",
+    "unit": "mA",
+    "sample_values": [
+     28891.99637,
+     4539.00027,
+     14450.39037
+    ]
+   },
+   {
+    "name": "DryerTrq",
+    "datatype": "float",
+    "description": "measured torque at the dryer",
+    "sample_values": [
+     0.05398,
+     0.16778,
+     0.18831
+    ]
+   },
+   {
+    "name": "sample_time",
+    "datatype": "timestamp",
+    "description": "sample acquisition time",
+    "sample_values": [
+     "2026-03-01T08:00:01",
+     "2026-03-01T08:01:01",
+     "2026-03-01T08:02:03"
+    ]
+   },
+   {
+    "name": "CompressorFrSp",
+    "datatype": "float",
+    "description": "commanded feed rate of the compressor in in/s",
+    "sample_values": [
+     0.70866,
+     1.81102,
+     1.02362
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_dev_07_target",
+  "role": "target",
+  "family": "compressor",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "DriveMotor/Temperature.average",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: drive motor. Statistic: AVERAGE over the reporting interval.",
+    "statistic": "AVERAGE"
+   },
+   {
+    "name": "AirReceiver/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: air receiver."
+   },
+   {
+    "name": "Dryer/AmperageAc.maximum",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: dryer. Statistic: MAXIMUM over the reporting interval.",
+    "statistic": "MAXIMUM"
+   },
+   {
+    "name": "Compressor/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: compressor."
+   },
+   {
+    "name": "Compressor/Timestamp",
+    "category": "OBSERVATION_ATTRIBUTE",
+    "type": "TIMESTAMP",
+    "datatype": "timestamp",
+    "description": "MTConnect observation timestamp: 'The time the event occurred or recorded' (UTC). Component: compressor."
+   },
+   {
+    "name": "Compressor/PathFeedrate.commanded",
+    "category": "SAMPLE",
+    "type": "PATH_FEEDRATE",
+    "unit": "MILLIMETER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect PATH_FEEDRATE: feedrate for the axes, or a single axis, associated with a {{block(Path)}} component. Component: compressor. subType: COMMANDED.",
+    "subtype": "COMMANDED"
+   },
+   {
+    "name": "Machine/DeviceUuid",
+    "category": "EVENT",
+    "type": "DEVICE_UUID",
+    "datatype": "string",
+    "description": "MTConnect DEVICE_UUID: identifier of another piece of equipment that is temporarily associated with a component of this piece of equipment to perform a particular function. Component: machine."
+   },
+   {
+    "name": "Dryer/Torque",
+    "category": "SAMPLE",
+    "type": "TORQUE",
+    "unit": "NEWTON_METER",
+    "datatype": "float",
+    "description": "MTConnect TORQUE: turning force exerted on an object or by an object. Component: dryer."
+   }
+  ]
+ }
+}

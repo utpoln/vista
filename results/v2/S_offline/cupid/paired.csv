@@ -1,0 +1,16 @@
+scope,a,b,key,metric,diff,lo,hi,p_perm,pairs
+S,VISTA v2,Direct proposer,vista_v2-direct,silent,-0.16153846153846155,-0.2204724409448819,-0.10526315789473684,0.0009765625,12
+S,VISTA v2,Direct proposer,vista_v2-direct,missing,0.07692307692307693,0.04580152671755725,0.10852713178294573,0.00390625,12
+S,VISTA v2,Direct proposer,vista_v2-direct,accuracy,0.07692307692307693,0.038461538461538464,0.1171875,0.0078125,12
+S,VISTA v2,Direct proposer,vista_v2-direct,value_cov,-0.14615384615384616,-0.1984732824427481,-0.09701492537313433,0.0009765625,12
+S,VISTA v2,Direct proposer,vista_v2-direct,completeness,0.019417475728155338,-0.019417475728155338,0.07,,12
+S,VISTA v2,B8 two-valued with repair (v2),vista_v2-b8,silent,-0.015384615384615385,-0.03759398496240601,0.0,0.5,12
+S,VISTA v2,B8 two-valued with repair (v2),vista_v2-b8,missing,0.007692307692307693,-0.024,0.038461538461538464,1.0,12
+S,VISTA v2,B8 two-valued with repair (v2),vista_v2-b8,accuracy,0.0,-0.030303030303030304,0.031496062992125984,1.0,12
+S,VISTA v2,B8 two-valued with repair (v2),vista_v2-b8,value_cov,-0.015384615384615385,-0.05185185185185185,0.0234375,0.6875,12
+S,VISTA v2,B8 two-valued with repair (v2),vista_v2-b8,completeness,0.0,-0.038461538461538464,0.0396039603960396,,12
+S,B8 two-valued with repair (v2),Direct proposer,b8-direct,silent,-0.14615384615384616,-0.20634920634920634,-0.08955223880597014,0.001953125,12
+S,B8 two-valued with repair (v2),Direct proposer,b8-direct,missing,0.06923076923076923,0.02962962962962963,0.11811023622047244,0.03125,12
+S,B8 two-valued with repair (v2),Direct proposer,b8-direct,accuracy,0.07692307692307693,0.04580152671755725,0.10687022900763359,0.00390625,12
+S,B8 two-valued with repair (v2),Direct proposer,b8-direct,value_cov,-0.13076923076923078,-0.19047619047619047,-0.07518796992481203,0.00390625,12
+S,B8 two-valued with repair (v2),Direct proposer,b8-direct,completeness,0.019417475728155338,0.0,0.04950495049504951,,12

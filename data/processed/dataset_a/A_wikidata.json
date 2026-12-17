@@ -1,0 +1,382 @@
+{
+ "pair_id": "A_wikidata",
+ "dataset": "A",
+ "family": "wikidata",
+ "split": "test",
+ "source": {
+  "schema_id": "A_wikidata_source",
+  "role": "source",
+  "family": "wikidata",
+  "description": null,
+  "attributes": [
+   {
+    "name": "musician",
+    "datatype": "string",
+    "sample_values": [
+     "http://www.wikidata.org/entity/Q6096",
+     "http://www.wikidata.org/entity/Q5977",
+     "http://www.wikidata.org/entity/Q8349"
+    ]
+   },
+   {
+    "name": "musicianLabel",
+    "datatype": "string",
+    "sample_values": [
+     "Snoop Dogg",
+     "Buddy Holly",
+     "\"Weird Al\" Yankovic"
+    ]
+   },
+   {
+    "name": "genderLabel",
+    "datatype": "string",
+    "sample_values": [
+     "male",
+     "male",
+     "male"
+    ]
+   },
+   {
+    "name": "birthDate",
+    "datatype": "string",
+    "sample_values": [
+     "1971-10-20T00:00:00Z",
+     "1936-09-07T00:00:00Z",
+     "1959-10-23T00:00:00Z"
+    ]
+   },
+   {
+    "name": "cityLabel",
+    "datatype": "string",
+    "sample_values": [
+     "Long Beach",
+     "Lubbock",
+     "Downey"
+    ]
+   },
+   {
+    "name": "familyNameLabel",
+    "datatype": "string",
+    "sample_values": [
+     "Broadus",
+     "Holley",
+     "Yankovic"
+    ]
+   },
+   {
+    "name": "givenNameLabel",
+    "datatype": "string",
+    "sample_values": [
+     "Cordozar",
+     "Hardin",
+     "Alfred"
+    ]
+   },
+   {
+    "name": "fatherLabel",
+    "datatype": "string",
+    "sample_values": [
+     "Nick Yankovic",
+     "Billy Garland",
+     "Scott Young"
+    ]
+   },
+   {
+    "name": "motherLabel",
+    "datatype": "string",
+    "sample_values": [
+     "Mary Yankovic",
+     "Afeni Shakur",
+     "Mattie Shaw"
+    ]
+   },
+   {
+    "name": "partner",
+    "datatype": "string",
+    "sample_values": [
+     "María Elena Holly",
+     "Suzanne Yankovic",
+     "Lil Hardin Armstrong"
+    ]
+   },
+   {
+    "name": "numberOfChildren",
+    "datatype": "float",
+    "sample_values": [
+     4.0,
+     1.0,
+     6.0
+    ]
+   },
+   {
+    "name": "genreLabel",
+    "datatype": "string",
+    "sample_values": [
+     "West Coast hip hop",
+     "beat music",
+     "nerdcore"
+    ]
+   },
+   {
+    "name": "websiteLabel",
+    "datatype": "string",
+    "sample_values": [
+     "http://snoopdogg.com/",
+     "http://www.buddyholly.com",
+     "http://weirdal.com/"
+    ]
+   },
+   {
+    "name": "residenceLabel",
+    "datatype": "string",
+    "sample_values": [
+     "Del Mar",
+     "Los Angeles",
+     "Las Vegas"
+    ]
+   },
+   {
+    "name": "ethnicityLabel",
+    "datatype": "string",
+    "sample_values": [
+     "African Americans",
+     "African Americans",
+     "African Americans"
+    ]
+   },
+   {
+    "name": "religionLabel",
+    "datatype": "string",
+    "sample_values": [
+     "Islam",
+     "Baptists",
+     "Christianity"
+    ]
+   },
+   {
+    "name": "activityStart",
+    "datatype": "string",
+    "sample_values": [
+     "1991-01-01T00:00:00Z",
+     "1952-01-01T00:00:00Z",
+     "1976-01-01T00:00:00Z"
+    ]
+   },
+   {
+    "name": "twitterNameLabel",
+    "datatype": "string",
+    "sample_values": [
+     "snoopdogg",
+     "alyankovic",
+     "tomdelonge"
+    ]
+   },
+   {
+    "name": "geniusNameLabel",
+    "datatype": "string",
+    "sample_values": [
+     "Snoop-dogg",
+     "Buddy-holly",
+     "Weird-al-yankovic"
+    ]
+   },
+   {
+    "name": "recordLabelLabel",
+    "datatype": "string",
+    "sample_values": [
+     "Death Row Records",
+     "Brunswick",
+     "Volcano Entertainment"
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "A_wikidata_target",
+  "role": "target",
+  "family": "wikidata",
+  "description": null,
+  "attributes": [
+   {
+    "name": "musicianID",
+    "datatype": "string",
+    "sample_values": [
+     "http://www.wikidata.org/entity/Q6096",
+     "http://www.wikidata.org/entity/Q5977",
+     "http://www.wikidata.org/entity/Q8349"
+    ]
+   },
+   {
+    "name": "musicianName",
+    "datatype": "string",
+    "sample_values": [
+     "Bigg Snoop Dogg",
+     "00085469927 IPI",
+     "Al Yankovic"
+    ]
+   },
+   {
+    "name": "genderType",
+    "datatype": "string",
+    "sample_values": [
+     "m",
+     "m",
+     "m"
+    ]
+   },
+   {
+    "name": "birthDate",
+    "datatype": "string",
+    "sample_values": [
+     "1971-10-20T00:00:00Z",
+     "1936-09-07T00:00:00Z",
+     "1959-10-23T00:00:00Z"
+    ]
+   },
+   {
+    "name": "city",
+    "datatype": "string",
+    "sample_values": [
+     "Long Beach",
+     "Lubbock",
+     "Downey"
+    ]
+   },
+   {
+    "name": "familyName",
+    "datatype": "string",
+    "sample_values": [
+     "Broadus",
+     "Holley",
+     "Yankovic"
+    ]
+   },
+   {
+    "name": "forename",
+    "datatype": "string",
+    "sample_values": [
+     "Cordozar",
+     "Hardin",
+     "Alfred"
+    ]
+   },
+   {
+    "name": "fatherName",
+    "datatype": "string",
+    "sample_values": [
+     "Nick Louis Yankovic",
+     "Billy Garland",
+     "Scott Alexander Young"
+    ]
+   },
+   {
+    "name": "motherName",
+    "datatype": "string",
+    "sample_values": [
+     "Mary Yankovic",
+     "Afeni Shakur",
+     "Mattie Della"
+    ]
+   },
+   {
+    "name": "spouse",
+    "datatype": "string",
+    "sample_values": [
+     "Maria Elena Holly",
+     "Suzanne Yankovic",
+     "Lil Hardin Armstrong"
+    ]
+   },
+   {
+    "name": "NChildren",
+    "datatype": "float",
+    "sample_values": [
+     4.0,
+     1.0,
+     6.0
+    ]
+   },
+   {
+    "name": "kind",
+    "datatype": "string",
+    "sample_values": [
+     "African-American music",
+     "rock and roll",
+     "humor"
+    ]
+   },
+   {
+    "name": "webpage",
+    "datatype": "string",
+    "sample_values": [
+     "http://snoopdogg.com/",
+     "http://www.buddyholly.com",
+     "http://weirdal.com/"
+    ]
+   },
+   {
+    "name": "residence",
+    "datatype": "string",
+    "sample_values": [
+     "Del Mar",
+     "Los Angeles",
+     "Las Vegas"
+    ]
+   },
+   {
+    "name": "ethnicity",
+    "datatype": "string",
+    "sample_values": [
+     "African Americans",
+     "African Americans",
+     "African Americans"
+    ]
+   },
+   {
+    "name": "religionLabel",
+    "datatype": "string",
+    "sample_values": [
+     "Islam",
+     "Baptists",
+     "Christianity"
+    ]
+   },
+   {
+    "name": "kickoff",
+    "datatype": "string",
+    "sample_values": [
+     "1991-01-01T00:00:00Z",
+     "1952-01-01T00:00:00Z",
+     "1976-01-01T00:00:00Z"
+    ]
+   },
+   {
+    "name": "twitterUsername",
+    "datatype": "string",
+    "sample_values": [
+     "snoopdogg",
+     "alyankovic",
+     "tomdelonge"
+    ]
+   },
+   {
+    "name": "geniusNameLabel",
+    "datatype": "string",
+    "sample_values": [
+     "Snoop-dogg",
+     "Buddy-holly",
+     "Weird-al-yankovic"
+    ]
+   },
+   {
+    "name": "recordCompany",
+    "datatype": "string",
+    "sample_values": [
+     "Death Row Records",
+     "Brunswick",
+     "Volcano Entertainment"
+    ]
+   }
+  ]
+ }
+}

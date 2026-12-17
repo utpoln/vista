@@ -1,0 +1,4 @@
+K,zero_differences,min_p_with_zeros,equals_min_p_of_K_minus_zeros
+10,0,0.001953125,0.001953125
+10,2,0.0078125,0.0078125
+10,4,0.03125,0.03125

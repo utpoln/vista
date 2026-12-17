@@ -1,0 +1,23 @@
+Map the SOURCE schema to the TARGET information model.
+
+For EVERY target attribute, output exactly one entry with:
+- "target": the target attribute name (exactly as given)
+- "source": the name of the single source attribute that correctly populates it, or null if no source attribute is semantically correct
+- "transform": {"ops": [...]} converting the source value into the target's representation, using ONLY these operations, applied in order:
+    {"op": "identity"}
+    {"op": "reduce", "fn": "mean"|"max"|"min"|"sum"|"last"|"first"}   (array-valued source -> scalar)
+    {"op": "linear", "scale": <number>, "offset": <number>}            (y = scale*x + offset)
+    {"op": "convert", "from": "<unit>", "to": "<unit>"}                 (unit conversion)
+    {"op": "cast", "to": "string"|"integer"|"float"}
+- "confidence": a number between 0 and 1
+- "alternatives": up to 2 other plausible source attribute names (may be empty)
+
+The target value must have exactly the meaning, unit and statistic stated by the target element.
+
+SOURCE:
+{SOURCE}
+
+TARGET:
+{TARGET}
+
+Answer with JSON only: {"mappings": [ ... ]}

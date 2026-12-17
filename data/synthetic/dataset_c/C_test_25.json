@@ -1,0 +1,215 @@
+{
+ "pair_id": "C_test_25",
+ "dataset": "C",
+ "family": "furnace",
+ "split": "test",
+ "lexicon": "test",
+ "source": {
+  "schema_id": "C_test_25_source",
+  "role": "source",
+  "family": "furnace",
+  "description": "Synthetic furnace telemetry export (Dataset C, generated; not real plant data).",
+  "attributes": [
+   {
+    "name": "CombustionAirFanTempMax",
+    "datatype": "float",
+    "description": "highest temperature at combustion air fan within the logging interval",
+    "unit": "Kelvin",
+    "sample_values": [
+     301.27048,
+     358.45285,
+     321.13114
+    ]
+   },
+   {
+    "name": "exhsta_power",
+    "datatype": "float",
+    "description": "exhaust stack: power reading",
+    "unit": "HP",
+    "sample_values": [
+     20.13595,
+     40.01806,
+     54.78548
+    ]
+   },
+   {
+    "name": "CombustionChamberTrq",
+    "datatype": "float",
+    "description": "torque sensed at combustion chamber",
+    "unit": "kNm",
+    "sample_values": [
+     0.12887,
+     0.1503,
+     0.09328
+    ]
+   },
+   {
+    "name": "comair_rpm_act",
+    "datatype": "float",
+    "description": "combustion air fan rotational speed, actual",
+    "unit": "RPM",
+    "sample_values": [
+     2269.91708,
+     1777.52695,
+     1491.91652
+    ]
+   },
+   {
+    "name": "JT-831",
+    "datatype": "float",
+    "description": "power, burner in W",
+    "sample_values": [
+     46934.11045,
+     33002.96819,
+     46662.36002
+    ]
+   },
+   {
+    "name": "asset_no",
+    "datatype": "integer",
+    "description": "sequence counter of the asset, resets every shift",
+    "sample_values": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "name": "comair_flw",
+    "datatype": "float",
+    "description": "volume flow, combustion air fan",
+    "sample_values": [
+     592.23176,
+     1073.17374,
+     412.68995
+    ]
+   },
+   {
+    "name": "Combustion air fan temperature avg",
+    "datatype": "float",
+    "description": "combustion air fan temperature (1-minute averaged)",
+    "unit": "Kelvin",
+    "sample_values": [
+     298.8229,
+     352.57479,
+     316.17709
+    ]
+   },
+   {
+    "name": "CombustionAirFanPA",
+    "datatype": "float",
+    "description": "combustion air fan absolute pressure reading",
+    "unit": "kPa abs",
+    "sample_values": [
+     881.65869,
+     434.11384,
+     457.14158
+    ]
+   },
+   {
+    "name": "PT-832",
+    "datatype": "float",
+    "description": "combustion air fan pressure above ambient",
+    "unit": "PSI",
+    "sample_values": [
+     113.17783,
+     48.26694,
+     51.60683
+    ]
+   },
+   {
+    "name": "asset_uid",
+    "datatype": "string",
+    "description": "globally unique identifier (GUID) of the asset",
+    "sample_values": [
+     "a6f4c832-cb40-446e-af93-d3d68c96e2b5",
+     "2367f176-4534-403c-a7bc-6ae2069d55d0",
+     "37379568-5f9c-4575-a30b-34159ceafe80"
+    ]
+   },
+   {
+    "name": "Combustion air fan rotational speed sp",
+    "datatype": "float",
+    "description": "requested rotational speed, combustion air fan in RPM",
+    "sample_values": [
+     2280.0,
+     1760.0,
+     1470.0
+    ]
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "C_test_25_target",
+  "role": "target",
+  "family": "furnace",
+  "description": "MTConnect 2.7 device information model (synthetic selection of standard DataItem types).",
+  "attributes": [
+   {
+    "name": "Asset/DeviceUuid",
+    "category": "EVENT",
+    "type": "DEVICE_UUID",
+    "datatype": "string",
+    "description": "MTConnect DEVICE_UUID: identifier of another piece of equipment that is temporarily associated with a component of this piece of equipment to perform a particular function. Component: asset."
+   },
+   {
+    "name": "CombustionAirFan/Temperature.maximum",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: combustion air fan. Statistic: MAXIMUM over the reporting interval.",
+    "statistic": "MAXIMUM"
+   },
+   {
+    "name": "Burner/Wattage",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: burner."
+   },
+   {
+    "name": "CombustionAirFan/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: combustion air fan."
+   },
+   {
+    "name": "CombustionAirFan/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: combustion air fan."
+   },
+   {
+    "name": "CombustionChamber/Torque",
+    "category": "SAMPLE",
+    "type": "TORQUE",
+    "unit": "NEWTON_METER",
+    "datatype": "float",
+    "description": "MTConnect TORQUE: turning force exerted on an object or by an object. Component: combustion chamber."
+   },
+   {
+    "name": "CombustionAirFan/PressureAbsolute",
+    "category": "SAMPLE",
+    "type": "PRESSURE_ABSOLUTE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE_ABSOLUTE: force per unit area measured relative to a vacuum. Component: combustion air fan."
+   },
+   {
+    "name": "CombustionAirFan/RotaryVelocity.commanded",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: combustion air fan. subType: COMMANDED.",
+    "subtype": "COMMANDED"
+   }
+  ]
+ }
+}

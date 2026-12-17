@@ -1,0 +1,9 @@
+reference,method,silent,accuracy
+reference as frozen (mbar),llm,0.2824,0.6782
+CDP unit = bar (sensitivity),llm,0.294,0.6667
+reference as frozen (mbar),llm+b5,0.1852,0.7593
+CDP unit = bar (sensitivity),llm+b5,0.1968,0.7477
+reference as frozen (mbar),llm+tv_pass,0.0394,0.8727
+CDP unit = bar (sensitivity),llm+tv_pass,0.0556,0.8565
+reference as frozen (mbar),llm+vista,0.0093,0.6597
+CDP unit = bar (sensitivity),llm+vista,0.0093,0.6597

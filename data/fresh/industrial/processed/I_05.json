@@ -1,0 +1,501 @@
+{
+ "pair_id": "I_05",
+ "dataset": "I",
+ "family": "fan_coil_unit",
+ "split": "fresh",
+ "lexicon": "public-documentation",
+ "provenance": {
+  "dataset": "LBNL Fault Detection and Diagnostics Data Sets, fan coil unit",
+  "url": "https://doi.org/10.25984/1881324",
+  "file": "LBNL_FDD_Data_Sets_FCU.zip / FCU_FaultFree.csv",
+  "licence": "CC-BY-4.0",
+  "documentation": "Inventory of LBNL FDD Data Sets_FCU.pdf (Table 1)",
+  "values": "simulated"
+ },
+ "source": {
+  "schema_id": "I_05_source",
+  "role": "source",
+  "family": "fan_coil_unit",
+  "description": "LBNL fault detection and diagnostics data set, fan coil unit (FCU), fault-free simulation (HVACSIM+), file FCU_FaultFree.csv. Values are SIMULATED; the point documentation is the provider's inventory. Documentation (Table 1, verbatim): Table 1 Data points summary of the fan coil unit Basic NO. Data point name Description Unit point? FCU control modes 0-Shutdown, 1-Operate, 1 FCU_CTRL Y (operate/setback/shutdown) 2-Setback 2 FAN_CTRL FCU fan operation mode (Auto/Cycle/ON) 1-Auto, 2-Off N 3 RM_TEMP Room temperature °F Y 4 RMCLGSPT Room cooling setpoint °F Y 5 RMHTGSPT Room heating setpoint °F Y 6 FCU_MAT FCU mixed air temperature °F N 7 FCU_DAT FCU discharge air temperature °F N 8 FCU_RAT FCU return air temperature °F N 9 FCU_CVLV FCU cooling coil valve position Open(0-1) N FCU cooling coil valve control signal Open(0-1) Y 10 FCU_CVLV_DM (command) 11 FCU_CLG_GPM FCU cooling coil water flow rate GPM N 12 FCU_CLG_EWT FCU cooling coil entering water temperature °F N 13 FCU_CLG_RWT FCU cooling coil return water temperature °F N 14 FCU_HVLV FCU heating coil valve position Open(0-1) N FCU heating coil valve control signal 15 FCU_HVLV_DM Open(0-1) Y (command) 16 FCU_HTG_GPM FCU heating coil water flow rate GPM N 17 FCU_HTG_EWT FCU heating coil entering water temperature °F N 18 FCU_HTG_RWT FCU heating coil return water temperature °F N 19 FCU_DA_CFM FCU discharge air flow rate CFM N 20 FCU_OA_CFM FCU outdoor air flow rate CFM N 21 FCU_DMPR FCU mixed air damper position Open(0-1) N FCU mixed air damper control signal 22 FCU_DMPR_DM Open(0-1) N (command) 23 FCU_SPD FCU fan speed rev/s Y 24 FCU_OAT FCU outdoor air temperature °F N 25 FCU_WAT FCU fan power consumption Watt N 6 26 FCU_MA_HUMD FCU mixed air humidity %RH N 27 FCU_OA_HUMD FCU outdoor air humidity %RH N 28 FCU_DA_HUMD FCU discharge air humidity %RH N 29 FCU_RA_HUMD FCU return air humidity %RH N ",
+  "attributes": [
+   {
+    "name": "Datetime",
+    "sample_values": [
+     "01/01/2018 00:00",
+     "01/01/2018 00:01",
+     "01/01/2018 00:02"
+    ],
+    "datatype": "timestamp"
+   },
+   {
+    "name": "FCU_CTRL",
+    "description": "FCU control modes (operate/setback/shutdown)",
+    "unit": "0-Shutdown, 1-Operate, 2-Setback",
+    "sample_values": [
+     2,
+     2,
+     2
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FAN_CTRL",
+    "description": "FCU fan operation mode (Auto/Cycle/ON)",
+    "unit": "1-Auto, 2-Off",
+    "sample_values": [
+     1,
+     1,
+     1
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "RM_TEMP",
+    "description": "Room temperature",
+    "unit": "°F",
+    "sample_values": [
+     73.84,
+     73.84,
+     73.63
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "RMCLGSPT",
+    "description": "Room cooling setpoint",
+    "unit": "°F",
+    "sample_values": [
+     85.0,
+     85.0,
+     85.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "RMHTGSPT",
+    "description": "Room heating setpoint",
+    "unit": "°F",
+    "sample_values": [
+     55.0,
+     55.0,
+     55.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FCU_MAT",
+    "description": "FCU mixed air temperature",
+    "unit": "°F",
+    "sample_values": [
+     49.94,
+     49.94,
+     49.83
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FCU_DAT",
+    "description": "FCU discharge air temperature",
+    "unit": "°F",
+    "sample_values": [
+     73.9,
+     73.9,
+     73.71
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FCU_RAT",
+    "description": "FCU return air temperature",
+    "unit": "°F",
+    "sample_values": [
+     73.84,
+     73.84,
+     73.63
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FCU_CVLV",
+    "description": "FCU cooling coil valve position",
+    "unit": "Open(0-1)",
+    "sample_values": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FCU_CVLV_DM",
+    "description": "FCU cooling coil valve control signal (command)",
+    "unit": "Open(0-1)",
+    "sample_values": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FCU_CLG_GPM",
+    "description": "FCU cooling coil water flow rate",
+    "unit": "GPM",
+    "sample_values": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FCU_CLG_EWT",
+    "description": "FCU cooling coil entering water temperature",
+    "unit": "°F",
+    "sample_values": [
+     45.0,
+     45.0,
+     45.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FCU_CLG_RWT",
+    "description": "FCU cooling coil return water temperature",
+    "unit": "°F",
+    "sample_values": [
+     53.85,
+     53.85,
+     50.53
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FCU_HVLV",
+    "description": "FCU heating coil valve position",
+    "unit": "Open(0-1)",
+    "sample_values": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FCU_HVLV_DM",
+    "description": "FCU heating coil valve control signal (command)",
+    "unit": "Open(0-1)",
+    "sample_values": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FCU_HTG_GPM",
+    "description": "FCU heating coil water flow rate",
+    "unit": "GPM",
+    "sample_values": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FCU_HTG_EWT",
+    "description": "FCU heating coil entering water temperature",
+    "unit": "°F",
+    "sample_values": [
+     120.0,
+     120.0,
+     120.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FCU_HTG_RWT",
+    "description": "FCU heating coil return water temperature",
+    "unit": "°F",
+    "sample_values": [
+     73.9,
+     73.9,
+     73.71
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FCU_DA_CFM",
+    "description": "FCU discharge air flow rate",
+    "unit": "CFM",
+    "sample_values": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FCU_OA_CFM",
+    "description": "FCU outdoor air flow rate",
+    "unit": "CFM",
+    "sample_values": [
+     0.88,
+     0.88,
+     0.88
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FCU_DMPR",
+    "description": "FCU mixed air damper position",
+    "unit": "Open(0-1)",
+    "sample_values": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FCU_DMPR_DM",
+    "description": "FCU mixed air damper control signal (command)",
+    "unit": "Open(0-1)",
+    "sample_values": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FCU_SPD",
+    "description": "FCU fan speed",
+    "unit": "rev/s",
+    "sample_values": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FCU_OAT",
+    "description": "FCU outdoor air temperature",
+    "unit": "°F",
+    "sample_values": [
+     26.05,
+     26.05,
+     26.03
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FCU_WAT",
+    "description": "FCU fan power consumption",
+    "unit": "Watt",
+    "sample_values": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FCU_MA_HUMD",
+    "description": "FCU mixed air humidity",
+    "unit": "%RH",
+    "sample_values": [
+     58.78,
+     58.78,
+     58.97
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FCU_OA_HUMD",
+    "description": "FCU outdoor air humidity",
+    "unit": "%RH",
+    "sample_values": [
+     56.03,
+     56.03,
+     56.07
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FCU_DA_HUMD",
+    "description": "FCU discharge air humidity",
+    "unit": "%RH",
+    "sample_values": [
+     41.31,
+     41.31,
+     41.57
+    ],
+    "datatype": "float"
+   },
+   {
+    "name": "FCU_RA_HUMD",
+    "description": "FCU return air humidity",
+    "unit": "%RH",
+    "sample_values": [
+     41.39,
+     41.39,
+     41.65
+    ],
+    "datatype": "float"
+   }
+  ]
+ },
+ "target": {
+  "schema_id": "I_05_target",
+  "role": "target",
+  "family": "fan_coil_unit",
+  "description": "MTConnect 2.7 device information model (selection of standard DataItem types by the dataset builder).",
+  "attributes": [
+   {
+    "name": "Room/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: conditioned room (zone air).",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "Room/Temperature.target",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: conditioned room (zone air).",
+    "subtype": "TARGET"
+   },
+   {
+    "name": "SupplyAir/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: fan coil unit discharge (supply) air."
+   },
+   {
+    "name": "ReturnAir/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: fan coil unit return air."
+   },
+   {
+    "name": "OutdoorAir/Temperature",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: outdoor air."
+   },
+   {
+    "name": "CoolingCoil/Temperature.inlet",
+    "category": "SAMPLE",
+    "type": "TEMPERATURE",
+    "unit": "CELSIUS",
+    "datatype": "float",
+    "description": "MTConnect TEMPERATURE: degree of hotness or coldness measured on a definite scale. Component: chilled water entering the cooling coil."
+   },
+   {
+    "name": "CoolingCoil/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: chilled water through the cooling coil."
+   },
+   {
+    "name": "CoolingValve/Openness",
+    "category": "SAMPLE",
+    "type": "OPENNESS",
+    "unit": "PERCENT",
+    "datatype": "float",
+    "description": "MTConnect OPENNESS: percentage open where 100% is fully open and 0% is fully closed. Component: cooling coil valve.",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "CoolingValve/Openness.commanded",
+    "category": "SAMPLE",
+    "type": "OPENNESS",
+    "unit": "PERCENT",
+    "datatype": "float",
+    "description": "MTConnect OPENNESS: percentage open where 100% is fully open and 0% is fully closed. Component: cooling coil valve.",
+    "subtype": "COMMANDED"
+   },
+   {
+    "name": "Damper/Openness",
+    "category": "SAMPLE",
+    "type": "OPENNESS",
+    "unit": "PERCENT",
+    "datatype": "float",
+    "description": "MTConnect OPENNESS: percentage open where 100% is fully open and 0% is fully closed. Component: mixed air damper.",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "SupplyFan/RotaryVelocity",
+    "category": "SAMPLE",
+    "type": "ROTARY_VELOCITY",
+    "unit": "REVOLUTION/MINUTE",
+    "datatype": "float",
+    "description": "MTConnect ROTARY_VELOCITY: rotational speed of a rotary axis. Component: supply fan.",
+    "subtype": "ACTUAL"
+   },
+   {
+    "name": "SupplyFan/Wattage",
+    "category": "SAMPLE",
+    "type": "WATTAGE",
+    "unit": "WATT",
+    "datatype": "float",
+    "description": "MTConnect WATTAGE: power flowing through or dissipated by an electrical circuit or piece of equipment. Component: supply fan motor."
+   },
+   {
+    "name": "SupplyAir/Flow",
+    "category": "SAMPLE",
+    "type": "FLOW",
+    "unit": "LITER/SECOND",
+    "datatype": "float",
+    "description": "MTConnect FLOW: rate of flow of a fluid. Component: fan coil unit discharge (supply) air."
+   },
+   {
+    "name": "SupplyAir/HumidityRelative",
+    "category": "SAMPLE",
+    "type": "HUMIDITY_RELATIVE",
+    "unit": "PERCENT",
+    "datatype": "float",
+    "description": "MTConnect HUMIDITY_RELATIVE: amount of water vapor present expressed as a percent to reach saturation at the same temperature. Component: fan coil unit discharge (supply) air."
+   },
+   {
+    "name": "OutdoorAir/HumidityRelative",
+    "category": "SAMPLE",
+    "type": "HUMIDITY_RELATIVE",
+    "unit": "PERCENT",
+    "datatype": "float",
+    "description": "MTConnect HUMIDITY_RELATIVE: amount of water vapor present expressed as a percent to reach saturation at the same temperature. Component: outdoor air."
+   },
+   {
+    "name": "SupplyAir/Pressure",
+    "category": "SAMPLE",
+    "type": "PRESSURE",
+    "unit": "PASCAL",
+    "datatype": "float",
+    "description": "MTConnect PRESSURE: force per unit area measured relative to atmospheric pressure. Commonly referred to as gauge pressure. Component: fan coil unit discharge (supply) air duct."
+   },
+   {
+    "name": "SupplyFan/AmperageAC",
+    "category": "SAMPLE",
+    "type": "AMPERAGE_AC",
+    "unit": "AMPERE",
+    "datatype": "float",
+    "description": "MTConnect AMPERAGE_AC: electrical current that reverses direction at regular short intervals. Component: supply fan motor."
+   }
+  ]
+ }
+}

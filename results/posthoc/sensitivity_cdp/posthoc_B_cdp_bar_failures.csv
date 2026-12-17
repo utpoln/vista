@@ -1,0 +1,8 @@
+pair_id,model,stage,status,repeat
+B_ccpp,command-a:111b,verify,ok,0
+B_cmapss,command-a:111b,map,ok,0
+B_gasturbine,command-a:111b,verify,ok,0
+B_gasturbine,llama3.3:70b,verify,ok,0
+B_metropt3,openai/gpt-oss-120b,verify,ok,0
+B_steel,command-a:111b,verify,ok,0
+B_steel,llama3.3:70b,verify,ok,0
