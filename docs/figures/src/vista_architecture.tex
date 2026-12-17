@@ -1,9 +1,12 @@
 % Figure 1 of the VISTA manuscript: architecture of VISTA v2 (editable vector source, TikZ).
 % Build: sh build_vista_architecture.sh  ->  ../vista_architecture.pdf, .svg, .png (600 dpi)
 % Drawn at the printed text width of the Springer Nature sn-jnl template (372 pt = 13.07 cm) in the
-% manuscript's Computer Modern fonts, so it is included at 100 % scale: main labels 7 pt, secondary 6 pt.
+% manuscript's Computer Modern fonts, so it is included at 100 % scale: box titles and outcomes 8 pt, other text 7 pt.
 % Content follows Section 3.4 of the manuscript and src/vista/validation/engine.py
 % (Vista.decide, Vista._try_alternative, Vista._run_order_independent; VistaConfig.v2()).
+% Decision order in Vista.decide: unknown target -> reject; s = empty -> no_match (before the gate);
+% applicability gate; non-existent s -> reject; hard violation -> reject (+ pass-2 alternative);
+% only C3/C8/C9 violated -> conversion repair, re-evaluated once; unmet obligation -> abstain; else accept.
 \documentclass[10pt]{article}% the PDF page is cropped to the drawing (see the end of the file)
 \usepackage{amsmath,amssymb}
 \usepackage{tikz}
@@ -15,69 +18,71 @@
 \definecolor{graybg}{HTML}{F1F1F1}
 \definecolor{grayln}{HTML}{6B6B6B}
 \hyphenpenalty=10000 \exhyphenpenalty=10000
-\newcommand{\six}{\fontsize{6}{6.8}\selectfont}
+\newcommand{\sev}{\fontsize{7}{8}\selectfont}
+\newcommand{\eig}{\fontsize{8}{9.2}\selectfont}
 \pagestyle{empty}
 \newsavebox{\figbox}
 \begin{document}
 \sbox{\figbox}{%
 \begin{tikzpicture}[
-  font=\scriptsize, line width=0.5pt, >={Latex[length=1.4mm,width=1.05mm]},
-  every node/.style={align=center, inner sep=0.8pt, outer sep=0pt},
-  ext/.style={draw=grayln, fill=graybg, rounded corners=1.2pt, minimum width=26mm},
-  comp/.style={draw=navy, fill=tealbg, rounded corners=1.2pt, minimum height=14.6mm},
-  sub/.style={draw=grayln, fill=white, rounded corners=1pt, minimum height=8.4mm},
-  obox/.style={rounded corners=1pt, minimum width=23mm, minimum height=6mm},
+  font=\sev, line width=0.5pt, >={Latex[length=1.5mm,width=1.1mm]},
+  every node/.style={align=center, inner sep=1pt, outer sep=0pt},
+  ext/.style={draw=grayln, fill=graybg, rounded corners=1.2pt, minimum width=23.5mm},
+  comp/.style={draw=navy, fill=tealbg, rounded corners=1.2pt, minimum height=25.0mm, anchor=north},
+  sub/.style={draw=grayln, fill=white, rounded corners=1pt, minimum height=12.2mm, anchor=north},
+  obox/.style={rounded corners=1pt, minimum width=24.4mm, minimum height=7.2mm, font=\eig},
   wout/.style={obox, draw=teal, fill=tealbg, line width=0.9pt},
   nout/.style={obox, draw=grayln, fill=white, dash pattern=on 1.6pt off 1pt},
   arr/.style={->, draw=navy, line width=0.55pt},
   ln/.style={draw=navy, line width=0.55pt},
-  grp/.style={font=\scriptsize\bfseries, text=grayln},
+  grp/.style={font=\eig\bfseries, text=grayln},
+  ttl/.style={font=\eig\bfseries},
 ]
-% ---------- left column (x 0 .. 2.60): external inputs and proposer ----------
-\node[grp, anchor=west] at (0,2.00) {External inputs};
-\node[ext, minimum height=4.2mm] (S) at (1.30,1.63) {Source schema $S$};
-\node[ext, minimum height=6.2mm] (T) at (1.30,1.03) {Target information\\[-1.5pt]model $T$};
-\node[ext, minimum height=6.2mm] (D) at (1.30,0.33) {Documentation and\\[-1.5pt]sample values};
-\node[grp, anchor=west] at (0,-0.16) {External proposer};
-\node[ext, minimum height=12.4mm, anchor=north] (P) at (1.30,-0.31)
-  {\textbf{LLM or schema}\\[-1pt]\textbf{matcher}\\[0pt]{\six provider-independent}\\[0.5pt]$m=(t,s,\tau)$\\[-0.5pt]{\six + alternatives}};
-% ---------- VISTA frame (x 2.87 .. 13.07) ----------
-\draw[navy, dash pattern=on 3pt off 1.6pt, line width=0.75pt, rounded corners=2pt] (2.87,-1.62) rectangle (13.07,2.00);
-\node[fill=navy, text=white, rounded corners=1pt, inner sep=1.8pt] at (7.97,2.00) {\textbf{VISTA v2: deterministic validation layer, no LLM calls}};
-% main row (centre y = 1.02); widths 2.2 / 2.0 / 2.75 / 2.3 cm, gaps 0.2 cm
-\node[comp, minimum width=22mm] (G)  at (4.09,1.02) {\textbf{Applicability}\\[-1pt]\textbf{gate}\\[1pt]{\six no annotation or}\\[-1.5pt]{\six unit on target:}\\[-1.5pt]{\six passed through}};
-\node[comp, minimum width=20mm] (PR) at (6.39,1.02) {\textbf{Semantic}\\[-1pt]\textbf{profiles}\\[1pt]$\pi(s)$,\, $\pi(t)$\\[0.5pt]{\six unit, reference,}\\[-1.5pt]{\six statistic, role}};
-\node[comp, minimum width=27.5mm] (C)  at (8.965,1.02) {\textbf{Ten typed}\\[-1pt]\textbf{constraints C1--C10}\\[1pt]\textsc{sat}\,$\cdot$\,\textsc{viol}\,$\cdot$\,\textsc{unk}\\[0.5pt]{\six separate status \textsc{na}}\\[-1.5pt]{\six (not applicable)}};
-\node[comp, minimum width=23mm] (DF) at (11.69,1.02) {\textbf{Decision}\\[-1pt]\textbf{function}\\[1pt]obligations $O(t)$\\[0.5pt]{\six each obligation}\\[-1.5pt]{\six must be \textsc{sat}}};
+% ---------- left column (x 0 .. 2.35): external inputs -> external proposer ----------
+\node[grp, anchor=west] at (0,2.95) {External inputs};
+\node[ext, minimum height=5.0mm] (S) at (1.175,2.45) {Source schema $S$};
+\node[ext, minimum height=7.6mm] (T) at (1.175,1.77) {Target information\\model $T$};
+\node[ext, minimum height=7.6mm] (D) at (1.175,1.00) {Documentation,\\sample values};
+\node[ext, minimum height=24.5mm, anchor=north, fill=white, line width=0.8pt] (P) at (1.175,0.20)
+  {{\eig\bfseries Mapping}\\{\eig\bfseries proposer}\\{\color{grayln}(external)}\\[2pt]LLM or matcher,\\any provider;\\proposes\\$m=(t,s,\tau)$\\+ alternatives};
+\draw[arr] (D.south) -- (P.north);
+% ---------- VISTA frame (x 2.58 .. 12.95) ----------
+\draw[navy, dash pattern=on 3pt off 1.6pt, line width=0.75pt, rounded corners=2pt] (2.58,-3.15) rectangle (12.95,2.95);
+\node[fill=navy, text=white, rounded corners=1pt, inner sep=2pt, font=\eig] at (7.765,2.95) {\textbf{VISTA v2: deterministic validation layer, no LLM calls}};
+% main row: tops at y = 2.62
+\node[comp, minimum width=25mm]   (G)  at (3.95,2.62)  {\textbf{\eig Applicability}\\\textbf{\eig gate}\\[2pt]target without\\annotation or unit:\\existing $s$ accepted\\unchanged;\\non-existent $s$\\rejected};
+\node[comp, minimum width=23.5mm] (PR) at (6.525,2.62) {\textbf{\eig Semantic}\\\textbf{\eig profiles}\\[2pt]$\pi(s)$,\, $\pi(t)$ from\\documentation:\\unit, reference,\\statistic, role,\\identifier scope};
+\node[comp, minimum width=24mm]   (C)  at (9.05,2.62)  {\textbf{\eig Ten typed}\\\textbf{\eig constraints}\\\textbf{\eig C1--C10}\\[2pt]\textsc{sat}\,$\cdot$\,\textsc{viol}\,$\cdot$\,\textsc{unk};\\separate status\\\textsc{na} (not\\applicable)};
+\node[comp, minimum width=24mm]   (DF) at (11.60,2.62) {\textbf{\eig Decision}\\\textbf{\eig function}\\[2pt]obligations $O(t)$:\\each must be \textsc{sat},\\else \textsc{abstain}};
 \draw[arr] (G) -- (PR);
 \draw[arr] (PR) -- (C);
 \draw[arr] (C) -- (DF);
-% proposer -> gate (trunk at x = 2.74, between the left column and the frame)
-\draw[ln] (2.60,-0.95) -- (2.74,-0.95);
-\draw[arr] (2.74,-0.95) -- (2.74,1.02) -- (G.west);
-% bounded repair (x 2.99 .. 10.34)
-\node[draw=navy, fill=white, rounded corners=1.2pt, minimum width=73.5mm, minimum height=14.4mm, anchor=north west] (R) at (2.99,-0.04) {};
-\node[anchor=north west, inner sep=1.6pt] at (2.99,-0.04) {\textbf{Bounded repair}\enspace{\six (one repair at most; re-evaluated once)}};
-\node[sub, minimum width=35.4mm, anchor=south west] (R1) at (3.06,-1.47)
-  {\textbf{Pass 1:} conversion\\[0pt]{\six $\tau'=\mathrm{convert}\circ\mathrm{reduce}$}\\[-1.5pt]{\six if only C3, C8 or C9 fails;}\\[-1.5pt]{\six never gauge$\,\leftrightarrow\,$absolute}};
-\node[sub, minimum width=35.4mm, anchor=south east] (R2) at (10.27,-1.47)
-  {\textbf{Pass 2:} alternative\\[0pt]{\six unique candidate required;}\\[-1.5pt]{\six fixed source reservation;}\\[-1.5pt]{\six double claims withdrawn}};
-\draw[arr] (8.965,-0.04) -- node[right]{\six re-evaluate} (C.south);
-\draw[arr] (11.15,0.29) -- (11.15,-0.75) -- node[above]{\six repair} (10.34,-0.75);
+% proposer -> gate (trunk at x = 2.47)
+\draw[ln] (2.35,-1.00) -- (2.47,-1.00);
+\draw[arr] (2.47,-1.00) -- (2.47,1.40) -- (2.70,1.40);
+% bounded repair box (x 2.70 .. 10.25), below the main row
+\node[draw=navy, fill=white, rounded corners=1.2pt, minimum width=75.5mm, minimum height=26.0mm, anchor=north west] (R) at (2.70,-0.23) {};
+\node[anchor=north west, inner sep=2pt] at (2.70,-0.23) {\textbf{\eig Bounded repair}\enspace at most one repair per mapping};
+\node[sub, minimum width=36mm, minimum height=20.6mm] (R1) at (4.60,-0.67)
+  {\textbf{\eig Conversion repair}\\[1pt]if only C3, C8 or C9\\is violated:\\$\tau'=\mathrm{convert}\circ\mathrm{reduce}$,\\re-evaluated once;\\never gauge$\,\leftrightarrow\,$absolute};
+\node[sub, minimum width=36mm, minimum height=20.6mm] (R2) at (8.35,-0.67)
+  {\textbf{\eig Alternative (pass 2)}\\[1pt]after non-existent $s$ or\\non-repairable violation:\\unique qualifying\\candidate; fixed source\\reservation; double\\claims withdrawn};
+\draw[arr] (9.05,-0.23) -- node[left=1pt]{re-evaluate} (C.south);
+\draw[arr] (11.05,0.12) -- (11.05,-1.45) -- node[above]{repair} (10.25,-1.45);
 % ---------- outcomes (row below the frame) ----------
-\node[nout] (NM) at (1.25,-2.24) {\textsc{no\_match}};
-\node[nout] (RJ) at (3.88,-2.24) {\textsc{reject}};
-\node[nout] (AB) at (6.50,-2.24) {\textsc{abstain}\\[-1.5pt]{\six + unmet obligation}};
-\node[wout] (AC) at (9.13,-2.24) {\textsc{accept}};
-\node[wout] (AR) at (11.75,-2.24) {\textsc{accept\_repaired}};
-\draw[arr] (P.south) -- node[right, pos=0.45]{\six $s=\varnothing$} (NM.north);
-\draw[ln] (12.40,0.29) -- (12.40,-1.78) -- (3.88,-1.78);
-\foreach \x in {3.88,6.50,9.13,11.75} \draw[arr] (\x,-1.78) -- (\x,-1.94);
+\node[nout] (NM) at (1.25,-3.70) {\textsc{no\_match}};
+\node[nout] (RJ) at (3.80,-3.70) {\textsc{reject}};
+\node[nout] (AB) at (6.40,-3.70) {\textsc{abstain}\\{\sev + unmet obligation}};
+\node[wout] (AC) at (9.00,-3.70) {\textsc{accept}};
+\node[wout] (AR) at (11.65,-3.70) {\textsc{accept\_repaired}};
+\draw[arr] (P.south) -- node[left=1pt, pos=0.45]{$s=\varnothing$} (P.south |- NM.north);
+\draw[ln] (12.40,0.12) -- (12.40,-2.97) -- (3.80,-2.97);
+\foreach \x in {3.80,6.40,9.00,11.65} \draw[arr] (\x,-2.97) -- (\x,-3.36);
 % ---------- write / no-write ----------
-\draw[decorate, decoration={brace, mirror, amplitude=2.5pt}, grayln] (0.10,-2.58) -- (7.65,-2.58)
-   node[midway, below=2.6pt, text=grayln]{\six no value is written};
-\draw[decorate, decoration={brace, mirror, amplitude=2.5pt}, teal, line width=0.8pt] (7.98,-2.58) -- (12.90,-2.58)
-   node[midway, below=2.6pt, text=tealdk, align=center]{\six\bfseries only these write values to the\\[-1.5pt]\six\bfseries integration pipeline};
+\draw[decorate, decoration={brace, mirror, amplitude=2.5pt}, grayln] (0.05,-4.11) -- (7.68,-4.11)
+   node[midway, below=2.8pt, text=grayln]{no value is written};
+\draw[decorate, decoration={brace, mirror, amplitude=2.5pt}, teal, line width=0.8pt] (7.82,-4.11) -- (12.90,-4.11)
+   node[midway, below=2.8pt, text=tealdk]{\bfseries only these write values};
 \end{tikzpicture}}%
 \pdfpagewidth=\wd\figbox \pdfpageheight=\dimexpr\ht\figbox+\dp\figbox\relax
 \hoffset=-1in \voffset=-1in
